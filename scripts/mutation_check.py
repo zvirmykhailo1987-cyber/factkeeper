@@ -183,7 +183,6 @@ MUTATIONS = [
     ("One kind of fact is taken for another", S + "verify.py", "            if why := self.settle(r, q, said) or self._wrong_kind(r, q, said) or self._role(r, q):\n", "            if why := self.settle(r, q, said) or self._role(r, q):\n"),
     ("'other' switches the kind checks off", S + "verify.py", "        return told if kind == \"other\" and told in kinds() else kind\n", "        return kind\n"),
     ("A short quote need not be a whole cell", S + "verify.py", "(len(want) < 8 and want != plain(hit) and not _cell(hit, want))", "False"),
-    ("A month's price supports the whole price", S + "verify.py", "                return None  # the same figure, for a month and in all\n", "                pass\n"),
     ("Supported takes a finding away", S + "reading.py", "    for r, x in mine:\n        same_place = [", "    findings = [f for f in findings if not any(r.verdict == 'supported' and _over(f, r) for r in res.readings)]\n    for r, x in mine:\n        same_place = ["),
     ("Another reading takes a finding away", S + "reading.py", "                questions.append(_ask(f, f\"a model reads another value in the sources: {x.correct_shown or x.shown}\", x.evidence))\n", "                findings.remove(f)\n                questions.append(_ask(f, f\"a model reads another value in the sources: {x.correct_shown or x.shown}\", x.evidence))\n"),
     ("A reading older than its sources is believed", S + "reading.py", "        if not fresh:\n            return", "        if False:\n            return"),
@@ -270,6 +269,9 @@ MUTATIONS = [
     ("An agent's name is resolved with all files", S + "service.py", "        v = self.view(user).registry", "        v = a.registry"),
 ]  # fmt: skip
 
+# A junction exists only on Windows: elsewhere the symlink test before it already stops the folder, so nothing can fail
+WINDOWS_ONLY = {"Folders that lead out are followed"}
+
 
 def copy_project(target: Path) -> None:
     shutil.copytree(ROOT, target, ignore=lambda _d, names: [n for n in names if n in SKIP], dirs_exist_ok=True)
@@ -325,6 +327,9 @@ def main() -> None:
         return
     only = sys.argv[sys.argv.index("--only") + 1].lower() if "--only" in sys.argv else ""
     todo = [m for m in MUTATIONS if only in m[0].lower()]
+    if sys.platform != "win32":
+        print("Not on Windows, so not run here:", ", ".join(m[0] for m in todo if m[0] in WINDOWS_ONLY))
+        todo = [m for m in todo if m[0] not in WINDOWS_ONLY]
     out = ROOT / "docs" / "mutation-results.json"
     before: dict[str, dict[str, object]] = {}
     if "--again" in sys.argv:

@@ -528,10 +528,6 @@ class Checker:
             if not a or not b or stems(r.value.unit) & stems(x.unit) or a & b:
                 return r.value.n != x.n
             return None if r.value.n != x.n else False
-        if isinstance(r.value, v.Money) and isinstance(x, v.Money) and r.value.period != x.period:
-            whole_ = {None, "total"}
-            if not {r.value.period, x.period} <= whole_ and r.value.amount == x.amount:
-                return None  # the same figure, for a month and in all
         eq = same(self.reg, r.value, x)
         return None if eq is None else not eq
 

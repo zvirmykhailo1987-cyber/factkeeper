@@ -267,7 +267,9 @@ written onto a page as a person's name. `scripts/mutation_check.py` breaks one g
   tens of thousands. Reading a correction back costs more than writing it.
 - Failing closed has a cost that was measured only on the author's texts (no file there is kept back without a reason). A
   company that writes "confidential" under every mail will have a long list to go through.
-- Two injected bugs were taken out of the mutation check because no test can tell them from the original: a second reading of
-  the front matter as fields (it is read as lines too), and the check of a line taken back in the verification (the rules mark
-  that line as denied first, and the verification refuses a line the rules read as denied).
+- Three injected bugs were taken out of the mutation check because no test can tell them from the original: a second reading of
+  the front matter as fields (it is read as lines too), the check of a line taken back in the verification (the rules mark
+  that line as denied first, and the verification refuses a line the rules read as denied), and the verification's own guard
+  for one figure given for two periods (the comparison of amounts already answers that it cannot tell, so the guard and its
+  bug went, and the reason shown is now "the same amount, said for another period").
 - A list of words for markings, denials and conditions is English with some German, French, Italian, Spanish and Ukrainian.

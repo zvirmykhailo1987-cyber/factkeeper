@@ -1,7 +1,7 @@
 {
  "measured": "2026-11-26",
- "bugs_injected": 218,
- "caught": 218,
+ "bugs_injected": 217,
+ "caught": 217,
  "results": [
   {
    "bug": "Two currencies count as equal",
@@ -824,12 +824,6 @@
    "file": "src/factkeeper/verify.py",
    "caught": true,
    "caught_by": "tests/test_model.py::test_a_short_quote_must_be_a_whole_cell"
-  },
-  {
-   "bug": "A month's price supports the whole price",
-   "file": "src/factkeeper/verify.py",
-   "caught": true,
-   "caught_by": "tests/test_liars.py::test_supported_never_hides_what_the_rules_found[page4-48,000-value-48,000-files4-agreed"
   },
   {
    "bug": "Supported takes a finding away",
