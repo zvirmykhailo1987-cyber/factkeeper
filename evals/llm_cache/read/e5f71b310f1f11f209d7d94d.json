@@ -1,0 +1,66 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lowland-rowing.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "National rowing body, Utrecht",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Sources show an agreement signed in Utrecht but never describe LRA as a national body based there."
+   },
+   {
+    "id": "s2",
+    "words": "since spring 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 April 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "The agreement starts on 1 April 2025 and ends on 31 March 2027."
+     }
+    ],
+    "why": "Cooperation began 1 April 2025, which is spring 2025."
+   },
+   {
+    "id": "s2",
+    "words": "the relationship is active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Client: Lowland Rowing Association; Owner: Salma Idris; Main contact: Bram Kuiper; Status: Active; Last modified: 2026-02-02"
+     }
+    ],
+    "why": "CRM table lists status Active; agreement runs until March 2027."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3069,
+  "output_tokens": 357,
+  "usd": 0.009708,
+  "ms": 3492,
+  "cached": false
+ }
+}

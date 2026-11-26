@@ -1,0 +1,194 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-social-retainer.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-09-16-018-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Veltrino Cycling"
+     }
+    ],
+    "why": "Client named in the contract."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-013",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-013",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 2,
+      "text": "Reference: TM-2026-013"
+     }
+    ],
+    "why": "Reference matches the contract."
+   },
+   {
+    "id": "s3",
+    "words": "Veltrino Cycling Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling Social Retainer",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Project: Veltrino Cycling Social Retainer"
+     }
+    ],
+    "why": "Project name and client match the contract."
+   },
+   {
+    "id": "s4",
+    "words": "8 500 € pcm",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€8,500/mo",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays €8,500/mo. Payment is due sixty (60) days after the date of invoice."
+     }
+    ],
+    "why": "Monthly fee matches the contract."
+   },
+   {
+    "id": "s5",
+    "words": "180 posts",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "180 posts",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "2. Scope. The producer shall deliver 180 social posts during the term."
+     }
+    ],
+    "why": "Post count matches the contract."
+   },
+   {
+    "id": "s6",
+    "words": "Agnes Kowal",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Agnes Kowal",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 13,
+      "text": "5. Representatives. On the client's side: Agnes Kowal."
+     }
+    ],
+    "why": "Client representative matches the contract."
+   },
+   {
+    "id": "s7",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "sixty (60) days after the date of invoice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays €8,500/mo. Payment is due sixty (60) days after the date of invoice."
+     }
+    ],
+    "why": "Payment terms match the contract."
+   },
+   {
+    "id": "s8",
+    "words": "1st January 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1st day of January 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on the 1st day of January 2025 and continues until 30 June 2027, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Start date matches the contract."
+   },
+   {
+    "id": "s9",
+    "words": "14 days",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Contract requires 60 days notice, not 14."
+   },
+   {
+    "id": "s10",
+    "words": "30 Jun 2028",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "2028-06-30",
+    "quotes": [
+     {
+      "source": "S14",
+      "line": 8,
+      "text": "I confirm that the Veltrino Cycling Social Retainer is extended until 2028-06-30 instead of 30th June 2027."
+     }
+    ],
+    "why": "Client confirmed extension to 30 June 2028 in a later mail."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8567,
+  "output_tokens": 1180,
+  "usd": 0.001447,
+  "ms": 4550,
+  "cached": false
+ }
+}

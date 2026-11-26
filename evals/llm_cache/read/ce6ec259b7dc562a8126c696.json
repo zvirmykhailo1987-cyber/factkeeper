@@ -1,0 +1,42 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/crm/deals.csv",
+  "sources/email/skerry.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "Status.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Bare heading word with no fact stated."
+   },
+   {
+    "id": "s14",
+    "words": "In delivery.",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the Arctic Biathlon stream is in delivery; CRM shows only Phase Won."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2384,
+  "output_tokens": 501,
+  "usd": 0.000489,
+  "ms": 3009,
+  "cached": false
+ }
+}

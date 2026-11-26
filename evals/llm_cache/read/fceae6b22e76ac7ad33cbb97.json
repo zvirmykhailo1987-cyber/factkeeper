@@ -1,0 +1,74 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ardennes Wheelers",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ardennes Wheelers",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Between Cobble & Crown BV and Ardennes Wheelers ASBL, dated 11 January 2024."
+     }
+    ],
+    "why": "Client named in the media services agreement."
+   },
+   {
+    "id": "s2",
+    "words": "Tarn Valley Tourism",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Tarn Valley Tourism",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Client: Tarn Valley Tourism"
+     }
+    ],
+    "why": "Client named in the order confirmation."
+   },
+   {
+    "id": "s3",
+    "words": "Velmora Bikes",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Velmora Bikes",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Subject: Re: Race weekend film - quote"
+     }
+    ],
+    "why": "Client named in the film quote thread with Anneke de Groot."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3684,
+  "output_tokens": 353,
+  "usd": 0.000545,
+  "ms": 2259,
+  "cached": false
+ }
+}

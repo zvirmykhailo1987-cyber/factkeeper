@@ -1,0 +1,78 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-training-clips.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/meetings/2026-01-26-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "21st July 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "21st July 2025",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "| Signed | July 21, 2025 |"
+     }
+    ],
+    "why": "S4 order form states signing date July 21, 2025, matching the statement."
+   },
+   {
+    "id": "s14",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 19,
+      "text": "| Exclusivity | non-exclusive |"
+     }
+    ],
+    "why": "S4 order form lists exclusivity as non-exclusive for Brackwater Rowing Training Clips."
+   },
+   {
+    "id": "s15",
+    "words": "Brackwater Rowing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "The statement is a navigation link label, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6508,
+  "output_tokens": 315,
+  "usd": 0.000808,
+  "ms": 2190,
+  "cached": false
+ }
+}

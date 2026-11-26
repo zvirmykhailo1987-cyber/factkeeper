@@ -1,0 +1,50 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/printing.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/projects.csv",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "4,000 copies",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "5,000 copies",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "Work: \"Ring Side\", a book of 240 pages. First print run: 5,000 copies. Paperlane pays an advance of EUR 12,000 and royalties of 8% on net sales. The manuscript is to be handed in by 1 February 2027. The contract starts on 1 July 2026 and is valid for three years until 30 June 2029. Contacts: Dolores Quint (Ironvale), Vikram Shah (Paperlane)."
+     }
+    ],
+    "why": "Newer 2026 contract sets first print run at 5,000 copies, not 4,000."
+   },
+   {
+    "id": "s2",
+    "words": "on the 20th",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a printer delivery date for Keeper's Log issues."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2744,
+  "output_tokens": 331,
+  "usd": 0.00044,
+  "ms": 2029,
+  "cached": false
+ }
+}

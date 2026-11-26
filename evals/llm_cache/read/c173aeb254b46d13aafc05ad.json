@@ -1,0 +1,155 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-newsletter.html",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "deal",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Document type label, not a factual claim about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "Veltrino Cycling",
+    "kind": "owner",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label for the document, not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "Newsletter for Veltrino Cycling.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive heading with no verifiable fact."
+   },
+   {
+    "id": "s4",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives an explicit status; expiry date suggests ongoing but not stated."
+   },
+   {
+    "id": "s5",
+    "words": "November 30, 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "2026-11-30",
+    "quotes": [
+     {
+      "source": "S17",
+      "line": 8,
+      "text": "extension signed, Veltrino Cycling Newsletter runs through 30th November 2026"
+     }
+    ],
+    "why": "Extension email confirms term runs through 30 November 2026."
+   },
+   {
+    "id": "s6",
+    "words": "1st March 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2025-03-01",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "| Term | 01/03/2025 - 2026-08-31 |"
+     }
+    ],
+    "why": "Order form term starts 01/03/2025, same date."
+   },
+   {
+    "id": "s7",
+    "words": "57 issues",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "57",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 8,
+      "text": "we agreed 57 issues for the Veltrino Cycling Newsletter, before it was 51 editions."
+     }
+    ],
+    "why": "Client agreed 57 issues in October 2026 email."
+   },
+   {
+    "id": "s8",
+    "words": "24/02/2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "2026-02-24",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 10,
+      "text": "we confirmed with Veltrino Cycling that the Veltrino Cycling Newsletter now launches on Feb 24."
+     }
+    ],
+    "why": "Email confirms launch on Feb 24, matching 24/02/2026."
+   },
+   {
+    "id": "s9",
+    "words": "exclusive",
+    "kind": "exclusivity",
+    "verdict": "contradicted",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 20,
+      "text": "| Exclusivity | non-exclusive |"
+     }
+    ],
+    "why": "Order form states non-exclusive; statement says exclusive."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8671,
+  "output_tokens": 882,
+  "usd": 0.001308,
+  "ms": 3523,
+  "cached": false
+ }
+}

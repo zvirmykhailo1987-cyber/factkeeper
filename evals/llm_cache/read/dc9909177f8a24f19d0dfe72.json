@@ -1,0 +1,70 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ostrava-hoops.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "It is running at the moment.",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Page updated 2026-10-16, after contract end 30 Sep 2026; no extension agreed, only asked."
+   },
+   {
+    "id": "s7",
+    "words": "Bonus: €8,200",
+    "kind": "bonus",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source mentions any bonus for Ostrava Hoops."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7649,
+  "output_tokens": 246,
+  "usd": 0.017758,
+  "ms": 3119,
+  "cached": false
+ }
+}

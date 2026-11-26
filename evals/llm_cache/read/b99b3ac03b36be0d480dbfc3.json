@@ -1,0 +1,204 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-newsletter.html",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "deal",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Record type label, not a fact about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client name label, not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "TM-2026-022",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-022",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "Deal ID: TM-2026-022; Deal: Castellan FC Newsletter; Account: Castellan FC; Stage: Closed won; Amount (EUR): 33000; Owner: Ines Duarte; Close date: 2025-08-09; Last modified: 2026-10-02"
+     },
+     {
+      "source": "S6",
+      "line": 7,
+      "text": "| Agreement no. | TM-2026-022 |"
+     }
+    ],
+    "why": "Deal ID matches the order form and CRM row."
+   },
+   {
+    "id": "s4",
+    "words": "produced for Castellan FC",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Restates the deal's client, not a separate fact."
+   },
+   {
+    "id": "s5",
+    "words": "33,000 EUR p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "EUR 33,000 p.a.",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "| Castellan FC | Castellan FC: fee agreed at 33k € p.a. from 25 May (was €29k per year) |"
+     },
+     {
+      "source": "S6",
+      "line": 12,
+      "text": "| Fee | € 29,000 annually |"
+     }
+    ],
+    "why": "Older order form said 29k; the 11 May 2026 minutes raised it to 33k."
+   },
+   {
+    "id": "s6",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "terminated",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 10,
+      "text": "We hereby confirm the termination of the agreement; the Castellan FC Highlights Package has ended."
+     }
+    ],
+    "why": "Termination notice concerns Highlights Package, not Newsletter; status unsupported for Newsletter."
+   },
+   {
+    "id": "s7",
+    "words": "two weeks",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "14 days net",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 13,
+      "text": "| Payment terms | 14 days net |"
+     }
+    ],
+    "why": "Order form states 14 days net, equal to two weeks."
+   },
+   {
+    "id": "s8",
+    "words": "worldwide",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "worldwide",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 19,
+      "text": "| Territory | worldwide |"
+     }
+    ],
+    "why": "Order form territory is worldwide."
+   },
+   {
+    "id": "s9",
+    "words": "1 Sep 2026",
+    "kind": "start",
+    "verdict": "contradicted",
+    "value": "2025-09-01",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "| Term | 2025-09-01 - 31 Aug 26 |"
+     }
+    ],
+    "why": "Term began 1 Sep 2025, not 2026."
+   },
+   {
+    "id": "s10",
+    "words": "31.8.2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 Aug 26",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "| Term | 2025-09-01 - 31 Aug 26 |"
+     }
+    ],
+    "why": "Term end 31 Aug 2026 matches."
+   },
+   {
+    "id": "s11",
+    "words": "June 8, 2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "8 Jun 2026",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 6,
+      "text": "- New launch date for Castellan FC Newsletter: 8 Jun 2026, agreed"
+     }
+    ],
+    "why": "Weekly meeting agreed new launch date 8 Jun 2026, replacing 25 May."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8633,
+  "output_tokens": 1300,
+  "usd": 0.001513,
+  "ms": 4851,
+  "cached": false
+ }
+}

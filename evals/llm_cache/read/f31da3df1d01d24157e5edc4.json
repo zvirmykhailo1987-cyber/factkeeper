@@ -1,0 +1,103 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-brand-film.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Ana Kovar",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "Deal ID: TM-2026-022; Deal: Wexcombe Marathon Brand Film; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 74000; Owner: Ana Kovar; Close date: 2025-06-26; Last modified: 2026-10-08"
+     }
+    ],
+    "why": "S1 lists Ana Kovar as owner of the Brand Film deal."
+   },
+   {
+    "id": "s6",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This agreement is made on the 26th day of June 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Wexcombe Marathon GmbH (\"the Client\"), represented by Rhys Calloway."
+     }
+    ],
+    "why": "Agreement signed June 2025 and running through 2027; status matches."
+   },
+   {
+    "id": "s7a",
+    "words": "Brand Film",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Wexcombe Marathon Brand Film",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 6,
+      "text": "Tallowmere will produce the Wexcombe Marathon Brand Film for the Client. The services comprise 1 film."
+     }
+    ],
+    "why": "The Brand Film for Wexcombe Marathon is the contracted deliverable."
+   },
+   {
+    "id": "s8",
+    "words": "Jonas Keller",
+    "kind": "producer",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Jonas Keller as producer of the Brand Film."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8657,
+  "output_tokens": 598,
+  "usd": 0.001165,
+  "ms": 3029,
+  "cached": false
+ }
+}

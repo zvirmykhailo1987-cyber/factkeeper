@@ -1,0 +1,85 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions.md",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-05-22.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "14 January 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "14 January 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 1,
+      "text": "# Minutes 14 January 2026"
+     },
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Decision: all shows move to the new host platform by the end of February."
+     }
+    ],
+    "why": "Minutes dated 14 January record this decision."
+   },
+   {
+    "id": "s2",
+    "words": "3 March 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "3 March 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 1,
+      "text": "# Minutes 3 March 2026"
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Decision: no betting sponsors on any of our shows."
+     }
+    ],
+    "why": "Minutes dated 3 March record this decision; S4 confirms it stands."
+   },
+   {
+    "id": "s3",
+    "words": "22 May 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "22 May 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Minutes 22 May 2026"
+     },
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Decision: we release on Tuesdays instead of Thursdays."
+     }
+    ],
+    "why": "Minutes dated 22 May record the Tuesday release decision."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2231,
+  "output_tokens": 439,
+  "usd": 0.008852,
+  "ms": 3849,
+  "cached": false
+ }
+}

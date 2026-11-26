@@ -1,0 +1,130 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/kolibri-air.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "official carrier",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Kolibri Air as official carrier."
+   },
+   {
+    "id": "s2",
+    "words": "40k EUR a season",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "40k EUR",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028."
+     }
+    ],
+    "why": "Amira's confirmed mail states 40k per season."
+   },
+   {
+    "id": "s3",
+    "words": "plus 120 seats",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "100 seats",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028."
+     },
+     {
+      "source": "S5",
+      "line": 14,
+      "text": "> What about 45k and 120 seats? Then I can close it today."
+     }
+    ],
+    "why": "Confirmed deal says 100 seats; 120 seats was only a proposal."
+   },
+   {
+    "id": "s4",
+    "words": "Lena owns it",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Tomasz Wrona",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "I am on parental leave from September. Kolibri Air goes to Tomasz Wrona, Hartmann Optics stays with me until the end of the year, Vitalis Water is unchanged."
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Kolibri Air; Owner: Tomasz Wrona; Stage: won; Yearly value (kEUR): 40; Last update: 2026-08-25"
+     }
+    ],
+    "why": "Lena previously owned it; ownership moved to Tomasz Wrona from September."
+   },
+   {
+    "id": "s5",
+    "words": "Amira Sol",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Amira Sol",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Amira"
+     }
+    ],
+    "why": "Mail is signed by Amira from Kolibri Air; surname given in sender line."
+   },
+   {
+    "id": "s6",
+    "words": "15 Nov 2026",
+    "kind": "notice_by",
+    "verdict": "contradicted",
+    "value": "15 November 2027",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "Option to renew has to be declared until 15 November 2027 latest."
+     }
+    ],
+    "why": "Renewal option deadline is 15 November 2027, not 2026."
+   },
+   {
+    "id": "s7",
+    "words": "20%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a staff discount for Kolibri Air."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3232,
+  "output_tokens": 906,
+  "usd": 0.000776,
+  "ms": 4115,
+  "cached": false
+ }
+}

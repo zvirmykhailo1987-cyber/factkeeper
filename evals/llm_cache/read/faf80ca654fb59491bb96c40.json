@@ -1,0 +1,146 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-highlights-package.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "running",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a running stage for this project; the CRM says Closed won."
+   },
+   {
+    "id": "s5",
+    "words": "Yara Mansour",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Yara Mansour appears in no passage."
+   },
+   {
+    "id": "s6",
+    "words": "31/10/2027",
+    "kind": "end",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Subject unclear; the only 31 Oct 2027 end is Castellan, not identified here."
+   },
+   {
+    "id": "s7",
+    "words": "49,000 EUR/year",
+    "kind": "value",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Subject unspecified; cannot tie fee to a deal."
+   },
+   {
+    "id": "s9",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Castellan FC",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Castellan FC S.r.l."
+     }
+    ],
+    "why": "Contract for the Highlights Package is with Castellan FC."
+   },
+   {
+    "id": "s10",
+    "words": "25 percent",
+    "kind": "commission",
+    "verdict": "contradicted",
+    "value": "15 %",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 12,
+      "text": "4. Revenue. The producer retains 15 % of net advertising revenue."
+     }
+    ],
+    "why": "Contract says 15%, not 25%."
+   },
+   {
+    "id": "s11",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 10,
+      "text": "agreed 30 days payment terms w/ Castellan FC"
+     },
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Payment is due sixty (60) days after the date of invoice."
+     }
+    ],
+    "why": "Later email agrees 30 days, replacing the 60 in the contract."
+   },
+   {
+    "id": "s12",
+    "words": "April 25, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "April 25, 2025",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "dated April 25, 2025"
+     }
+    ],
+    "why": "Contract is dated April 25, 2025."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8427,
+  "output_tokens": 761,
+  "usd": 0.024464,
+  "ms": 5246,
+  "cached": false
+ }
+}

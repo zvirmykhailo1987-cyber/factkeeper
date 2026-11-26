@@ -1,0 +1,38 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement lists shows and partners, containing no fact to verify."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3101,
+  "output_tokens": 74,
+  "usd": 0.000347,
+  "ms": 1551,
+  "cached": false
+ }
+}

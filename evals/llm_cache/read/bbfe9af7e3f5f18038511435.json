@@ -1,0 +1,133 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sheets/deal-sheet.csv",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Brackwater Rowing Training Clips",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Brackwater Rowing Training Clips",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "| Project | Brackwater Rowing Training Clips |"
+     }
+    ],
+    "why": "Order form names this project."
+   },
+   {
+    "id": "s1",
+    "words": "Brackwater Rowing",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Brackwater Rowing",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "| Parties | Tallowmere Sport & Media and Brackwater Rowing |"
+     }
+    ],
+    "why": "Client is Brackwater Rowing."
+   },
+   {
+    "id": "s1",
+    "words": "46000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "46,000",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 12,
+      "text": "| Fee | EUR 46,000.00 per annum |"
+     }
+    ],
+    "why": "Fee matches (EUR 46,000)."
+   },
+   {
+    "id": "s1",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 2,
+      "text": "Owner: Ines Duarte"
+     }
+    ],
+    "why": "CRM lists Ines Duarte as owner."
+   },
+   {
+    "id": "s1",
+    "words": "2027-07-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "2027-07-31",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "| Term | 2025-08-01 - 2027-07-31 |"
+     }
+    ],
+    "why": "Term ends 2027-07-31; later end dates were only ideas."
+   },
+   {
+    "id": "s1",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "ongoing",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "| Term | 2025-08-01 - 2027-07-31 |"
+     }
+    ],
+    "why": "Term runs to 2027, so still ongoing."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8401,
+  "output_tokens": 659,
+  "usd": 0.023392,
+  "ms": 4879,
+  "cached": false
+ }
+}

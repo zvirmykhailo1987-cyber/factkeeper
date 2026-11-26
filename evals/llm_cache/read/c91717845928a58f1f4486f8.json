@@ -1,0 +1,93 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/brackwater-rowing.md",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 25,
+      "text": "Signed for Brackwater Rowing GmbH: Marco Fontana"
+     },
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "Deal ID: TM-2026-034; Deal: Brackwater Rowing Newsletter; Account: Brackwater Rowing; Stage: Closed won; Amount (EUR): 19500; Owner: Ines Duarte; Close date: 2025-07-19; Last modified: 2026-08-20"
+     }
+    ],
+    "why": "Agreement signed by both parties, deal closed won, term runs to October 2027."
+   },
+   {
+    "id": "s7",
+    "words": "Owen Brightwell",
+    "kind": "producer",
+    "verdict": "contradicted",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 6,
+      "text": "Name: Ines Duarte; Email: ines.duarte@tallowmere.example; Role: Executive Producer; Last modified: 2025-10-04"
+     },
+     {
+      "source": "S7",
+      "line": 9,
+      "text": "Name: Owen Brightwell; Email: owen.brightwell@tallowmere.example; Role: Podcast Producer; Last modified: 2025-10-04"
+     },
+     {
+      "source": "S26",
+      "line": 10,
+      "text": "We would inform you that Ines Duarte has been appointed account manager for Brackwater Rowing Newsletter."
+     }
+    ],
+    "why": "Owen is a podcast producer; Ines Duarte is tied to Brackwater newsletter."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8007,
+  "output_tokens": 534,
+  "usd": 0.021354,
+  "ms": 4393,
+  "cached": false
+ }
+}

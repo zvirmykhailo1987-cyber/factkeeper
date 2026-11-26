@@ -1,0 +1,105 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2026-04-06-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Aldermoor Racing",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Aldermoor Racing",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Aldermoor Racing Ltd."
+     }
+    ],
+    "why": "Client name matches the order form counterparty Aldermoor Racing Ltd."
+   },
+   {
+    "id": "s2",
+    "words": "Brackwater Rowing",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Brackwater Rowing",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Brackwater Rowing."
+     }
+    ],
+    "why": "Client name matches the order form counterparty Brackwater Rowing."
+   },
+   {
+    "id": "s3",
+    "words": "Brackwater",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Brackwater Rowing",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Brackwater Rowing."
+     }
+    ],
+    "why": "Short form of the client name Brackwater Rowing, which is documented."
+   },
+   {
+    "id": "s4",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Castellan FC",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Castellan FC S.r.l."
+     }
+    ],
+    "why": "Client name matches the contract counterparty Castellan FC S.r.l."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8304,
+  "output_tokens": 523,
+  "usd": 0.001092,
+  "ms": 2786,
+  "cached": false
+ }
+}

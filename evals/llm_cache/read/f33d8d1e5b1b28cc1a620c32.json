@@ -1,0 +1,75 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/ostrava-hoops-social-retainer.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s14",
+    "words": "30/11/2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 November 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "The agreement takes effect on 1 June 2025 and expires on the 30th day of November 2026."
+     }
+    ],
+    "why": "Agreement term expiry matches the statement's date."
+   },
+   {
+    "id": "s15",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 25,
+      "text": "Signed for Ostrava Hoops Ltd: Greta Holm"
+     },
+     {
+      "source": "S1",
+      "line": 26,
+      "text": "Signed for Tallowmere Sport & Media: Ana Kovar"
+     }
+    ],
+    "why": "Agreement is signed by both parties; takes effect 1 June 2025."
+   },
+   {
+    "id": "s16",
+    "words": "Ostrava Hoops",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4461,
+  "output_tokens": 348,
+  "usd": 0.00062,
+  "ms": 1909,
+  "cached": false
+ }
+}

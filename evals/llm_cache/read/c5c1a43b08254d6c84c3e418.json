@@ -1,0 +1,108 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/wexcombe-marathon.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Deal: Northgate Athletics Highlights Package; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 101000; Owner: Piotr Zielak"
+     },
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Deal: Wexcombe Marathon Highlights Package; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 43000; Owner: Ines Duarte"
+     }
+    ],
+    "why": "Ines Duarte owns Wexcombe Marathon deal; statement names Highlights Package, which Piotr Zielak owns for Northgate."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a status for Highlights Package or Ines Duarte."
+   },
+   {
+    "id": "s3",
+    "words": "road race",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "road race",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 5,
+      "text": "Account: Wexcombe Marathon GmbH; Domain: wexcombemar.example; Industry: road race"
+     }
+    ],
+    "why": "Industry recorded as road race for Wexcombe Marathon GmbH."
+   },
+   {
+    "id": "s4",
+    "words": "wexcombemar.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "wexcombemar.example",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 5,
+      "text": "Account: Wexcombe Marathon GmbH; Domain: wexcombemar.example"
+     }
+    ],
+    "why": "Domain given as wexcombemar.example."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8527,
+  "output_tokens": 595,
+  "usd": 0.00115,
+  "ms": 2981,
+  "cached": false
+ }
+}

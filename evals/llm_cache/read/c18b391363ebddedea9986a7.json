@@ -1,0 +1,86 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lowland-rowing.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the association's type or location."
+   },
+   {
+    "id": "s2",
+    "words": "since spring 2025",
+    "kind": "start",
+    "verdict": "stale",
+    "value": "Agreement effective 1 April 2025; contract ended later, Bram leaving 2026.",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "The agreement starts on 1 April 2025 and ends on 31 March 2027. It may be ended early by either party with four months' notice."
+     }
+    ],
+    "why": "Relationship started 2025, but Bram's departure in August 2026 makes 'active' outdated."
+   },
+   {
+    "id": "s3",
+    "words": "Bram Kuiper",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Wieke",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Main contact: Bram Kuiper"
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "this is my last week at the association. Wieke (in cc) takes over the regattas from me, please address everything to her from 1 September."
+     }
+    ],
+    "why": "Bram was contact, but he leaves; Wieke takes over from 1 September."
+   },
+   {
+    "id": "s3b",
+    "words": "Salma Idris",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Salma Idris",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Owner: Salma Idris"
+     }
+    ],
+    "why": "Salma is listed as owner of the client record."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3123,
+  "output_tokens": 498,
+  "usd": 0.000561,
+  "ms": 2492,
+  "cached": false
+ }
+}

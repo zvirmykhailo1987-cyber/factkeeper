@@ -1,0 +1,62 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/how-we-work.md",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "one account manager",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Sources name account managers per agreement; no general rule stated."
+   },
+   {
+    "id": "s2",
+    "words": "Write decisions down the same day.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Process instruction, not a fact."
+   },
+   {
+    "id": "s3",
+    "words": "Two people check every export",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states an export checking practice."
+   },
+   {
+    "id": "s4",
+    "words": "See expenses.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation pointer, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3125,
+  "output_tokens": 264,
+  "usd": 0.000445,
+  "ms": 2103,
+  "cached": false
+ }
+}

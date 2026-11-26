@@ -1,0 +1,140 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energy-drinks.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-03-18-043-a-promotion.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive label, no checkable fact beyond the brand's role."
+   },
+   {
+    "id": "s2",
+    "words": "lumendri.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "lumendri.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Yara Mansour; Account owner: Piotr Zielak; Last modified: 2026-08-10"
+     }
+    ],
+    "why": "Account table gives the same domain."
+   },
+   {
+    "id": "s3",
+    "words": "Piotr Zielak",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Yara Mansour; Account owner: Piotr Zielak; Last modified: 2026-08-10"
+     }
+    ],
+    "why": "Account owner recorded as Piotr Zielak."
+   },
+   {
+    "id": "s4",
+    "words": "Hugo Laurent",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Hugo Laurent",
+    "quotes": [
+     {
+      "source": "S25",
+      "line": 8,
+      "text": "Yara Mansour has moved on from Lumen Energy Drinks, so our point of contact from now on is Hugo Laurent."
+     }
+    ],
+    "why": "Newer mail names Hugo Laurent as current point of contact."
+   },
+   {
+    "id": "s5",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on June 15, 2025 and continues until 14 June 2027, unless terminated earlier by either party giving not less than sixty (60) days notice in writing."
+     }
+    ],
+    "why": "Brand Film contract runs to June 2027, so status is under contract."
+   },
+   {
+    "id": "s6",
+    "words": "Lumen Energy Drinks Brand Film",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Brand Film",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "Deal ID: TM-2026-028; Deal: Lumen Energy Drinks Brand Film; Account: Lumen Energy Drinks; Stage: Closed won; Amount (EUR): 45000; Owner: Piotr Zielak; Close date: 2025-06-10; Last modified: 2026-10-01"
+     }
+    ],
+    "why": "Deal named Lumen Energy Drinks Brand Film exists for this account."
+   },
+   {
+    "id": "s7",
+    "words": "12%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for Lumen Energy Drinks."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8352,
+  "output_tokens": 983,
+  "usd": 0.001327,
+  "ms": 3746,
+  "cached": false
+ }
+}

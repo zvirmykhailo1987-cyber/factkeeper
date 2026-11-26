@@ -1,0 +1,173 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/ferrin-athletes.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Six portraits",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "six (6) portrait films",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "1. Quayside produces six (6) portrait films."
+     }
+    ],
+    "why": "Contract states six portrait films."
+   },
+   {
+    "id": "s2",
+    "words": "€57,000",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "EUR 54,000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery."
+     }
+    ],
+    "why": "Contract price is EUR 54,000, not 57,000."
+   },
+   {
+    "id": "s2b",
+    "words": "half of it up front",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "50% is payable on signature",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery."
+     }
+    ],
+    "why": "Contract says 50% payable on signature."
+   },
+   {
+    "id": "s3a",
+    "words": "2 March 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2 March 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Contract gives start of work as 2 March 2026."
+   },
+   {
+    "id": "s3b",
+    "words": "30 October 2026 (delivery)",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "16 October 2026",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "- final delivery moved from 30 September to 16 October, Judith agrees"
+     },
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Delivery was later moved to 16 October; 30 October is contract end, not delivery."
+   },
+   {
+    "id": "s3c",
+    "words": "30 October 2026 (contract end)",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 October 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Contract ends on 30 October 2026."
+   },
+   {
+    "id": "s4",
+    "words": "Oskar Lund",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Oskar Lund",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Client: Ferrin Water; Owner: Oskar Lund; Main contact: Judith Amsel; Status: On hold; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "CRM lists Oskar Lund as owner; he is our Account Manager."
+   },
+   {
+    "id": "s5",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "on hold, then budget released and continued",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ferrin has put the series on hold until their budget is released. Oskar stays in touch."
+     },
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "- the pause is over, budget is released again, we continue"
+     }
+    ],
+    "why": "Series was on hold in May; later call says work continues, status now differs."
+   },
+   {
+    "id": "s6",
+    "words": "Austria and Germany",
+    "kind": "territory",
+    "verdict": "contradicted",
+    "value": "Austria, Germany and Switzerland",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "4. Ferrin may use the films in Austria, Germany and Switzerland."
+     }
+    ],
+    "why": "Contract also includes Switzerland; statement omits it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3261,
+  "output_tokens": 1256,
+  "usd": 0.000954,
+  "ms": 4965,
+  "cached": false
+ }
+}

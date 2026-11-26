@@ -1,0 +1,41 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/pellegrin.md",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4",
+    "words": "Active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Won",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+     }
+    ],
+    "why": "CRM shows Pellegrin Motors account as Won; contract runs to 31 Dec 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2599,
+  "output_tokens": 157,
+  "usd": 0.006768,
+  "ms": 1809,
+  "cached": false
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/regatta-live.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Live production of regattas for the Lowland Rowing Association",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "**1.** Quayside produces live streams of eight regatta days per calendar year under the title Regatta Live."
+     }
+    ],
+    "why": "Agreement confirms Quayside produces live streams of regattas for LRA."
+   },
+   {
+    "id": "s2",
+    "words": "€9,800 per regatta day",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "9,800 euros per regatta day",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 16,
+      "text": "> Hi Bram, as discussed, from the 2026 season we would charge 9,800 euros per regatta day. Could you confirm?"
+     },
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "fine with us, let's do it like that."
+     }
+    ],
+    "why": "Bram accepted the 9,800 euro price for the 2026 season."
+   },
+   {
+    "id": "s3",
+    "words": "Nine regatta days a year",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "eight regatta days per calendar year",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "**1.** Quayside produces live streams of eight regatta days per calendar year under the title Regatta Live."
+     }
+    ],
+    "why": "Agreement says eight days; the ninth day was only an unaccepted question."
+   },
+   {
+    "id": "s4",
+    "words": "1 April 2025 until 31 March 2027",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "starts on 1 April 2025 and ends on 31 March 2027",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "**3.** The agreement starts on 1 April 2025 and ends on 31 March 2027. It may be ended early by either party with four months' notice."
+     }
+    ],
+    "why": "Agreement states the same start and end dates."
+   },
+   {
+    "id": "s5",
+    "words": "Salma Idris",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Salma Idris",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Client: Lowland Rowing Association; Owner: Salma Idris; Main contact: Bram Kuiper; Status: Active; Last modified: 2026-02-02"
+     }
+    ],
+    "why": "CRM table lists Salma Idris as owner of the LRA client."
+   },
+   {
+    "id": "s6",
+    "words": "running",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Client: Lowland Rowing Association; Owner: Salma Idris; Main contact: Bram Kuiper; Status: Active; Last modified: 2026-02-02"
+     }
+    ],
+    "why": "Client status is Active; no source gives production status 'running' directly."
+   },
+   {
+    "id": "s7",
+    "words": "4 months",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "four months' notice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "**3.** The agreement starts on 1 April 2025 and ends on 31 March 2027. It may be ended early by either party with four months' notice."
+     }
+    ],
+    "why": "Agreement requires four months' notice for early termination."
+   },
+   {
+    "id": "s8",
+    "words": "12 months",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "twelve months after the event",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 13,
+      "text": "**4.** Streams remain available for twelve months after the event."
+     }
+    ],
+    "why": "Agreement states streams remain available twelve months."
+   },
+   {
+    "id": "s9",
+    "words": "45 days",
+    "kind": "payment_terms",
+    "verdict": "contradicted",
+    "value": "within 30 days of receiving the invoice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "**2.** LRA pays EUR 9,200 for each regatta day, plus VAT, within 30 days of receiving the invoice."
+     }
+    ],
+    "why": "Agreement sets payment within 30 days, not 45."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3438,
+  "output_tokens": 1280,
+  "usd": 0.000984,
+  "ms": 4937,
+  "cached": false
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-podcast.html",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s6",
+    "words": "31 Dec 26",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "December 31, 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "> as discussed, our offer for the Kestrel Footwear Podcast: 16 episodes, fee €6k per month, running from January 1, 2025 to December 31, 2026. Payment 30 days after invoice."
+     },
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "Confirmed from our side, let's do it."
+     }
+    ],
+    "why": "Offer accepted by Lukas; end date 31 Dec 2026 never changed."
+   },
+   {
+    "id": "s7",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Deal ID: TM-2026-016; Deal: Kestrel Footwear Podcast; Account: Kestrel Footwear; Stage: Closed won; Amount (EUR): 7000; Owner: Jonas Keller; Close date: 2024-12-18; Last modified: 2026-08-15"
+     }
+    ],
+    "why": "CRM shows the deal closed won, i.e. contracted."
+   },
+   {
+    "id": "s8",
+    "words": "1st January 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "January 1, 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "> as discussed, our offer for the Kestrel Footwear Podcast: 16 episodes, fee €6k per month, running from January 1, 2025 to December 31, 2026. Payment 30 days after invoice."
+     },
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "Confirmed from our side, let's do it."
+     }
+    ],
+    "why": "Accepted offer states the start date January 1, 2025."
+   },
+   {
+    "id": "s9",
+    "words": "Lukas Brandt",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Lukas Brandt",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 4,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Ana Kovar; Last modified: 2025-10-11"
+     }
+    ],
+    "why": "Lukas Brandt is the client's primary contact at Kestrel Footwear."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8466,
+  "output_tokens": 771,
+  "usd": 0.024642,
+  "ms": 4809,
+  "cached": false
+ }
+}

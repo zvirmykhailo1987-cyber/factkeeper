@@ -1,0 +1,83 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Siobhan Daly",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Siobhan Daly",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "To: Siobhan Daly <siobhan.daly@bexmoorrugby.example>"
+     },
+     {
+      "source": "S4",
+      "line": 6,
+      "text": "Yes, all good from our side. You have a deal!"
+     }
+    ],
+    "why": "Siobhan Daly is Bexmoor's counterpart who accepted the deal and approved the later change."
+   },
+   {
+    "id": "s4",
+    "words": "Live",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Live",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Bexmoor is Active, consistent with a running deal; no later change."
+   },
+   {
+    "id": "s6",
+    "words": "30 June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30th of June 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "from 1 July this year for two seasons, so up to the 30th of June 2027."
+     }
+    ],
+    "why": "Accepted deal runs to 30 June 2027; later mail changes only the fee."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4399,
+  "output_tokens": 453,
+  "usd": 0.013328,
+  "ms": 4069,
+  "cached": false
+ }
+}

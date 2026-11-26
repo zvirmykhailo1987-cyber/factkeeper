@@ -1,0 +1,91 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor-rfc.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "bexmoorrugby.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "bexmoorrugby.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Website listed for Bexmoor Rugby in the company table."
+   },
+   {
+    "id": "s2",
+    "words": "Callum Drew",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Callum Drew",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Company table names Callum Drew as relationship owner of Bexmoor Rugby."
+   },
+   {
+    "id": "s3",
+    "words": "Siobhan Daly",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Siobhan Daly",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 1,
+      "text": "From: Siobhan Daly <siobhan.daly@bexmoorrugby.example>"
+     }
+    ],
+    "why": "Siobhan Daly writes from the Bexmoor Rugby address and is their contact."
+   },
+   {
+    "id": "s4",
+    "words": "active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Company table lists Bexmoor Rugby stage as Active."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3915,
+  "output_tokens": 606,
+  "usd": 0.000695,
+  "ms": 2943,
+  "cached": false
+ }
+}

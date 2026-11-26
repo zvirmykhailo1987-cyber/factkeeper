@@ -1,0 +1,74 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/mira.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/inbox/skeld-lead.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states a status for this client; 'status: lead' is generic and not sourced."
+   },
+   {
+    "id": "s2",
+    "words": "Met them at ISPO.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions meeting this client at ISPO."
+   },
+   {
+    "id": "s3",
+    "words": "Elena Ruiz",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Elena Ruiz",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Contacts are Elena Ruiz for Mira and Nils Aronsen for Hallside."
+     }
+    ],
+    "why": "Campaign agreement names Elena Ruiz as Mira's contact."
+   },
+   {
+    "id": "s4",
+    "words": "Nils Aronsen",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Nils Aronsen",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Contacts are Elena Ruiz for Mira and Nils Aronsen for Hallside."
+     }
+    ],
+    "why": "Nils Aronsen is named as Hallside's contact for the Mira campaign agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2484,
+  "output_tokens": 417,
+  "usd": 0.000457,
+  "ms": 2717,
+  "cached": false
+ }
+}

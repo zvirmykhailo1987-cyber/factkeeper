@@ -1,0 +1,88 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/baltic-handball-cup.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/minutes/2026-02-16.md",
+  "sources/minutes/2026-05-04.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "in negotiation",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of any deal as in negotiation."
+   },
+   {
+    "id": "s2",
+    "words": "3-6 December 2026",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions the Baltic Handball Cup tournament dates or Gdynia."
+   },
+   {
+    "id": "s3",
+    "words": "Pia Voll",
+    "kind": "owner",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Pia Voll as lead on the Baltic Handball Cup."
+   },
+   {
+    "id": "s4",
+    "words": "Tomasz Wrona",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 10,
+      "text": "Tomasz Wrona"
+     },
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "Tournament director, Baltic Handball Cup"
+     }
+    ],
+    "why": "Email signed by Tomasz Wrona as tournament director of Baltic Handball Cup."
+   },
+   {
+    "id": "s5",
+    "words": "around 18k",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "16,500 euros",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "the board approved it yesterday, please find the signed order attached. 16,500 euros, payable in two halves, reels within 24 hours after each match day."
+     }
+    ],
+    "why": "Board approved a 16,500 euro signed order, not a talked-about 18k package."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2732,
+  "output_tokens": 517,
+  "usd": 0.000532,
+  "ms": 2950,
+  "cached": false
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/northgatte-athletics.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-03-30.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "Deal ID: TM-2026-031; Deal: Northgate Athletics Brand Film; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 41000; Owner: Tomas Reyes; Close date: 2025-07-10; Last modified: 2026-07-08"
+     },
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Northgate Athletics Ltd."
+     }
+    ],
+    "why": "Closed-won deal and signed agreement make Northgate a client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4434,
+  "output_tokens": 245,
+  "usd": 0.011318,
+  "ms": 2750,
+  "cached": false
+ }
+}

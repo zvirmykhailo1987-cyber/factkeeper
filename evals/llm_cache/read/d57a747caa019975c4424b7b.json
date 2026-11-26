@@ -1,0 +1,38 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/physio-room.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-05-22.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "status: live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes any subject as 'live'; subject of statement unspecified."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2995,
+  "output_tokens": 78,
+  "usd": 0.00677,
+  "ms": 2495,
+  "cached": false
+ }
+}

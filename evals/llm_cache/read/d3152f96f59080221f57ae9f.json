@@ -1,0 +1,89 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals.csv",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "57000",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "54,000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery."
+     }
+    ],
+    "why": "Contract states EUR 54,000 total; no later change to price found."
+   },
+   {
+    "id": "s2",
+    "words": "total",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "total",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery."
+     }
+    ],
+    "why": "Contract price is stated as a total amount."
+   },
+   {
+    "id": "s2",
+    "words": "30.10.2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 October 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Contract end date matches 30 October 2026."
+   },
+   {
+    "id": "s2",
+    "words": "Oskar Lund",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Oskar Lund",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Client: Ferrin Water; Owner: Oskar Lund; Main contact: Judith Amsel; Status: On hold; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "Oskar Lund is listed as owner of the Ferrin Water client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3343,
+  "output_tokens": 522,
+  "usd": 0.000595,
+  "ms": 2904,
+  "cached": false
+ }
+}

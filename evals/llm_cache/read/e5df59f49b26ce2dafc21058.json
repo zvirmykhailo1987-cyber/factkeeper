@@ -1,0 +1,102 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ferro-city.html",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4a",
+    "words": "€96k a year",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 96,000",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Starting with the 2026/27 season the annual price goes up by 6,000 to EUR 96,000. Nothing else changes."
+     }
+    ],
+    "why": "Side letter raises annual price to 96,000."
+   },
+   {
+    "id": "s4b",
+    "words": "invoiced quarterly",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "in four equal parts",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "For this the Club pays EUR 90,000 annually, net of VAT, in four equal parts."
+     },
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Nothing else changes."
+     }
+    ],
+    "why": "Four equal parts per year is quarterly; unchanged by side letter."
+   },
+   {
+    "id": "s6a",
+    "words": "Yusuf Demirel is the account lead",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Yusuf Demirel",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Paula Ricci acts for the Club and Yusuf Demirel acts for us."
+     }
+    ],
+    "why": "Yusuf acts for the studio on Ferro City; no later change."
+   },
+   {
+    "id": "s6b",
+    "words": "Paula Ricci",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Paula Ricci",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Paula Ricci acts for the Club and Yusuf Demirel acts for us."
+     }
+    ],
+    "why": "Paula Ricci acts for the club."
+   },
+   {
+    "id": "s9",
+    "words": "running fine.",
+    "kind": "status",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Vague opinion, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3331,
+  "output_tokens": 605,
+  "usd": 0.012712,
+  "ms": 4739,
+  "cached": false
+ }
+}

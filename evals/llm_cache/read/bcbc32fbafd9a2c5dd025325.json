@@ -1,0 +1,102 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/halvorsen-cup.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Leila Haddad",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Deal ID: TM-2026-017; Deal: Halvorsen Cup Social Retainer; Account: Halvorsen Cup; Stage: Closed won; Amount (EUR): 14000; Owner: Leila Haddad; Close date: 2025-01-10; Last modified: 2026-06-08"
+     }
+    ],
+    "why": "Deal owner in CRM table is Leila Haddad for the Social Retainer."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Halvorsen Cup's status as client; the CRM shows Closed won deals only."
+   },
+   {
+    "id": "s3",
+    "words": "ski tournament",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "ski tournament",
+    "quotes": [
+     {
+      "source": "S17",
+      "line": 4,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Stefan Ilic; Account owner: Leila Haddad; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Account industry is ski tournament; statement's relationship wording is not a checkable fact."
+   },
+   {
+    "id": "s4",
+    "words": "halvorsencup.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "halvorsencup.example",
+    "quotes": [
+     {
+      "source": "S17",
+      "line": 4,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Stefan Ilic; Account owner: Leila Haddad; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Domain for Halvorsen Cup account matches the website given."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8444,
+  "output_tokens": 635,
+  "usd": 0.001162,
+  "ms": 2766,
+  "cached": false
+ }
+}

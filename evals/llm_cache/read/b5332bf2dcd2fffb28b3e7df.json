@@ -1,0 +1,115 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/halvorsen-cup.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-amendment-2026-01-19.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-21-034-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-037-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Samir Okafor",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 23,
+      "text": "The Client's contact for this agreement is Hugo Laurent. Tallowmere's account manager is Samir Okafor."
+     }
+    ],
+    "why": "Agreement names Samir Okafor as Tallowmere's account manager."
+   },
+   {
+    "id": "s2",
+    "words": "Elif Demir",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Elif Demir",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Elif Demir; Account owner: Samir Okafor; Last modified: 2026-01-28"
+     }
+    ],
+    "why": "CRM lists Elif Demir as primary contact; S8 confirms the change."
+   },
+   {
+    "id": "s3",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the Halvorsen Cup account."
+   },
+   {
+    "id": "s4",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive heading with no checkable fact."
+   },
+   {
+    "id": "s5",
+    "words": "halvorsencup.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "halvorsencup.example",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Elif Demir; Account owner: Samir Okafor; Last modified: 2026-01-28"
+     }
+    ],
+    "why": "CRM records the Halvorsen Cup domain as halvorsencup.example."
+   },
+   {
+    "id": "s6",
+    "words": "Halvorsen Cup Brand Film",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link title, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7273,
+  "output_tokens": 692,
+  "usd": 0.001073,
+  "ms": 3318,
+  "cached": false
+ }
+}

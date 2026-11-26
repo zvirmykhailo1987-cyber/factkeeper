@@ -1,0 +1,67 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energy-drinks.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-03-18-043-a-promotion.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Project: Lumen Energy Drinks Brand Film"
+     },
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on June 15, 2025 and continues until 14 June 2027, unless terminated earlier by either party giving not less than sixty (60) days notice in writing."
+     }
+    ],
+    "why": "Signed contract TM-2026-028 with Lumen runs until June 2027; no termination shown."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8101,
+  "output_tokens": 204,
+  "usd": 0.018242,
+  "ms": 2495,
+  "cached": false
+ }
+}

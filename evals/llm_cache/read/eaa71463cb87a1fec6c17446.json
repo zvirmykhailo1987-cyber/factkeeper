@@ -1,0 +1,177 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-matchday-live.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "31st August 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "2026-08-31",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 11,
+      "text": "| Term | 1st September 2025 - 2026-08-31 |"
+     }
+    ],
+    "why": "Order form term ends 2026-08-31, matching the statement."
+   },
+   {
+    "id": "s6",
+    "words": "€ 152,000 per annum",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€ 152,000 per annum",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 12,
+      "text": "| Fee | € 152,000 per annum |"
+     }
+    ],
+    "why": "Order form states the same fee per annum."
+   },
+   {
+    "id": "s7",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "| Signed | the 21st day of August 2025 |"
+     },
+     {
+      "source": "S22",
+      "line": 3,
+      "text": "Dated 2 July 2026"
+     }
+    ],
+    "why": "Contract was signed and running but later amended; status now unclear."
+   },
+   {
+    "id": "s8",
+    "words": "August 21, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "2025-08-21",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "| Signed | the 21st day of August 2025 |"
+     }
+    ],
+    "why": "Order form signed on the 21st of August 2025."
+   },
+   {
+    "id": "s9",
+    "words": "exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "exclusive",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 18,
+      "text": "| Exclusivity | exclusive |"
+     }
+    ],
+    "why": "Order form lists the arrangement as exclusive."
+   },
+   {
+    "id": "s10",
+    "words": "11 events",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "11 events",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 14,
+      "text": "| Deliverables | 11 events |"
+     }
+    ],
+    "why": "Order form lists 11 events as deliverables."
+   },
+   {
+    "id": "s11",
+    "words": "30 days after they are issued",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 13,
+      "text": "| Payment terms | 14 days net |"
+     },
+     {
+      "source": "S22",
+      "line": 7,
+      "text": "1. Payment terms are changed from two weeks to 30 days from invoice date."
+     }
+    ],
+    "why": "Amendment changed payment terms to 30 days from invoice date, so statement is correct now."
+   },
+   {
+    "id": "s12",
+    "words": "three months written notice",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "ninety (90) days",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 15,
+      "text": "| Notice period | ninety (90) days |"
+     }
+    ],
+    "why": "Order form states notice period is ninety days, not three months."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8630,
+  "output_tokens": 914,
+  "usd": 0.00132,
+  "ms": 3901,
+  "cached": false
+ }
+}

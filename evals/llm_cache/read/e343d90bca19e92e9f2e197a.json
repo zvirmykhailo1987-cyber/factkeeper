@@ -1,0 +1,177 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/race-weekend-film.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Velmora Bikes",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Velmora Bikes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24"
+     }
+    ],
+    "why": "Client name matches the account row in the table."
+   },
+   {
+    "id": "s2",
+    "words": "Priya Anand",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Priya Anand",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24"
+     }
+    ],
+    "why": "Table lists Priya Anand as owner of Velmora Bikes."
+   },
+   {
+    "id": "s3",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Velmora's account status; table says Customer stage only."
+   },
+   {
+    "id": "s4",
+    "words": "EUR 41,500",
+    "kind": "budget",
+    "verdict": "supported",
+    "value": "41,500 euros",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Quoted price for the Race weekend film matches the budget."
+   },
+   {
+    "id": "s5",
+    "words": "12-14 June 2026",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Shoot on 12-14 June",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+     }
+    ],
+    "why": "Shoot dates match the quoted email; weekly note confirms shoot happened."
+   },
+   {
+    "id": "s6",
+    "words": "10 July 2026",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a rough cut date for this film."
+   },
+   {
+    "id": "s7",
+    "words": "28 August 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "11 September",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "as agreed this morning, the final film arrives two weeks later than planned, on 11 September. Everything else stays as it is."
+     }
+    ],
+    "why": "Final delivery moved to 11 September in the August email."
+   },
+   {
+    "id": "s8",
+    "words": "1 April 2026 - 30 September 2026",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "We start 1 April and wrap by the end of September",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+     }
+    ],
+    "why": "Start and end of run match the quoted email; 30 September is the end-of-September date."
+   },
+   {
+    "id": "s9",
+    "words": "1 film of 18 min, 6 cutdowns",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "one 18 minute film and six cutdowns",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Deliverables match the quoted email."
+   },
+   {
+    "id": "s10",
+    "words": "Benelux and France, non-exclusive",
+    "kind": "territory",
+    "verdict": "contradicted",
+    "value": "Benelux only, non-exclusive",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "> Usage would be Benelux only, non-exclusive."
+     },
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hi Priya, would it be possible to include France in the usage? Our dealer there keeps asking. Let me know what it would cost."
+     }
+    ],
+    "why": "Agreed usage is Benelux only; France was only asked about, never agreed."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3924,
+  "output_tokens": 1369,
+  "usd": 0.001077,
+  "ms": 5328,
+  "cached": false
+ }
+}

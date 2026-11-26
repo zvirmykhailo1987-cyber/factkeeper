@@ -1,0 +1,118 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-highlights-package.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Deal ID: TM-2026-021; Deal: Wexcombe Marathon Highlights Package; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 43000; Owner: Ines Duarte; Close date: 2025-08-30; Last modified: 2026-03-06"
+     }
+    ],
+    "why": "CRM deal table lists Ines Duarte as owner of this deal."
+   },
+   {
+    "id": "s11",
+    "words": "45 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "30 days net",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "| Payment terms | 30 days net |"
+     },
+     {
+      "source": "S9",
+      "line": 8,
+      "text": "- We agreed that the old podcast studio microphones get replaced before summer. Leila Haddad approved."
+     },
+     {
+      "source": "S10",
+      "line": 8,
+      "text": "| Wexcombe Marathon | Agreed: Wexcombe Marathon pays Wexcombe Marathon Highlights Package within 45 days from now on |"
+     }
+    ],
+    "why": "Order form said 30 days net; later agreed change to 45 days supports the statement, older term superseded."
+   },
+   {
+    "id": "s12",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Deal ID: TM-2026-021; Deal: Wexcombe Marathon Highlights Package; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 43000; Owner: Ines Duarte; Close date: 2025-08-30; Last modified: 2026-03-06"
+     }
+    ],
+    "why": "CRM shows Closed won, not ongoing; no passage clearly states current status."
+   },
+   {
+    "id": "s13",
+    "words": "Italy",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "Italy",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 18,
+      "text": "| Territory | Italy |"
+     }
+    ],
+    "why": "Order form for this deal states territory Italy."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8442,
+  "output_tokens": 735,
+  "usd": 0.001212,
+  "ms": 3114,
+  "cached": false
+ }
+}

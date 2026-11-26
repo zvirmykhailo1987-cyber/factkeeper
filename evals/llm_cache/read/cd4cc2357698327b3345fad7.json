@@ -1,0 +1,56 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-newsletter.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "What we agreed with Aldermoor Racing on the newsletter.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading-like phrase; states no specific fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8542,
+  "output_tokens": 92,
+  "usd": 0.018004,
+  "ms": 1736,
+  "cached": false
+ }
+}

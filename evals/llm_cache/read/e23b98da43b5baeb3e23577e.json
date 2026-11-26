@@ -1,0 +1,126 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-matchday-live.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s7",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "| Signed | the 21st day of August 2025 |"
+     },
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Stage: Closed won"
+     }
+    ],
+    "why": "Order form signed; term 1 Sep 2025 - 31 Aug 2026 covers the page date 2026-08-06."
+   },
+   {
+    "id": "s8",
+    "words": "August 21, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 21st day of August 2025",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "| Signed | the 21st day of August 2025 |"
+     }
+    ],
+    "why": "Order form shows the same signing date."
+   },
+   {
+    "id": "s11",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "30 days from invoice date",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 13,
+      "text": "| Payment terms | 14 days net |"
+     },
+     {
+      "source": "S22",
+      "line": 7,
+      "text": "1. Payment terms are changed from two weeks to 30 days from invoice date."
+     }
+    ],
+    "why": "Amendment of 2 July 2026 changed terms from 14 days to 30 days."
+   },
+   {
+    "id": "s12",
+    "words": "three months",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "ninety (90) days",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 15,
+      "text": "| Notice period | ninety (90) days |"
+     }
+    ],
+    "why": "Notice period is 90 days; three months is not stated and is not clearly equivalent."
+   },
+   {
+    "id": "s13",
+    "words": "Halvorsen Cup",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare see-also link, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8457,
+  "output_tokens": 602,
+  "usd": 0.022934,
+  "ms": 4599,
+  "cached": false
+ }
+}

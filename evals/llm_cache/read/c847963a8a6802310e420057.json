@@ -1,0 +1,139 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-matchday-live.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This agreement is made on 30 March 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Veltrino Cycling (\"the Client\"), represented by Dario Conti."
+     }
+    ],
+    "why": "Client named in services agreement TM-2026-022."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-022",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-022",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-022"
+     }
+    ],
+    "why": "Agreement ID matches the services agreement heading."
+   },
+   {
+    "id": "s3",
+    "words": "14 Oct 26",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14 October 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The agreement takes effect on 15 April 2025 and expires on 14 October 2026."
+     }
+    ],
+    "why": "Expiry date matches 14 October 2026."
+   },
+   {
+    "id": "s4",
+    "words": "April 15, 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "15 April 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The agreement takes effect on 15 April 2025 and expires on 14 October 2026."
+     }
+    ],
+    "why": "Start date matches 15 April 2025."
+   },
+   {
+    "id": "s5",
+    "words": "Oskar Nyberg",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Dario Conti",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 12,
+      "text": "just to let you know Oskar Nyberg is our new contact at Veltrino Cycling; Dario Conti left at the end of last month."
+     },
+     {
+      "source": "S3",
+      "line": 19,
+      "text": "The Client's contact for this agreement is Dario Conti. Tallowmere's account manager is Ana Kovar."
+     }
+    ],
+    "why": "Oskar Nyberg now contact for Veltrino Cycling; older agreement named Dario Conti."
+   },
+   {
+    "id": "s6",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 7,
+      "text": "Deal ID: TM-2026-022; Deal: Veltrino Cycling Matchday Live; Account: Veltrino Cycling; Stage: Closed won; Amount (EUR): 134000; Owner: Mara Bellini; Close date: 2025-03-30; Last modified: 2026-08-11"
+     }
+    ],
+    "why": "CRM shows Closed won; no source defines a 'live' stage."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8231,
+  "output_tokens": 895,
+  "usd": 0.001271,
+  "ms": 3783,
+  "cached": false
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-podcast.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Brackwater Rowing",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement only names a client; no fact asserted."
+   },
+   {
+    "id": "s2",
+    "words": "Podcast",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Product label, not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 23,
+      "text": "The Client's contact for this agreement is Anouk Visser. Tallowmere's account manager is Jonas Keller."
+     },
+     {
+      "source": "S3",
+      "line": 17,
+      "text": "| Account manager | Ines Duarte |"
+     }
+    ],
+    "why": "Brackwater Rowing Podcast account manager: Jonas Keller per 2025 agreement; later passages not clearly changing it."
+   },
+   {
+    "id": "s4",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the stage of the Podcast deal as live."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8445,
+  "output_tokens": 391,
+  "usd": 0.00104,
+  "ms": 2558,
+  "cached": false
+ }
+}

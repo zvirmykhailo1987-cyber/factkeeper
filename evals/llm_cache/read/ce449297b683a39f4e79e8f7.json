@@ -1,0 +1,119 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/rules.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-02-16.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "within one working day",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "within one working day",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Decided (Nils): we answer clients within one working day."
+     }
+    ],
+    "why": "Decision by Nils on 12 January 2026; the four-hour idea was never adopted."
+   },
+   {
+    "id": "s1",
+    "words": "12 January 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "12 January 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 1,
+      "text": "# 12 January 2026"
+     }
+    ],
+    "why": "Note dated 12 January 2026 records the decision."
+   },
+   {
+    "id": "s1",
+    "words": "Nils Aronsen",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Nils",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Decided (Nils): we answer clients within one working day."
+     }
+    ],
+    "why": "Nils is named as the decider."
+   },
+   {
+    "id": "s2",
+    "words": "No work without a signed order",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "no work starts without a signed order",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Decided by Pia: no work starts without a signed order."
+     }
+    ],
+    "why": "Same rule decided by Pia."
+   },
+   {
+    "id": "s2",
+    "words": "9 February 2026",
+    "kind": "decided_on",
+    "verdict": "contradicted",
+    "value": "16 February 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 1,
+      "text": "# 16 February 2026"
+     }
+    ],
+    "why": "The decision note is dated 16 February, not 9 February."
+   },
+   {
+    "id": "s2",
+    "words": "Pia Voll",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Pia",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Decided by Pia: no work starts without a signed order."
+     }
+    ],
+    "why": "Pia decided it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2925,
+  "output_tokens": 621,
+  "usd": 0.01206,
+  "ms": 4136,
+  "cached": false
+ }
+}

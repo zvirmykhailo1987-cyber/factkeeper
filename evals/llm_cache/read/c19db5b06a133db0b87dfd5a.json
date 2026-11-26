@@ -1,0 +1,111 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Kestrel Footwear Srl",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source mentions Kestrel Footwear Srl; sources say Kestrel Footwear BV."
+   },
+   {
+    "id": "s6",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Kestrel Footwear BV."
+     }
+    ],
+    "why": "Client name matches the order form party Kestrel Footwear BV."
+   },
+   {
+    "id": "s7",
+    "words": "Lumen Energy Drinks",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks Ltd."
+     }
+    ],
+    "why": "Client name matches the order form party Lumen Energy Drinks Ltd."
+   },
+   {
+    "id": "s8",
+    "words": "Lumen Enery Drinks",
+    "kind": "other",
+    "verdict": "contradicted",
+    "value": "Lumen Energy Drinks",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks Ltd."
+     }
+    ],
+    "why": "Misspelled client name; sources spell it Lumen Energy Drinks."
+   },
+   {
+    "id": "s9",
+    "words": "Northgate Athletics",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Northgate Athletics",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Northgate Athletics AS"
+     }
+    ],
+    "why": "Client name matches the contract party Northgate Athletics AS."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8222,
+  "output_tokens": 635,
+  "usd": 0.00114,
+  "ms": 2634,
+  "cached": false
+ }
+}

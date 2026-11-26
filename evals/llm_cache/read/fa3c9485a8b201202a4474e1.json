@@ -1,0 +1,202 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/ostrava-hoops-newsletter.html",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Metadata label, not a fact about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "Ostrava Hoops",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ostrava Hoops",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Ostrava Hoops"
+     }
+    ],
+    "why": "Contract names Ostrava Hoops as the client."
+   },
+   {
+    "id": "s3",
+    "words": "TM-2026-023",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-023",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Reference: TM-2026-023"
+     }
+    ],
+    "why": "Contract reference matches the statement."
+   },
+   {
+    "id": "s4",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive sentence, no checkable fact."
+   },
+   {
+    "id": "s5",
+    "words": "the Nordics",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "the Nordics",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "5. Territory. The licence covers the Nordics."
+     }
+    ],
+    "why": "Contract territory is the Nordics."
+   },
+   {
+    "id": "s6",
+    "words": "€23k per year",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€ 23,000 per annum",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays € 23,000 per annum. Payment is due 30 days after the date of invoice."
+     }
+    ],
+    "why": "Contract annual fee is €23,000."
+   },
+   {
+    "id": "s7",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Contract is in force for its term."
+   },
+   {
+    "id": "s8",
+    "words": "€2.5k",
+    "kind": "deposit",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives an upfront payment amount."
+   },
+   {
+    "id": "s9",
+    "words": "7.5%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for this deal."
+   },
+   {
+    "id": "s10",
+    "words": "30th September 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 September 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Contract end date is 30 September 2026."
+   },
+   {
+    "id": "s11",
+    "words": "60 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Contract notice period is 60 days."
+   },
+   {
+    "id": "s12",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "6. Representatives. On the client's side: Paloma Vega. On the producer's side: Jonas Keller, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Jonas Keller as producer account lead."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8779,
+  "output_tokens": 1240,
+  "usd": 0.001498,
+  "ms": 4725,
+  "cached": false
+ }
+}

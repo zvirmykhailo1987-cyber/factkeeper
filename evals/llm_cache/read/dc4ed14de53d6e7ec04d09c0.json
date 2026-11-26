@@ -1,0 +1,77 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/aldermoor-racing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Emma Lindqvist",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Emma Lindqvist",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Account: Aldermoor Racing; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Emma Lindqvist; Account owner: Owen Brightwell; Last modified: 2026-05-12"
+     },
+     {
+      "source": "S14",
+      "line": 8,
+      "text": "heads up, Sofia Marchetti left Aldermoor Racing. talk to Emma Lindqvist from now on"
+     }
+    ],
+    "why": "Primary contact listed as Emma Lindqvist; she took over after Sofia left."
+   },
+   {
+    "id": "s6",
+    "words": "Aldermoor Racing Newsletter",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a title/navigation label, not a factual claim."
+   },
+   {
+    "id": "s7",
+    "words": "Aldermoor Racing Docuseries",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a title/navigation label, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6252,
+  "output_tokens": 407,
+  "usd": 0.000829,
+  "ms": 2420,
+  "cached": false
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-brand-film.html",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-amendment-2026-01-19.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-21-034-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-037-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "Halvorsen Cup",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Deal ID: TM-2026-029; Deal: Halvorsen Cup Brand Film; Account: Halvorsen Cup; Stage: Closed won; Amount (EUR): 55000; Owner: Samir Okafor; Close date: 2025-03-06; Last modified: 2026-09-08"
+     }
+    ],
+    "why": "CRM lists Halvorsen Cup as account for this deal."
+   },
+   {
+    "id": "s4",
+    "words": "Halvorsen Cup",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Tallowmere will produce the Halvorsen Cup Brand Film for the Client. The services comprise four films."
+     }
+    ],
+    "why": "Agreement says Tallowmere produces the film for Halvorsen Cup S.r.l."
+   },
+   {
+    "id": "s7",
+    "words": "14/06/2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14.6.2027",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "This is to confirm that the term of Halvorsen Cup Brand Film has been extended until 14.6.2027."
+     },
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "The agreement takes effect on March 15, 2025 and expires on March 14, 2027."
+     }
+    ],
+    "why": "Later email confirms extension to 14 June 2027, replacing March 2027."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8254,
+  "output_tokens": 532,
+  "usd": 0.021828,
+  "ms": 3913,
+  "cached": false
+ }
+}

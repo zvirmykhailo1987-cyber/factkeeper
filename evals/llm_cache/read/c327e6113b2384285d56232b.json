@@ -1,0 +1,62 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/how-we-work.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "one account manager",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "General operating policy, not a checkable client fact about a specific value."
+   },
+   {
+    "id": "s2",
+    "words": "Write decisions down the same day",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A process instruction, not a fact."
+   },
+   {
+    "id": "s3",
+    "words": "Two people check every export",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A process instruction, not a fact."
+   },
+   {
+    "id": "s4",
+    "words": "See expenses",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A pointer to another page, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3479,
+  "output_tokens": 268,
+  "usd": 0.000482,
+  "ms": 1495,
+  "cached": false
+ }
+}

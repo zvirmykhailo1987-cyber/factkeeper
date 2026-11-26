@@ -1,0 +1,241 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/skerry-film.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Skerry Regatta",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Skerry Regatta",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Northern Relay AS and Skerry Regatta, 27 February 2026"
+     }
+    ],
+    "why": "Client named in the film agreement."
+   },
+   {
+    "id": "s2",
+    "words": "NR-2026-04",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "NR-2026-04",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Film agreement NR-2026-04"
+     }
+    ],
+    "why": "Agreement identifier matches."
+   },
+   {
+    "id": "s3",
+    "words": "50-minute",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "about 50 minutes",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The client commissions a film of about 50 minutes on the hundredth regatta and pays EUR 88,000 in total, of which EUR 29,333 on signature."
+     }
+    ],
+    "why": "Film length stated as about 50 minutes."
+   },
+   {
+    "id": "s4",
+    "words": "61,000 euros",
+    "kind": "budget",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a production budget of 61,000."
+   },
+   {
+    "id": "s5",
+    "words": "88,000 euros",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 88,000",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "pays EUR 88,000 in total, of which EUR 29,333 on signature"
+     }
+    ],
+    "why": "Total price matches the agreement."
+   },
+   {
+    "id": "s6",
+    "words": "29,333",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "EUR 29,333",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "of which EUR 29,333 on signature"
+     }
+    ],
+    "why": "Upfront payment matches the agreement."
+   },
+   {
+    "id": "s7",
+    "words": "15 September 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "29 September 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The rough cut is due on 15 September 2026"
+     },
+     {
+      "source": "S8",
+      "line": 10,
+      "text": "- rough cut: 29 September (two weeks later than planned)"
+     }
+    ],
+    "why": "August mail moved rough cut to 29 September."
+   },
+   {
+    "id": "s8",
+    "words": "30 November 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "30 November 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "the final film has to be delivered by 30 November 2026"
+     },
+     {
+      "source": "S8",
+      "line": 11,
+      "text": "- final delivery stays 30 November"
+     }
+    ],
+    "why": "Final delivery date confirmed and unchanged."
+   },
+   {
+    "id": "s9",
+    "words": "12 December 2026",
+    "kind": "launch",
+    "verdict": "stale",
+    "value": "19 December 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The premiere takes place on 12 December 2026."
+     },
+     {
+      "source": "S8",
+      "line": 12,
+      "text": "- premiere: the boathouse is taken on the 12th, so it becomes 19 December 2026"
+     }
+    ],
+    "why": "Premiere moved to 19 December in August mail."
+   },
+   {
+    "id": "s10",
+    "words": "Eirik Dahl",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Eirik Dahl",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Britta Holm (client) and Eirik Dahl (Northern Relay) are responsible."
+     }
+    ],
+    "why": "Eirik Dahl is responsible on our side."
+   },
+   {
+    "id": "s11",
+    "words": "Britta Holm",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Britta Holm",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Britta Holm (client) and Eirik Dahl (Northern Relay) are responsible."
+     }
+    ],
+    "why": "Britta Holm is the client's contact."
+   },
+   {
+    "id": "s12",
+    "words": "2 March 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2 March 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Work starts on 2 March 2026"
+     }
+    ],
+    "why": "Start date matches the agreement."
+   },
+   {
+    "id": "s13",
+    "words": "31 December 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "everything is finished by 31 December 2026"
+     }
+    ],
+    "why": "End date matches the agreement."
+   },
+   {
+    "id": "s14",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current production status."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3830,
+  "output_tokens": 1526,
+  "usd": 0.001146,
+  "ms": 5593,
+  "cached": false
+ }
+}

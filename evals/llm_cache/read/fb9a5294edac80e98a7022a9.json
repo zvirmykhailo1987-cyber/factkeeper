@@ -1,0 +1,53 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Extra Time, Backline, Dugout Diaries",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Extra Time, Backline, Dugout Diaries",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 6,
+      "text": "Property: the podcast \"Extra Time\""
+     },
+     {
+      "source": "S1",
+      "line": 1,
+      "text": "# Production contract \"Backline\""
+     },
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "- Dugout Diaries: numbers are poor, Marcus suggests stopping after the season. No decision."
+     }
+    ],
+    "why": "All three shows are Ninety Two productions; Dugout Diaries was cancelled but is still listed."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3135,
+  "output_tokens": 233,
+  "usd": 0.0086,
+  "ms": 2800,
+  "cached": false
+ }
+}

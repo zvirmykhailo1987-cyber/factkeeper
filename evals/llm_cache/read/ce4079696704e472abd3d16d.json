@@ -1,0 +1,91 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-newsletter.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Aldermoor Racing",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Aldermoor Racing",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Deal ID: TM-2026-015; Deal: Aldermoor Racing Newsletter; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 28000; Owner: Owen Brightwell; Close date: 2024-12-15; Last modified: 2026-09-14"
+     }
+    ],
+    "why": "Client named as Aldermoor Racing in CRM account field."
+   },
+   {
+    "id": "s3",
+    "words": "13 issues",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "17 issues",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "as discussed, our offer for the Aldermoor Racing Newsletter: 13 issues, fee 28k EUR per annum, running from 1 Jan 25 to 31 December 2026. Payment 45 days after invoice. Launch on 28 April 2026."
+     },
+     {
+      "source": "S16",
+      "line": 8,
+      "text": "Aldermoor Racing confirmed the bigger package: 17 issues instead of 13 editions."
+     }
+    ],
+    "why": "Original 13 issues agreed; later confirmed package changed it to 17."
+   },
+   {
+    "id": "s4",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the Aldermoor Racing Newsletter."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8649,
+  "output_tokens": 507,
+  "usd": 0.001118,
+  "ms": 2503,
+  "cached": false
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-newsletter.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "31st December 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "running from 1 Jan 25 to 31 December 2026"
+     },
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "We accept. Looking forward to working together."
+     }
+    ],
+    "why": "Offer ending 31 December 2026 was accepted in S3."
+   },
+   {
+    "id": "s6",
+    "words": "Owen Brightwell",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Owen Brightwell",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Deal ID: TM-2026-015; Deal: Aldermoor Racing Newsletter; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 28000; Owner: Owen Brightwell; Close date: 2024-12-15; Last modified: 2026-09-14"
+     }
+    ],
+    "why": "Deal owner is Owen Brightwell per CRM deal record."
+   },
+   {
+    "id": "s7",
+    "words": "01/01/2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 January 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "running from 1 Jan 25 to 31 December 2026"
+     }
+    ],
+    "why": "Accepted offer starts 1 Jan 2025."
+   },
+   {
+    "id": "s8",
+    "words": "28.4.2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "28 April 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "Launch on 28 April 2026."
+     }
+    ],
+    "why": "Accepted offer launch date is 28 April 2026."
+   },
+   {
+    "id": "s9",
+    "words": "Helena Strand",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Helena Strand as contact; primary contact is Emma Lindqvist."
+   },
+   {
+    "id": "s10",
+    "words": "€28,000 annually",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "28k EUR per annum",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "fee 28k EUR per annum"
+     },
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Amount (EUR): 28000"
+     }
+    ],
+    "why": "Accepted offer and CRM both give 28,000 EUR per annum."
+   },
+   {
+    "id": "s11",
+    "words": "Aldermoor Racing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation reference, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8162,
+  "output_tokens": 844,
+  "usd": 0.001238,
+  "ms": 3225,
+  "cached": false
+ }
+}

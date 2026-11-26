@@ -1,0 +1,148 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions.md",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-05-22.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "14 January 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "14 January 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 1,
+      "text": "# Minutes 14 January 2026"
+     }
+    ],
+    "why": "Minutes dated 14 January 2026 record the host platform decision."
+   },
+   {
+    "id": "s1-move",
+    "words": "Move all shows to the new host platform",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "all shows move to the new host platform",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Decision: all shows move to the new host platform by the end of February."
+     }
+    ],
+    "why": "Minutes record the decision to move all shows to the new host platform."
+   },
+   {
+    "id": "s1-status",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states whether the platform move is still in force."
+   },
+   {
+    "id": "s2",
+    "words": "3 March 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "3 March 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 1,
+      "text": "# Minutes 3 March 2026"
+     }
+    ],
+    "why": "Minutes dated 3 March 2026 record the betting sponsor decision."
+   },
+   {
+    "id": "s2-what",
+    "words": "No betting sponsors",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "no betting sponsors on any of our shows",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Decision: no betting sponsors on any of our shows."
+     }
+    ],
+    "why": "Minutes record no betting sponsors on any show."
+   },
+   {
+    "id": "s2-status",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "we stay out",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Betting sponsors: confirmed, we stay out (see 3 March)."
+     }
+    ],
+    "why": "The 20 April minutes confirm the betting sponsor decision still holds."
+   },
+   {
+    "id": "s3",
+    "words": "22 May 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "22 May 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Minutes 22 May 2026"
+     }
+    ],
+    "why": "Minutes dated 22 May 2026 record the release day decision."
+   },
+   {
+    "id": "s3-what",
+    "words": "Release on Tuesdays",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "we release on Tuesdays instead of Thursdays",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Decision: we release on Tuesdays instead of Thursdays."
+     }
+    ],
+    "why": "Minutes record the switch to Tuesday releases."
+   },
+   {
+    "id": "s3-status",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states whether the Tuesday release decision is still in force."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2231,
+  "output_tokens": 937,
+  "usd": 0.000692,
+  "ms": 3508,
+  "cached": false
+ }
+}

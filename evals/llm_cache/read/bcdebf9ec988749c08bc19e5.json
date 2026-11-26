@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1-1",
+    "words": "Arctic Biathlon",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Arctic Biathlon",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "between Northern Relay AS and Arctic Biathlon Oy, signed on 14 October 2025"
+     }
+    ],
+    "why": "Agreement names Arctic Biathlon as the client."
+   },
+   {
+    "id": "s1-2",
+    "words": "Skerry Regatta",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Skerry Regatta",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Northern Relay AS and Skerry Regatta, 27 February 2026"
+     }
+    ],
+    "why": "Film agreement names Skerry Regatta as client."
+   },
+   {
+    "id": "s1-3",
+    "words": "Copperhill Curling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Copperhill Curling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "between Northern Relay AS and Copperhill Curling"
+     }
+    ],
+    "why": "Newsletter agreement names Copperhill Curling."
+   },
+   {
+    "id": "s1-4",
+    "words": "Tarn Triathlon",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Tarn Triathlon",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027."
+     }
+    ],
+    "why": "Podcast deal with Tarn Triathlon; accepted by reply 'Works for us'."
+   },
+   {
+    "id": "s2-1",
+    "words": "Sunniva Moe",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Sunniva Moe",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "Contact at Northern Relay: Sunniva Moe."
+     }
+    ],
+    "why": "Sunniva Moe is a Northern Relay person named in the agreement."
+   },
+   {
+    "id": "s2-2",
+    "words": "team",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a location label, not a fact about people."
+   },
+   {
+    "id": "s4-1",
+    "words": "quote template",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a quote template."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3819,
+  "output_tokens": 787,
+  "usd": 0.000775,
+  "ms": 3544,
+  "cached": false
+ }
+}

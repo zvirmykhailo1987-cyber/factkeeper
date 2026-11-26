@@ -1,0 +1,15 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/money.csv",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-04-20.md"
+ ],
+ "cut": 920
+}

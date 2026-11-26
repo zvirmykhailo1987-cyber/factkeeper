@@ -1,0 +1,62 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-docuseries.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "active",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "ended",
+    "quotes": [
+     {
+      "source": "S11",
+      "line": 8,
+      "text": "We hereby confirm the termination of the agreement; Kestrel Footwear Docuseries has ended."
+     }
+    ],
+    "why": "Termination email of 14 Sep 2026 says the docuseries has ended."
+   },
+   {
+    "id": "s14",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "| Parties | Tallowmere Sport & Media and Kestrel Footwear BV |"
+     }
+    ],
+    "why": "Kestrel Footwear is the client account linked to the docuseries."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4279,
+  "output_tokens": 260,
+  "usd": 0.000558,
+  "ms": 2046,
+  "cached": false
+ }
+}

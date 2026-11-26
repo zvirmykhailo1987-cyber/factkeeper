@@ -1,0 +1,136 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions/decision-log.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "2026-05-25",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "25 May 2026",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 4,
+      "text": "Date: 25 May 2026"
+     }
+    ],
+    "why": "Minutes dated 25 May 2026 record the decision."
+   },
+   {
+    "id": "s5",
+    "words": "Mara Bellini",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 6,
+      "text": "Resolved: all shoots and edit bookings go into a single shared calendar, approved by Mara Bellini."
+     }
+    ],
+    "why": "Minutes say approved by Mara Bellini."
+   },
+   {
+    "id": "s5",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in force",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 6,
+      "text": "Resolved: all shoots and edit bookings go into a single shared calendar, approved by Mara Bellini."
+     }
+    ],
+    "why": "Resolved with no later source revoking it."
+   },
+   {
+    "id": "s6",
+    "words": "2026-07-13",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "13 July 2026",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 3,
+      "text": "Date: 13 July 2026"
+     }
+    ],
+    "why": "Meeting dated 13 July 2026 records the decision."
+   },
+   {
+    "id": "s6",
+    "words": "Jonas Keller",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 8,
+      "text": "| Decisions | We agreed that we stop producing printed match programmes after the winter season. Jonas Keller approved. |"
+     }
+    ],
+    "why": "Jonas Keller approved the decision."
+   },
+   {
+    "id": "s6",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in force",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 8,
+      "text": "| Decisions | We agreed that we stop producing printed match programmes after the winter season. Jonas Keller approved. |"
+     }
+    ],
+    "why": "Agreed and no later source revokes it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8446,
+  "output_tokens": 696,
+  "usd": 0.023852,
+  "ms": 4324,
+  "cached": false
+ }
+}

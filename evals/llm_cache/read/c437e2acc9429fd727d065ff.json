@@ -1,0 +1,94 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/granata-tennis-academy.html",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "type: client",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Granata Tennis Academy GmbH"
+     }
+    ],
+    "why": "Granata is the client in the contract."
+   },
+   {
+    "id": "s4",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S16",
+      "line": 10,
+      "text": "We would inform you that Mara Bellini has been appointed account manager for Granata Tennis Academy Social Retainer."
+     }
+    ],
+    "why": "Appointed account manager in June 2026, later than Piotr's ownership."
+   },
+   {
+    "id": "s6",
+    "words": "active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "active",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "The contract starts on the 1st day of January 2025 and continues until December 31, 2026"
+     },
+     {
+      "source": "S24",
+      "line": 4,
+      "text": "Could we stretch Granata Tennis Academy Social Retainer to 2027-05-02? No decision yet."
+     }
+    ],
+    "why": "Contract runs to end 2026; no termination noted, still discussed in October 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7698,
+  "output_tokens": 417,
+  "usd": 0.019566,
+  "ms": 4021,
+  "cached": false
+ }
+}

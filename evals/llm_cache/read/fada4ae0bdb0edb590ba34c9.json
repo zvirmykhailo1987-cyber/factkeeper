@@ -1,0 +1,120 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-05-18-023-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s9",
+    "words": "Podcast Producer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Podcast Producer",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Name: Owen Brightwell; Email: owen.brightwell@tallowmere.example; Role: Podcast Producer; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Owen Brightwell's role listed as Podcast Producer in the directory."
+   },
+   {
+    "id": "s9-since",
+    "words": "2021",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Owen Brightwell's start year."
+   },
+   {
+    "id": "s10",
+    "words": "Legal Counsel",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Legal Counsel",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "Name: Nadia Verhoeven; Email: nadia.verhoeven@tallowmere.example; Role: Legal Counsel; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Nadia Verhoeven's role listed as Legal Counsel in the directory."
+   },
+   {
+    "id": "s10-since",
+    "words": "2019",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Nadia Verhoeven's start year."
+   },
+   {
+    "id": "s11",
+    "words": "Account Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Account Manager",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Name: Samir Okafor; Email: samir.okafor@tallowmere.example; Role: Account Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Samir Okafor's role listed as Account Manager in the directory."
+   },
+   {
+    "id": "s11-since",
+    "words": "2022",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Samir Okafor's start year."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8284,
+  "output_tokens": 650,
+  "usd": 0.001153,
+  "ms": 2671,
+  "cached": false
+ }
+}

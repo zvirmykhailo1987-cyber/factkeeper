@@ -1,0 +1,131 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Managing Partner",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Managing Partner",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Employee: Rosa Lindgren; E-mail: rosa@slateandsound.example; Position: Managing Partner; Changed: 2025-01-10"
+     }
+    ],
+    "why": "Position of Rosa Lindgren matches the table."
+   },
+   {
+    "id": "s1b",
+    "words": "Founder",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Rosa Lindgren as founder."
+   },
+   {
+    "id": "s2",
+    "words": "Head of Audio",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Audio",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Employee: Callum Drew; E-mail: callum@slateandsound.example; Position: Head of Audio; Changed: 2025-01-10"
+     }
+    ],
+    "why": "Position of Callum Drew matches the table."
+   },
+   {
+    "id": "s3",
+    "words": "Senior Producer",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Executive Producer",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 6,
+      "text": "2. People. Wiktor becomes Executive Producer on 1 May."
+     },
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Employee: Wiktor Baran; E-mail: wiktor@slateandsound.example; Position: Senior Producer; Changed: 2025-01-10"
+     }
+    ],
+    "why": "Older table says Senior Producer; later meeting made him Executive Producer."
+   },
+   {
+    "id": "s3b",
+    "words": "Works from Gdynia",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage says where Wiktor Baran works."
+   },
+   {
+    "id": "s4",
+    "words": "Finance Lead",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Finance Lead",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Employee: Mei Tanaka; E-mail: mei@slateandsound.example; Position: Finance Lead; Changed: 2025-01-10"
+     }
+    ],
+    "why": "Position of Mei Tanaka matches the table."
+   },
+   {
+    "id": "s5",
+    "words": "Sound Engineer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Sound Engineer",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 6,
+      "text": "Employee: Dele Adeyemi; E-mail: dele@slateandsound.example; Position: Sound Engineer; Changed: 2025-01-10"
+     }
+    ],
+    "why": "Position of Dele Adeyemi matches the table."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4815,
+  "output_tokens": 881,
+  "usd": 0.000922,
+  "ms": 3834,
+  "cached": false
+ }
+}

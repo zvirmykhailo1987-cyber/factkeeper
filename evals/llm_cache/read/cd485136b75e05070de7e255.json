@@ -1,0 +1,57 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s8",
+    "words": "Lumen Enery Drinks",
+    "kind": "other",
+    "verdict": "contradicted",
+    "value": "Lumen Energy Drinks",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "Deal ID: TM-2026-031; Deal: Lumen Energy Drinks Training Clips; Account: Lumen Energy Drinks; Stage: Closed won; Amount (EUR): 33000; Owner: Tomas Reyes; Close date: 2025-05-27; Last modified: 2026-10-07"
+     }
+    ],
+    "why": "Client name is spelled 'Lumen Energy Drinks' in sources, not 'Enery'."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8054,
+  "output_tokens": 233,
+  "usd": 0.018438,
+  "ms": 2611,
+  "cached": false
+ }
+}

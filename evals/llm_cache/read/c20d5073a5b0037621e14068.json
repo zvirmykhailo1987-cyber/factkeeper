@@ -1,0 +1,144 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Matchday audio and a weekly podcast",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes what Bexmoor Rugby services are."
+   },
+   {
+    "id": "s2",
+    "words": "Callum Drew",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Callum Drew",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Relationship owner table names Callum Drew for Bexmoor Rugby."
+   },
+   {
+    "id": "s3",
+    "words": "Siobhan Daly",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Siobhan Daly",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "To: Siobhan Daly <siobhan.daly@bexmoorrugby.example>"
+     }
+    ],
+    "why": "Client-side correspondent for Bexmoor Rugby is Siobhan Daly."
+   },
+   {
+    "id": "s4",
+    "words": "Live",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the Bexmoor Rugby status as Live; the table says Active."
+   },
+   {
+    "id": "s5",
+    "words": "£3,200 a month",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "£3,200 a month",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 6,
+      "text": "Callum, the board signed it off last night. From April we pay £3,200 a month rather than £2,900 and you add the women's show. Thanks for waiting."
+     }
+    ],
+    "why": "Later March 2026 email from the client sets £3,200 a month from April."
+   },
+   {
+    "id": "s6",
+    "words": "30 June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "podcast plus matchday audio for Bexmoor Rugby at £2,900 a month, from 1 July this year for two seasons, so up to the 30th of June 2027."
+     }
+    ],
+    "why": "Agreed term runs up to 30 June 2027, and no later passage changes it."
+   },
+   {
+    "id": "s7",
+    "words": "21",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "21",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "You settle our invoices inside 21 days."
+     }
+    ],
+    "why": "Recap email says client settles invoices within 21 days."
+   },
+   {
+    "id": "s8",
+    "words": "Back to the index.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation text, not a fact."
+   },
+   {
+    "id": "s9",
+    "words": "See also Bexmoor RFC.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation text, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4626,
+  "output_tokens": 973,
+  "usd": 0.000949,
+  "ms": 3773,
+  "cached": false
+ }
+}

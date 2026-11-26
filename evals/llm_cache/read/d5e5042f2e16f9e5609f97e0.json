@@ -1,0 +1,97 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sheets/deal-sheet.csv",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4",
+    "words": "7000",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "EUR 7000 a month",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 8,
+      "text": "| Kestrel Footwear | Kestrel Footwear Podcast - new fee EUR 7000 a month, confirmed by Lukas |"
+     }
+    ],
+    "why": "Fee is now EUR 7000 a month, not a one-off EUR 7000 total; statement drops the monthly basis."
+   },
+   {
+    "id": "s4-owner",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Deal ID: TM-2026-016; Deal: Kestrel Footwear Podcast; Account: Kestrel Footwear; Stage: Closed won; Amount (EUR): 7000; Owner: Jonas Keller; Close date: 2024-12-18; Last modified: 2026-08-15"
+     }
+    ],
+    "why": "CRM deal record lists Jonas Keller as owner."
+   },
+   {
+    "id": "s4-end",
+    "words": "2026-12-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "December 31, 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "as discussed, our offer for the Kestrel Footwear Podcast: 16 episodes, fee €6k per month, running from January 1, 2025 to December 31, 2026. Payment 30 days after invoice."
+     }
+    ],
+    "why": "Offer runs to December 31, 2026; accepted by S2 confirmation."
+   },
+   {
+    "id": "s4-status",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current status of the deal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8397,
+  "output_tokens": 593,
+  "usd": 0.001136,
+  "ms": 2982,
+  "cached": false
+ }
+}

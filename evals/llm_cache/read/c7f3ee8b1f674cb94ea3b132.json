@@ -1,0 +1,185 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/sierra-trail.md",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "five races",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "five races",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "The studio films five races."
+     }
+    ],
+    "why": "Contract states five races; season dates match May to October loosely, count matches."
+   },
+   {
+    "id": "s1",
+    "words": "May to October",
+    "kind": "term",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the season months as May to October."
+   },
+   {
+    "id": "s1",
+    "words": "Mountain running",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes the sport as mountain running."
+   },
+   {
+    "id": "s2",
+    "words": "54.000 €",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 54.000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "The fee is EUR 54.000 for the season, travel expenses on top."
+     }
+    ],
+    "why": "Season fee matches the 2026 service contract; S6 confirms same price."
+   },
+   {
+    "id": "s3",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Payment within 60 days after each invoice."
+     }
+    ],
+    "why": "Contract confirms payment within 60 days after each invoice."
+   },
+   {
+    "id": "s4",
+    "words": "Hana",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Hana Cerna is responsible for the studio and Marti Soler for the association."
+     }
+    ],
+    "why": "Hana is the studio's responsible person for this client."
+   },
+   {
+    "id": "s4",
+    "words": "Martí Soler",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Nuria Vidal",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "I leave the organisation at the end of the month, my colleague Nuria Vidal will be your contact from 1 September on."
+     },
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Hana Cerna is responsible for the studio and Marti Soler for the association."
+     }
+    ],
+    "why": "Marti Soler left; Nuria Vidal became contact from 1 September 2026."
+   },
+   {
+    "id": "s5",
+    "words": "31 October 2026",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "31 October 2027",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "So the Sierra Trail Series continues with you through 31 October 2027"
+     },
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "The contract starts on 1 April 2026 and finishes on 31 October 2026"
+     }
+    ],
+    "why": "Option taken; the end date was extended to 31 October 2027."
+   },
+   {
+    "id": "s5",
+    "words": "1 September 2026",
+    "kind": "notice_by",
+    "verdict": "supported",
+    "value": "1 September 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "the association can extend it by one year if it says so before 1 September 2026."
+     }
+    ],
+    "why": "Option deadline date matches the contract."
+   },
+   {
+    "id": "s6",
+    "words": "exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "exclusive",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Filming rights are exclusive."
+     }
+    ],
+    "why": "Contract states filming rights are exclusive."
+   },
+   {
+    "id": "s7",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Status field is a system marker; no passage states the account is live."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3464,
+  "output_tokens": 1153,
+  "usd": 0.000923,
+  "ms": 4856,
+  "cached": false
+ }
+}

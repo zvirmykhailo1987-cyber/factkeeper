@@ -1,0 +1,106 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/aldermoor-racing.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Owen Brightwell",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Owen Brightwell",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 9,
+      "text": "Name: Owen Brightwell; Email: owen.brightwell@tallowmere.example; Role: Podcast Producer; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Statement says owner is Owen Brightwell; sources show Owen as Newsletter account manager, not owner of the Newsletter account."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "We accept. Looking forward to working together."
+     }
+    ],
+    "why": "Sources show the Aldermoor Racing Newsletter offer accepted, so the account is a client."
+   },
+   {
+    "id": "s3",
+    "words": "motorsport team",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "motorsport team",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Account: Aldermoor Racing; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Emma Lindqvist; Account owner: Owen Brightwell; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "CRM record lists Aldermoor Racing's industry as motorsport team."
+   },
+   {
+    "id": "s4",
+    "words": "aldermoorrac.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "aldermoorrac.example",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Account: Aldermoor Racing; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Emma Lindqvist; Account owner: Owen Brightwell; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "CRM record gives the domain aldermoorrac.example for Aldermoor Racing."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8449,
+  "output_tokens": 648,
+  "usd": 0.001169,
+  "ms": 2814,
+  "cached": false
+ }
+}

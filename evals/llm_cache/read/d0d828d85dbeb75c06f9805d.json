@@ -1,0 +1,109 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-matchday-live.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Halvorsen Cup",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Account: Halvorsen Cup"
+     }
+    ],
+    "why": "Client name appears as account in CRM table."
+   },
+   {
+    "id": "s2",
+    "words": "Matchday Live",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup Matchday Live",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "| Project | Halvorsen Cup Matchday Live |"
+     }
+    ],
+    "why": "Order form names the project Halvorsen Cup Matchday Live."
+   },
+   {
+    "id": "s3",
+    "words": "Ana Kovar",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "| Account manager | Ana Kovar |"
+     }
+    ],
+    "why": "Order form lists Ana Kovar as account manager."
+   },
+   {
+    "id": "s4",
+    "words": "1 Sep 25",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1st September 2025",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "| Term | 1st September 2025 - 2026-08-31 |"
+     }
+    ],
+    "why": "Term starts 1 September 2025 per the order form."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8684,
+  "output_tokens": 449,
+  "usd": 0.001093,
+  "ms": 2086,
+  "cached": false
+ }
+}

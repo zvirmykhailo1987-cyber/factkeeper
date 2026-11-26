@@ -1,0 +1,80 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/kestrel-footwear-srl.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "kestrelfoo.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "kestrelfoo.example",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 9,
+      "text": "Account: Kestrel Footwear BV; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Helena Strand; Account owner: Jonas Keller; Last modified: 2025-10-25"
+     }
+    ],
+    "why": "Domain for Kestrel Footwear appears in the account table."
+   },
+   {
+    "id": "s2",
+    "words": "Sponsor brand",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "sponsor brand",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 9,
+      "text": "Account: Kestrel Footwear BV; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Helena Strand; Account owner: Jonas Keller; Last modified: 2025-10-25"
+     }
+    ],
+    "why": "Industry of Kestrel Footwear is listed as sponsor brand."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "terminated",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 8,
+      "text": "We hereby confirm the termination of the agreement; Kestrel Footwear Docuseries has ended."
+     }
+    ],
+    "why": "Later email confirms termination of the Kestrel agreement, so status is no longer client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5533,
+  "output_tokens": 483,
+  "usd": 0.000795,
+  "ms": 2187,
+  "cached": false
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/who.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml",
+  "sources/notes/2026-05-18.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Editor in Chief",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Editor in Chief",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Name: Agnes Pohl; Email: agnes@paperlane.example; Title: Editor in Chief"
+     }
+    ],
+    "why": "Source table gives Agnes Pohl's title as Editor in Chief."
+   },
+   {
+    "id": "s2",
+    "words": "Commercial Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Commercial Director",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Name: Vikram Shah; Email: vikram@paperlane.example; Title: Commercial Director"
+     }
+    ],
+    "why": "Source table gives Vikram Shah's title as Commercial Director."
+   },
+   {
+    "id": "s3",
+    "words": "Production Manager",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Head of Operations",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Lotte is leaving production: from June she is our Head of Operations."
+     },
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Name: Lotte Maes; Email: lotte@paperlane.example; Title: Production Manager"
+     }
+    ],
+    "why": "Newer May 2026 note moves Lotte Maes to Head of Operations from June."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3296,
+  "output_tokens": 439,
+  "usd": 0.000549,
+  "ms": 2421,
+  "cached": false
+ }
+}

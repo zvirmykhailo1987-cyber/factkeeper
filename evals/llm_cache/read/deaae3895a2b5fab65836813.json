@@ -1,0 +1,142 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/granata-tennis-academy-social-retainer.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s9",
+    "words": "Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Social Retainer",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Project: Granata Tennis Academy Social Retainer"
+     }
+    ],
+    "why": "Project name matches the contract for Granata Tennis Academy."
+   },
+   {
+    "id": "s10",
+    "words": "60 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "sixty (60) days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "unless terminated earlier by either party giving not less than sixty (60) days notice in writing."
+     }
+    ],
+    "why": "Contract states 60 days notice for termination."
+   },
+   {
+    "id": "s11",
+    "words": "Benelux",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "Benelux",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "4. Territory. The licence covers Benelux."
+     }
+    ],
+    "why": "Territory in the contract is Benelux."
+   },
+   {
+    "id": "s12",
+    "words": "60 days after they are issued",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "60 days after the date of invoice",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "Payment is due 60 days after the date of invoice."
+     }
+    ],
+    "why": "Contract sets payment due 60 days after invoice date; no later change for this deal."
+   },
+   {
+    "id": "s13",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "5. Rights. Nothing in this agreement grants exclusivity; the licence is non-exclusive."
+     }
+    ],
+    "why": "Contract states the licence is non-exclusive."
+   },
+   {
+    "id": "s14",
+    "words": "€3,750",
+    "kind": "bonus",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a success bonus for this deal."
+   },
+   {
+    "id": "s15",
+    "words": "13 December 2024",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "2024-12-13",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "dated December 13, 2024"
+     }
+    ],
+    "why": "Contract dated 13 December 2024, matching the signature date."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8154,
+  "output_tokens": 739,
+  "usd": 0.001185,
+  "ms": 3416,
+  "cached": false
+ }
+}

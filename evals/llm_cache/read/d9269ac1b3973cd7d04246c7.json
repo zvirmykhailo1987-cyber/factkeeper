@@ -1,0 +1,110 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-brand-film.html",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "deal",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Veltrino Cycling Brand Film; Account: Veltrino Cycling; Stage: Closed won; Amount (EUR): 22000; Owner: Owen Brightwell; Close date: 2025-07-23; Last modified: 2026-07-10"
+     }
+    ],
+    "why": "Source lists Veltrino Cycling Brand Film as a deal, not a fact about a type field."
+   },
+   {
+    "id": "s2",
+    "words": "Veltrino Cycling",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Veltrino Cycling Brand Film; Account: Veltrino Cycling; Stage: Closed won; Amount (EUR): 22000; Owner: Owen Brightwell; Close date: 2025-07-23; Last modified: 2026-07-10"
+     }
+    ],
+    "why": "Deal account is Veltrino Cycling for the Brand Film."
+   },
+   {
+    "id": "s3",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "as discussed, our offer for the Veltrino Cycling Brand Film: 1 film, fee 22 000 € all in, running from 2025-08-01 to 31 January 2027. Payment 30 days after invoice."
+     }
+    ],
+    "why": "Brand Film is produced for Veltrino Cycling per the offer and deal records."
+   },
+   {
+    "id": "s4",
+    "words": "8%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for the Brand Film."
+   },
+   {
+    "id": "s5",
+    "words": "Wout Janssens",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Wout Janssens",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "Full name: Wout Janssens; Email: wout.janssens@veltrinocyc.example; Account: Veltrino Cycling"
+     }
+    ],
+    "why": "Wout Janssens is the Veltrino Cycling contact; he accepted the Brand Film offer."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7248,
+  "output_tokens": 799,
+  "usd": 0.001124,
+  "ms": 3635,
+  "cached": false
+ }
+}

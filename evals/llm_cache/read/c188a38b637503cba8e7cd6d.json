@@ -1,0 +1,81 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan-fc.md",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Dario Conti",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Dario Conti",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 16,
+      "text": "| Client contact | Dario Conti |"
+     },
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Account: Castellan FC BV; Domain: castellanfc.example; Industry: football club; Primary contact: Dario Conti; Account owner: Ines Duarte; Last modified: 2025-10-24"
+     }
+    ],
+    "why": "Order form and account record both name Dario Conti as client contact."
+   },
+   {
+    "id": "s6",
+    "words": "Castellan FC Newsletter",
+    "kind": "notice_by",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link label, not a fact."
+   },
+   {
+    "id": "s7",
+    "words": "Castellan FC Highlights Package",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link label, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7185,
+  "output_tokens": 341,
+  "usd": 0.000889,
+  "ms": 2342,
+  "cached": false
+ }
+}

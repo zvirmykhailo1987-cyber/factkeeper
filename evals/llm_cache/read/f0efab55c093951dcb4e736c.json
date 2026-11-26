@@ -1,0 +1,106 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.html",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/email/blackthorn.eml",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ferro City",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Touchline Studio S.r.l. (\"we\") and Ferro City S.p.A. (\"the Club\")."
+     }
+    ],
+    "why": "Statement names the client; the production agreement confirms Ferro City as the Club."
+   },
+   {
+    "id": "s2",
+    "words": "Blackthorn Arena",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 4,
+      "text": "* Blackthorn Arena is ours. Hana brought it home."
+     }
+    ],
+    "why": "Team call of 28 Sep 2026 confirms Blackthorn Arena as a won client."
+   },
+   {
+    "id": "s3",
+    "words": "Sierra Trail Series",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Parties: Touchline Studio S.r.l. and Associacio Sierra Trail Series"
+     }
+    ],
+    "why": "Statement names the client; the service contract confirms the association."
+   },
+   {
+    "id": "s4",
+    "words": "Ponte Futsal",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Touchline Studio S.r.l. / Ponte Futsal Clube, signed 22 January 2025"
+     }
+    ],
+    "why": "Statement names the client; the retainer agreement confirms Ponte Futsal Clube."
+   },
+   {
+    "id": "s5",
+    "words": "Staff",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a heading with no fact."
+   },
+   {
+    "id": "s6",
+    "words": "Pipeline",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a heading with no fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3478,
+  "output_tokens": 626,
+  "usd": 0.000661,
+  "ms": 3176,
+  "cached": false
+ }
+}

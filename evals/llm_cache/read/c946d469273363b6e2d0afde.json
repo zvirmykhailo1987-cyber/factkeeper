@@ -1,0 +1,175 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/nordlys.html",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a type label; no source describes Nordlys as a client type."
+   },
+   {
+    "id": "s2",
+    "words": "Wiktor Baran",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Wiktor Baran",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 4,
+      "text": "Relationship owner: Wiktor Baran"
+     }
+    ],
+    "why": "Latest CRM record names Wiktor Baran as relationship owner."
+   },
+   {
+    "id": "s3",
+    "words": "Ingrid Aas",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Ingrid Aas",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 11,
+      "text": "Ingrid Aas represents the Federation and Wiktor Baran the Studio."
+     }
+    ],
+    "why": "Agreement names Ingrid Aas as the Federation's representative."
+   },
+   {
+    "id": "s4",
+    "words": "on hold",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "running again",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 16,
+      "text": "we have to put the partnership with Nordlys Ski Federation on hold from today."
+     },
+     {
+      "source": "S12",
+      "line": 8,
+      "text": "the pause is over and the partnership with Nordlys Ski Federation is running again as of this week."
+     }
+    ],
+    "why": "Hold was lifted in August 2026 after budget approval."
+   },
+   {
+    "id": "s5",
+    "words": "NOK 940 000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "NOK 940 000",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "The Federation pays NOK 940 000 each year."
+     }
+    ],
+    "why": "Agreement states the yearly fee as NOK 940 000."
+   },
+   {
+    "id": "s6",
+    "words": "31 March 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 March 2027",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "ending on 31 March 2027."
+     }
+    ],
+    "why": "Agreement states the contract ends 31 March 2027."
+   },
+   {
+    "id": "s7",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "The licence is not exclusive and is limited to the Nordic countries."
+     }
+    ],
+    "why": "Agreement says the licence is not exclusive."
+   },
+   {
+    "id": "s8",
+    "words": "Nordics only",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "Nordic countries",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "is limited to the Nordic countries."
+     }
+    ],
+    "why": "Agreement limits the licence to the Nordic countries."
+   },
+   {
+    "id": "s9",
+    "words": "6",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "8",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "The Studio makes 8 films over the whole period."
+     }
+    ],
+    "why": "Agreement states 8 films, not 6."
+   },
+   {
+    "id": "s10",
+    "words": "Home",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4447,
+  "output_tokens": 1037,
+  "usd": 0.000963,
+  "ms": 3978,
+  "cached": false
+ }
+}

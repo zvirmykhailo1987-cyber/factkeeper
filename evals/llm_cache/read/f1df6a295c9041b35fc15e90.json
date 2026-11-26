@@ -1,0 +1,90 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-newsletter.html",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "2027-10-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31st day of October 2027",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 7,
+      "text": "1. The expiry date of July 31, 2027 is replaced by the 31st day of October 2027."
+     }
+    ],
+    "why": "Amendment moves expiry from July 31 to October 31, 2027."
+   },
+   {
+    "id": "s8",
+    "words": "04/02/2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "February 4, 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "The first release is launched on February 4, 2026."
+     }
+    ],
+    "why": "Launch date February 4, 2026 matches (assuming day/month format 04/02)."
+   },
+   {
+    "id": "s11",
+    "words": "36",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "36 editions",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 6,
+      "text": "The services comprise 36 editions."
+     }
+    ],
+    "why": "Contract states 36 editions; later 39 issues was only a question."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8079,
+  "output_tokens": 346,
+  "usd": 0.019618,
+  "ms": 3718,
+  "cached": false
+ }
+}

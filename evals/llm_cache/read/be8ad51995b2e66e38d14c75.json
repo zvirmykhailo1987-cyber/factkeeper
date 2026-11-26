@@ -1,0 +1,110 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan-fc.md",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Deal ID: TM-2026-016; Deal: Aldermoor Racing Docuseries; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 125000; Owner: Ines Duarte; Close date: 2024-12-16; Last modified: 2026-05-13"
+     }
+    ],
+    "why": "Newsletter owner Ines Duarte is listed as owner of the Newsletter deal in the CRM."
+   },
+   {
+    "id": "s1b",
+    "words": "Newsletter",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement only labels the role of a name; no fact beyond the owner claim."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of this client record."
+   },
+   {
+    "id": "s3",
+    "words": "Castellan FC is a football club we work with",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "football club",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Account: Castellan FC BV; Domain: castellanfc.example; Industry: football club; Primary contact: Dario Conti; Account owner: Ines Duarte; Last modified: 2025-10-24"
+     }
+    ],
+    "why": "Castellan FC is recorded as a football club account; relationship supported by deals."
+   },
+   {
+    "id": "s4",
+    "words": "castellanfc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Account: Castellan FC BV; Domain: castellanfc.example; Industry: football club; Primary contact: Dario Conti; Account owner: Ines Duarte; Last modified: 2025-10-24"
+     }
+    ],
+    "why": "Domain castellanfc.example is listed for Castellan FC BV."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8428,
+  "output_tokens": 684,
+  "usd": 0.001185,
+  "ms": 3359,
+  "cached": false
+ }
+}

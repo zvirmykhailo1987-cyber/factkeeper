@@ -1,0 +1,81 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/ostrava-hoops-newsletter.html",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "Ostrava Hoops",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ostrava Hoops",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Ostrava Hoops"
+     }
+    ],
+    "why": "Contract names Ostrava Hoops as the client for the Newsletter project."
+   },
+   {
+    "id": "s7",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "Deal ID: TM-2026-023; Deal: Ostrava Hoops Newsletter; Account: Ostrava Hoops; Stage: Closed won; Amount (EUR): 23000; Owner: Jonas Keller; Close date: 2025-03-08; Last modified: 2025-11-21"
+     },
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Deal closed won; contract runs to 30 Sept 2026, page dated Oct 2026 though; no termination noted."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8341,
+  "output_tokens": 418,
+  "usd": 0.020862,
+  "ms": 3762,
+  "cached": false
+ }
+}

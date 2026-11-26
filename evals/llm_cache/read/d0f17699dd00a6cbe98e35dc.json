@@ -1,0 +1,43 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/old-kit-list.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Two field mixers and a boom",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions field mixers or a boom kit."
+   },
+   {
+    "id": "s2",
+    "words": "Ask Dele",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage says to ask Dele before touching kit; only his role and cable request appear."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2418,
+  "output_tokens": 155,
+  "usd": 0.000319,
+  "ms": 2003,
+  "cached": false
+ }
+}

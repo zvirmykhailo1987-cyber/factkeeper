@@ -1,0 +1,45 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ferrin-water.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "On hold",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "the pause is over, budget is released again, we continue",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Ferrin has put the series on hold until their budget is released. Oskar stays in touch."
+     },
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "- the pause is over, budget is released again, we continue"
+     }
+    ],
+    "why": "On hold in May; 29 June call says the pause is over and work continues."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2274,
+  "output_tokens": 170,
+  "usd": 0.006248,
+  "ms": 2807,
+  "cached": false
+ }
+}

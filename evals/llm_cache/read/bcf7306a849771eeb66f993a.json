@@ -1,0 +1,104 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/what-we-decided.md",
+  "sources/contracts/grand-canal.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "12 May 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "12 May 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Board, 12 May 2026"
+     }
+    ],
+    "why": "Board note is dated 12 May 2026, matching the decision date."
+   },
+   {
+    "id": "s2",
+    "words": "Ilse Vandamme",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Ilse Vandamme",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ilse decided to offer a four-day week to the edit team, starting in June."
+     }
+    ],
+    "why": "Board note says Ilse decided it."
+   },
+   {
+    "id": "s3",
+    "words": "In force since June",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "June",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ilse decided to offer a four-day week to the edit team, starting in June."
+     }
+    ],
+    "why": "Board note says it starts in June."
+   },
+   {
+    "id": "s4",
+    "words": "8 July 2026",
+    "kind": "decided_on",
+    "verdict": "contradicted",
+    "value": "13 July 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Date: 13 July 2026"
+     }
+    ],
+    "why": "Board meeting that decided the Antwerp studio was 13 July 2026, not 8 July."
+   },
+   {
+    "id": "s5",
+    "words": "Teo Marin",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Teo Marin",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Antwerp: we stop renting the Antwerp studio. Teo's call, everybody fine with it."
+     }
+    ],
+    "why": "Board note says it was Teo's call."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3419,
+  "output_tokens": 565,
+  "usd": 0.000624,
+  "ms": 2904,
+  "cached": false
+ }
+}
