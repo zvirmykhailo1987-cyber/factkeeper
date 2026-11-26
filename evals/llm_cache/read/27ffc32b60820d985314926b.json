@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-21-034-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-037-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s9",
+    "words": "Podcast Producer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Podcast Producer",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Name: Owen Brightwell; Email: owen.brightwell@tallowmere.example; Role: Podcast Producer; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Owen Brightwell's role matches the directory entry."
+   },
+   {
+    "id": "s9",
+    "words": "2019",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Owen Brightwell's start year."
+   },
+   {
+    "id": "s10",
+    "words": "Legal Counsel",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Legal Counsel",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "Name: Nadia Verhoeven; Email: nadia.verhoeven@tallowmere.example; Role: Legal Counsel; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Nadia Verhoeven's role matches the directory entry."
+   },
+   {
+    "id": "s10",
+    "words": "2023",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Nadia Verhoeven's start year."
+   },
+   {
+    "id": "s11",
+    "words": "Account Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Account Manager",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Name: Samir Okafor; Email: samir.okafor@tallowmere.example; Role: Account Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Samir Okafor's role matches the directory entry."
+   },
+   {
+    "id": "s11",
+    "words": "2023",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Samir Okafor's start year."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8573,
+  "output_tokens": 628,
+  "usd": 0.001171,
+  "ms": 2642,
+  "cached": false
+ }
+}

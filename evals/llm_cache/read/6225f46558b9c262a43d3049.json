@@ -1,0 +1,163 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/grand-canal-swim.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "customer (active)",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Client: Grand Canal Swim; Contact person: Ottavia Zanetti; Account lead: Teo Marin; State: customer (active); Touched: 2026-05-07"
+     }
+    ],
+    "why": "Grand Canal Swim listed as customer (active) in client overview."
+   },
+   {
+    "id": "s3",
+    "words": "live coverage + after-movie",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The contractor covers the 2026 edition live and delivers an after-movie."
+     }
+    ],
+    "why": "Contract covers live coverage and an after-movie."
+   },
+   {
+    "id": "s4",
+    "words": "€38,500",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 38,500",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Remuneration: EUR 38,500 for the whole job, half of it at signature and the other half on delivery."
+     }
+    ],
+    "why": "Contract states EUR 38,500 for the whole job."
+   },
+   {
+    "id": "s5",
+    "words": "50% at signature, rest on delivery",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "half of it at signature and the other half on delivery."
+     }
+    ],
+    "why": "Contract: half at signature, other half on delivery."
+   },
+   {
+    "id": "s6",
+    "words": "12 October 2026",
+    "kind": "delivery",
+    "verdict": "contradicted",
+    "value": "5 October 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The after-movie must be handed in no later than 5 October 2026."
+     }
+    ],
+    "why": "Contract sets hand-in deadline at 5 October 2026, not 12 October."
+   },
+   {
+    "id": "s7",
+    "words": "3",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "Three drones",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Three drones are included."
+     }
+    ],
+    "why": "Contract includes three drones."
+   },
+   {
+    "id": "s8",
+    "words": "Teo Marin",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Gaspard Petit",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Client: Grand Canal Swim; Contact person: Ottavia Zanetti; Account lead: Teo Marin; State: customer (active); Touched: 2026-05-07"
+     },
+     {
+      "source": "S9",
+      "line": 8,
+      "text": "from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series."
+     }
+    ],
+    "why": "Teo was account lead, but Gaspard Petit took over Grand Canal Swim later."
+   },
+   {
+    "id": "s9",
+    "words": "Ottavia Zanetti",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Client: Grand Canal Swim; Contact person: Ottavia Zanetti; Account lead: Teo Marin; State: customer (active); Touched: 2026-05-07"
+     }
+    ],
+    "why": "Ottavia Zanetti is the client contact person."
+   },
+   {
+    "id": "s9b",
+    "words": "Luca Boscolo",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Luca Boscolo as director or in any role."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3678,
+  "output_tokens": 1128,
+  "usd": 0.000932,
+  "ms": 4531,
+  "cached": false
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/brand-voice.md",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Brand voice guidance is a style preference, not a verifiable fact."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Brand voice guidance is a style preference, not a verifiable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2236,
+  "output_tokens": 145,
+  "usd": 0.000296,
+  "ms": 1515,
+  "cached": false
+ }
+}

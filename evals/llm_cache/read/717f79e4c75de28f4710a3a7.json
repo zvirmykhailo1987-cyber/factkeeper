@@ -1,0 +1,210 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/gravel-diaries.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Morrow Bikes",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Morrow Bikes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Paperlane Publishing and Morrow Bikes N.V., 9 January 2026"
+     }
+    ],
+    "why": "Client named in the engagement letter."
+   },
+   {
+    "id": "s2",
+    "words": "Morrow Bikes finances",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Morrow Bikes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Morrow Bikes engages Paperlane to produce the magazine series \"Gravel Diaries\"."
+     }
+    ],
+    "why": "Morrow engages and pays for the series; financing role supported."
+   },
+   {
+    "id": "s3",
+    "words": "six issues",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "six issues",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Paperlane delivers six issues."
+     }
+    ],
+    "why": "Number of issues matches."
+   },
+   {
+    "id": "s4",
+    "words": "seven and a half thousand euros",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "EUR 7,500",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Morrow pays EUR 7,500 for every issue, i.e. EUR 45,000 altogether"
+     }
+    ],
+    "why": "Per-issue price matches."
+   },
+   {
+    "id": "s5",
+    "words": "45,000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 45,000",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Morrow pays EUR 7,500 for every issue, i.e. EUR 45,000 altogether"
+     }
+    ],
+    "why": "Total matches the engagement letter."
+   },
+   {
+    "id": "s6",
+    "words": "Copy closes three weeks before print",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a copy deadline."
+   },
+   {
+    "id": "s7",
+    "words": "3 April 2026",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a first-issue publication date."
+   },
+   {
+    "id": "s8",
+    "words": "February 2027",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a last-issue publication date; only contract end is stated."
+   },
+   {
+    "id": "s9",
+    "words": "Agnes Pohl",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Agnes Pohl",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Agnes Pohl is responsible at Paperlane."
+     }
+    ],
+    "why": "Editing responsibility matches Paperlane's responsible person."
+   },
+   {
+    "id": "s10",
+    "words": "Teddy Okoye",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Bea Lund",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Teddy Okoye is responsible at Morrow."
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "Please send everything about Gravel Diaries to Bea Lund from now on, she is taking my place."
+     }
+    ],
+    "why": "Teddy left Morrow; Bea Lund now takes over."
+   },
+   {
+    "id": "s11",
+    "words": "12 January 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "12 January 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "The engagement starts on 12 January 2026"
+     }
+    ],
+    "why": "Start date matches."
+   },
+   {
+    "id": "s12",
+    "words": "28 February 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "28 February 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "ends on 28 February 2027"
+     }
+    ],
+    "why": "End date matches."
+   },
+   {
+    "id": "s13",
+    "words": "It's in full swing",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "running",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Project: Gravel Diaries; Client: Morrow Bikes; Status: running; Responsible: Agnes Pohl; Modified: 2026-03-01"
+     }
+    ],
+    "why": "Project status is running in the tracker."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3418,
+  "output_tokens": 1355,
+  "usd": 0.001019,
+  "ms": 4949,
+  "cached": false
+ }
+}

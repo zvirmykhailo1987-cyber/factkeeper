@@ -1,0 +1,48 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/ostrava-hoops-newsletter.html",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-02-11-044-a-promotion.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s14",
+    "words": "2025-04-01",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "April 1, 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on April 1, 2025 and continues until 30 September 2026, unless terminated earlier by either party giving not less than 60 days notice in writing."
+     }
+    ],
+    "why": "Contract commencement date matches 1 April 2025."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4420,
+  "output_tokens": 156,
+  "usd": 0.0104,
+  "ms": 2254,
+  "cached": false
+ }
+}

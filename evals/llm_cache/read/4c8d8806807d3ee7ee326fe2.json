@@ -1,0 +1,71 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Account Director",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Priya Anand's job title; she is named account lead or owner only."
+   },
+   {
+    "id": "s2",
+    "words": "Senior Producer",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Henrik Solberg's job title."
+   },
+   {
+    "id": "s3",
+    "words": "Editor",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Lead Editor",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 6,
+      "text": "- Joana moves to Lead Editor as of July."
+     }
+    ],
+    "why": "Joana's role changed to Lead Editor from July; no passage keeps her as Editor."
+   },
+   {
+    "id": "s4",
+    "words": "Finance Manager",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Mats Lindqvist's job title."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3731,
+  "output_tokens": 328,
+  "usd": 0.000537,
+  "ms": 2359,
+  "cached": false
+ }
+}

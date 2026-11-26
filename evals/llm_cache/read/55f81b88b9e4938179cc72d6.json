@@ -1,0 +1,220 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-training-clips.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lumen Energy Drinks",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Ltd",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks Ltd."
+     }
+    ],
+    "why": "Client name matches the order form's Lumen Energy Drinks Ltd."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-031",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-031",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "| Agreement no. | TM-2026-031 |"
+     }
+    ],
+    "why": "Agreement number matches the order form."
+   },
+   {
+    "id": "s3",
+    "words": "Training Clips",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Training Clips",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "| Project | Lumen Energy Drinks Training Clips |"
+     }
+    ],
+    "why": "Project name matches the order form."
+   },
+   {
+    "id": "s4",
+    "words": "Tessa Quinn",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Tessa Quinn",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "| Client contact | Tessa Quinn |"
+     }
+    ],
+    "why": "Client contact is Tessa Quinn per the order form."
+   },
+   {
+    "id": "s5",
+    "words": "31 May 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "May 31, 2027",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "| Term | 2025-06-01 - May 31, 2027 |"
+     }
+    ],
+    "why": "Term ends May 31, 2027 per the order form, not later extended in sources."
+   },
+   {
+    "id": "s6",
+    "words": "60 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 15,
+      "text": "| Notice period | 60 days |"
+     }
+    ],
+    "why": "Notice period of 60 days per the order form."
+   },
+   {
+    "id": "s7",
+    "words": "under contract at the moment",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Current contract status cannot be confirmed from passages; extension later mentioned, no status given."
+   },
+   {
+    "id": "s8",
+    "words": "27/05/2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 27th day of May 2025",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "| Signed | the 27th day of May 2025 |"
+     }
+    ],
+    "why": "Signing date matches the order form."
+   },
+   {
+    "id": "s9",
+    "words": "€33,000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 33,000 annually",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 12,
+      "text": "| Fee | EUR 33,000 annually |"
+     }
+    ],
+    "why": "Annual fee of EUR 33,000 per the order form."
+   },
+   {
+    "id": "s10",
+    "words": "Italy",
+    "kind": "territory",
+    "verdict": "contradicted",
+    "value": "the Nordics",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 19,
+      "text": "| Territory | the Nordics |"
+     }
+    ],
+    "why": "Order form states the territory is the Nordics, not Italy."
+   },
+   {
+    "id": "s11",
+    "words": "Tomas Reyes",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Tomas Reyes",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "| Account manager | Tomas Reyes |"
+     }
+    ],
+    "why": "Account manager is Tomas Reyes per the order form."
+   },
+   {
+    "id": "s12",
+    "words": "October 14, 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "October 14",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "Lumen Energy Drinks confirmed they are happy to get the final files on Oct 14 instead of September 16, 2026."
+     }
+    ],
+    "why": "Final delivery moved to Oct 14, 2026 per September 2026 email."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8819,
+  "output_tokens": 1322,
+  "usd": 0.001543,
+  "ms": 5049,
+  "cached": false
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/northgate-athletics-brand-film.html",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-amendment-2026-01-19.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-03-30.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-21-034-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-07-03-037-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "deal",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Type label, not a fact about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "Northgate Athletics",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client name label, not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "Brand Film",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Project description, not a checkable fact."
+   },
+   {
+    "id": "s4",
+    "words": "10/07/2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "10 July 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "| Signed | 10 July 2025 |"
+     }
+    ],
+    "why": "Order form states signing date 10 July 2025."
+   },
+   {
+    "id": "s5",
+    "words": "1.8.2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 Aug 25",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "| Term | 1 Aug 25 - 31st July 2027 |"
+     }
+    ],
+    "why": "Order form term starts 1 Aug 25."
+   },
+   {
+    "id": "s6",
+    "words": "EUR 36,000",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "EUR 41,000",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 7,
+      "text": "1. The fee of EUR 36,000 all in is replaced by EUR 41,000 in total with effect from 1 April 2026."
+     },
+     {
+      "source": "S3",
+      "line": 12,
+      "text": "| Fee | EUR 36,000.00 in total |"
+     }
+    ],
+    "why": "Amendment of 18 Feb 2026 replaced the fee with EUR 41,000."
+   },
+   {
+    "id": "s7",
+    "words": "Tessa Quinn",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Tessa Quinn",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 16,
+      "text": "| Client contact | Tessa Quinn |"
+     }
+    ],
+    "why": "Order form names Tessa Quinn as client contact."
+   },
+   {
+    "id": "s8",
+    "words": "31st July 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31st July 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "| Term | 1 Aug 25 - 31st July 2027 |"
+     }
+    ],
+    "why": "Order form term ends 31st July 2027."
+   },
+   {
+    "id": "s9",
+    "words": "Tomas Reyes",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Tomas Reyes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 17,
+      "text": "| Account manager | Tomas Reyes |"
+     }
+    ],
+    "why": "Order form names Tomas Reyes as account manager."
+   },
+   {
+    "id": "s10",
+    "words": "60 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "sixty (60) days",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 15,
+      "text": "| Notice period | sixty (60) days |"
+     }
+    ],
+    "why": "Order form states notice period of sixty days."
+   },
+   {
+    "id": "s11",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "| Signed | 10 July 2025 |"
+     }
+    ],
+    "why": "Signed order form exists; contract status inferred as in force."
+   },
+   {
+    "id": "s12",
+    "words": "Italy",
+    "kind": "territory",
+    "verdict": "contradicted",
+    "value": "Benelux",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 19,
+      "text": "| Territory | Benelux |"
+     }
+    ],
+    "why": "Order form states territory Benelux, no source gives Italy."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8526,
+  "output_tokens": 1202,
+  "usd": 0.001454,
+  "ms": 4680,
+  "cached": false
+ }
+}

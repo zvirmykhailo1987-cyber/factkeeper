@@ -1,0 +1,177 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-05-04.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "3,900 euros",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "4,300 euros",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "- Monthly fee: 3,900 euros."
+     }
+    ],
+    "why": "Older monthly fee; extension raised it to 4,300 euros from July 2026."
+   },
+   {
+    "id": "s1",
+    "words": "Skeld HK",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Skeld HK",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "between Hallside AS and Skeld HK, signed 2 June 2025"
+     }
+    ],
+    "why": "Client name confirmed as Skeld HK in the agreement."
+   },
+   {
+    "id": "s2",
+    "words": "Baltic Handball Cup",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Baltic Handball Cup",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "the board approved it yesterday, please find the signed order attached. 16,500 euros, payable in two halves, reels within 24 hours after each match day."
+     }
+    ],
+    "why": "S7 is from Baltic Handball Cup's tournament director; the client is confirmed."
+   },
+   {
+    "id": "s3",
+    "words": "Mira Sportswear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Mira Sportswear",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Mira Sportswear S.L. and Hallside AS, 20 February 2026"
+     }
+    ],
+    "why": "Client name confirmed in the campaign agreement."
+   },
+   {
+    "id": "s4a",
+    "words": "85,000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 85,000",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Fee: EUR 85,000 including all production costs."
+     }
+    ],
+    "why": "Campaign fee stated in the agreement."
+   },
+   {
+    "id": "s4b",
+    "words": "16,500 euros",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "16,500 euros",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "16,500 euros, payable in two halves, reels within 24 hours after each match day."
+     }
+    ],
+    "why": "Signed highlights order amount from Baltic Handball Cup."
+   },
+   {
+    "id": "s5a",
+    "words": "Nils Aronsen",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Nils Aronsen",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "starting tomorrow Dario will be in charge of your account. I stay available for anything contractual."
+     }
+    ],
+    "why": "Nils remains contractual contact; Dario now runs the account."
+   },
+   {
+    "id": "s5b",
+    "words": "Dario Fink",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Dario Fink",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "starting tomorrow Dario will be in charge of your account. I stay available for anything contractual."
+     }
+    ],
+    "why": "Dario took charge of the Skeld account from 1 September 2026."
+   },
+   {
+    "id": "s6a",
+    "words": "four weeks",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "four weeks",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "Mira may cancel free of charge up to four weeks before the shoot."
+     }
+    ],
+    "why": "Free cancellation window stated in the campaign agreement."
+   },
+   {
+    "id": "s6b",
+    "words": "Until 31 December 2026",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "Until 31 December 2026 Hallside works for no other ball sports clothing brand."
+     }
+    ],
+    "why": "Exclusivity period stated in the campaign agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2961,
+  "output_tokens": 1209,
+  "usd": 0.000901,
+  "ms": 4896,
+  "cached": false
+ }
+}

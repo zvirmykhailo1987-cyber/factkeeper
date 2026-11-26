@@ -1,0 +1,108 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/wexcombe-marathon.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-21-026-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading-only statement with no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "wexcombemar.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "wexcombemar.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Account: Wexcombe Marathon; Domain: wexcombemar.example; Industry: road race; Primary contact: Ivan Markov; Account owner: Leila Haddad; Last modified: 2025-10-28"
+     }
+    ],
+    "why": "Domain listed in the account record for Wexcombe Marathon."
+   },
+   {
+    "id": "s3",
+    "words": "Leila Haddad",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Wexcombe Marathon Brand Film; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 31000; Owner: Leila Haddad; Close date: 2025-02-16; Last modified: 2026-07-25"
+     }
+    ],
+    "why": "Deal and account records both name Leila Haddad as owner."
+   },
+   {
+    "id": "s4",
+    "words": "Ivan Markov",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Ivan Markov",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 22,
+      "text": "The Client's contact for this agreement is Ivan Markov. Tallowmere's account manager is Leila Haddad."
+     }
+    ],
+    "why": "Agreement names Ivan Markov as the client's contact."
+   },
+   {
+    "id": "s5",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a status for the Wexcombe Marathon account."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7818,
+  "output_tokens": 631,
+  "usd": 0.001097,
+  "ms": 3127,
+  "cached": false
+ }
+}

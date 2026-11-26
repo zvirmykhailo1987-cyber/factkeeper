@@ -1,0 +1,127 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sheets/pipeline.csv",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/crm/hr.csv",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "96000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "96,000",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Starting with the 2026/27 season the annual price goes up by 6,000 to EUR 96,000."
+     }
+    ],
+    "why": "Side letter raises annual price to EUR 96,000 from 2026/27."
+   },
+   {
+    "id": "s1",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Yusuf Demirel",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Paula Ricci acts for the Club and Yusuf Demirel acts for us."
+     }
+    ],
+    "why": "Yusuf Demirel acts for the studio on the Ferro City agreement."
+   },
+   {
+    "id": "s1",
+    "words": "2027-06-30",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "The agreement covers the seasons 2025/26 and 2026/27 and therefore comes to an end on 30 June 2027."
+     }
+    ],
+    "why": "Production agreement ends 30 June 2027."
+   },
+   {
+    "id": "s2",
+    "words": "15000",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "EUR 1,400 a month, 20 posts",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "| Monthly retainer | EUR 1,250 |"
+     },
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it."
+     }
+    ],
+    "why": "Retainer was raised to 1,400 monthly, about 16,800 yearly, not 15,000."
+   },
+   {
+    "id": "s2",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 6,
+      "text": "* Ponte Futsal: Yusuf hands it to Hana with immediate effect."
+     },
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| For the studio | Yusuf Demirel |"
+     }
+    ],
+    "why": "Account handed from Yusuf to Hana later; original signer was Yusuf."
+   },
+   {
+    "id": "s2",
+    "words": "2027-01-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 January 2027",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "| End | 31 January 2027 |"
+     }
+    ],
+    "why": "Retainer agreement ends 31 January 2027."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3013,
+  "output_tokens": 837,
+  "usd": 0.00072,
+  "ms": 3680,
+  "cached": false
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-podcast.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-05-18-023-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Castellan FC",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "This agreement is made on 20 July 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Castellan FC GmbH (\"the Client\"), represented by Priya Raman."
+     }
+    ],
+    "why": "Contract names Castellan FC GmbH as client."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-027",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-027",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-027"
+     }
+    ],
+    "why": "Agreement reference matches the deal ID."
+   },
+   {
+    "id": "s4",
+    "words": "Detail",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Table field label, not a fact."
+   },
+   {
+    "id": "s5",
+    "words": "18 episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "18 episodes",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 7,
+      "text": "1. The services shall comprise 18 episodes instead of 12 eps."
+     }
+    ],
+    "why": "March 2026 amendment raised episodes to 18."
+   },
+   {
+    "id": "s6",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 24,
+      "text": "Signed for Castellan FC GmbH: Priya Raman"
+     }
+    ],
+    "why": "Signed agreement, running from August 2025."
+   },
+   {
+    "id": "s7",
+    "words": "30 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 15,
+      "text": "Either party may terminate on thirty (30) days written notice."
+     }
+    ],
+    "why": "Termination notice is thirty days."
+   },
+   {
+    "id": "s8",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 22,
+      "text": "The Client's contact for this agreement is Priya Raman. Tallowmere's account manager is Samir Okafor."
+     },
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "- Castellan FC Podcast: owner Samir Okafor -> Mara Bellini from the 5th of October"
+     }
+    ],
+    "why": "Mara Bellini became owner only from 5 October 2026, meeting of 21 September."
+   },
+   {
+    "id": "s9",
+    "words": "May 9, 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "May 9, 2026",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 19,
+      "text": "Final delivery of all materials is due on the 9th day of May 2026."
+     }
+    ],
+    "why": "Final delivery date matches the contract."
+   },
+   {
+    "id": "s10",
+    "words": "Anouk Visser",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Anouk Visser",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 9,
+      "text": "| Castellan FC | Castellan FC: new contact is Anouk Visser, Priya Raman has left |"
+     }
+    ],
+    "why": "Anouk Visser replaced Priya Raman as client contact."
+   },
+   {
+    "id": "s11",
+    "words": "1 August 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 August 2025",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "The agreement takes effect on August 1, 2025 and expires on the 31st day of July 2027."
+     }
+    ],
+    "why": "Term starts August 1, 2025."
+   },
+   {
+    "id": "s12",
+    "words": "31st July 2027",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "31 October 2027",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "The agreement takes effect on August 1, 2025 and expires on the 31st day of July 2027."
+     },
+     {
+      "source": "S15",
+      "line": 6,
+      "text": "Could we stretch Castellan FC Podcast to 31 October 2027? No decision yet."
+     }
+    ],
+    "why": "Original end date; extension to Oct 2027 is only proposed, not agreed."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8522,
+  "output_tokens": 1357,
+  "usd": 0.001531,
+  "ms": 5269,
+  "cached": false
+ }
+}

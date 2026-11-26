@@ -1,0 +1,93 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/skeld-hk.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the page subject."
+   },
+   {
+    "id": "s5",
+    "words": "30 June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The agreement is extended by one year to 30 June 2027."
+     }
+    ],
+    "why": "Extension sets the term end at 30 June 2027."
+   },
+   {
+    "id": "s5",
+    "words": "60 days' notice",
+    "kind": "notice",
+    "verdict": "stale",
+    "value": "three months",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "- Term: 1 July 2025 to 30 June 2026, two months' notice."
+     },
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "From 1 July 2026 the monthly fee is 4,300 euros and the notice period is three months."
+     }
+    ],
+    "why": "Two months' notice was replaced by three months in the extension."
+   },
+   {
+    "id": "s6",
+    "words": "30 days after invoice date",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "- Invoices are due after 30 days."
+     },
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "All else stays."
+     }
+    ],
+    "why": "Invoices due after 30 days; extension leaves other terms unchanged."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3027,
+  "output_tokens": 464,
+  "usd": 0.010694,
+  "ms": 4030,
+  "cached": false
+ }
+}

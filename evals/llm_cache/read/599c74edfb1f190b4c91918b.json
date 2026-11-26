@@ -1,0 +1,64 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-podcast.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "The deal is ongoing.",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "Deal ID: TM-2026-027; Deal: Lumen Energy Drinks Podcast; Account: Lumen Energy Drinks; Stage: Closed won; Amount (EUR): 3000; Owner: Mara Bellini; Close date: 2025-04-10; Last modified: 2026-08-07"
+     },
+     {
+      "source": "S23",
+      "line": 7,
+      "text": "1. The term is extended until April 30, 2028."
+     }
+    ],
+    "why": "Podcast deal is closed won and was extended to 2028; not terminated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8336,
+  "output_tokens": 244,
+  "usd": 0.019112,
+  "ms": 2719,
+  "cached": false
+ }
+}

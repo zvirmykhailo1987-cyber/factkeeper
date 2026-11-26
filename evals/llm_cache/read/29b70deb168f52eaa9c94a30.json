@@ -1,0 +1,76 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/aldermoor-racing.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Owen Brightwell",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Owen Brightwell",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Deal ID: TM-2026-015; Deal: Aldermoor Racing Newsletter; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 28000; Owner: Owen Brightwell; Close date: 2024-12-15; Last modified: 2026-09-14"
+     }
+    ],
+    "why": "CRM lists Owen Brightwell as owner of the Aldermoor Racing Newsletter deal."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Deal ID: TM-2026-015; Deal: Aldermoor Racing Newsletter; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 28000; Owner: Owen Brightwell; Close date: 2024-12-15; Last modified: 2026-09-14"
+     }
+    ],
+    "why": "Newsletter deal is Closed won, so Aldermoor Racing is a client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8365,
+  "output_tokens": 416,
+  "usd": 0.02089,
+  "ms": 3744,
+  "cached": false
+ }
+}

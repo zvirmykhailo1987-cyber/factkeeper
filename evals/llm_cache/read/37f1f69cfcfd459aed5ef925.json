@@ -1,0 +1,162 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/skerry-film.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "15 September 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "29 September",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The rough cut is due on 15 September 2026"
+     },
+     {
+      "source": "S8",
+      "line": 10,
+      "text": "- rough cut: 29 September (two weeks later than planned)"
+     }
+    ],
+    "why": "Rough cut moved to 29 September by the August email."
+   },
+   {
+    "id": "s5",
+    "words": "30 November 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "30 November 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "the final film has to be delivered by 30 November 2026"
+     },
+     {
+      "source": "S8",
+      "line": 11,
+      "text": "- final delivery stays 30 November"
+     }
+    ],
+    "why": "Final delivery date confirmed and unchanged."
+   },
+   {
+    "id": "s6",
+    "words": "12 December 2026",
+    "kind": "launch",
+    "verdict": "stale",
+    "value": "19 December 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The premiere takes place on 12 December 2026."
+     },
+     {
+      "source": "S8",
+      "line": 12,
+      "text": "- premiere: the boathouse is taken on the 12th, so it becomes 19 December 2026"
+     }
+    ],
+    "why": "Premiere moved to 19 December 2026."
+   },
+   {
+    "id": "s7",
+    "words": "Eirik Dahl",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Eirik Dahl",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Responsible: Eirik Dahl"
+     },
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Eirik Dahl (Northern Relay) are responsible"
+     }
+    ],
+    "why": "Eirik Dahl is responsible for the Skerry Regatta film."
+   },
+   {
+    "id": "s8",
+    "words": "Britta Holm",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Britta Holm",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Britta Holm (client)"
+     }
+    ],
+    "why": "Britta Holm is named as the client-side responsible."
+   },
+   {
+    "id": "s9",
+    "words": "2 March 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2 March 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Work starts on 2 March 2026"
+     }
+    ],
+    "why": "Start date stated in the film agreement."
+   },
+   {
+    "id": "s9",
+    "words": "31 December 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "everything is finished by 31 December 2026"
+     }
+    ],
+    "why": "End date stated in the film agreement."
+   },
+   {
+    "id": "s10",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the current production status; the CRM shows Won."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3668,
+  "output_tokens": 938,
+  "usd": 0.016716,
+  "ms": 6122,
+  "cached": false
+ }
+}

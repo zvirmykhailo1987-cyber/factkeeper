@@ -1,0 +1,67 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-brand-film.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s6",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given for the page-level statement; cannot tie to any deal."
+   },
+   {
+    "id": "s7",
+    "words": "Brand Film for Wexcombe Marathon.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Merely names the deal; states no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8587,
+  "output_tokens": 156,
+  "usd": 0.018734,
+  "ms": 3302,
+  "cached": false
+ }
+}

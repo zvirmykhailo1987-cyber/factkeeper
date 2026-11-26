@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/music-clearance-notes.md",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/meetings/2026-05-25-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is an instruction to ask, not a stated fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1943,
+  "output_tokens": 73,
+  "usd": 0.000231,
+  "ms": 1398,
+  "cached": false
+ }
+}

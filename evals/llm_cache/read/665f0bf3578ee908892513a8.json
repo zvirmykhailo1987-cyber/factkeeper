@@ -1,0 +1,97 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/aurora.md",
+  "sources/agreements/aurora.txt",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Jan Krol",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Jan Krol",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "Sponsor's contact: Jan Krol"
+     }
+    ],
+    "why": "Agreement names Jan Krol as the sponsor's contact."
+   },
+   {
+    "id": "s2",
+    "words": "Lena Ostrowska",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Ostrowska",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Aurora Mobile; Show: Extra Time; Owner: Lena Ostrowska; Phase: Won; Last change: 2026-03-01"
+     }
+    ],
+    "why": "CRM record lists Lena Ostrowska as owner of Aurora Mobile."
+   },
+   {
+    "id": "s3",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the Aurora Mobile account as live."
+   },
+   {
+    "id": "s4",
+    "words": "one month's notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "1 month to the end of a month",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "Notice: 1 month to the end of a month"
+     }
+    ],
+    "why": "Agreement gives one month's notice to the end of a month."
+   },
+   {
+    "id": "s5",
+    "words": "category exclusivity",
+    "kind": "exclusivity",
+    "verdict": "contradicted",
+    "value": "mobile operators",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "Exclusivity: mobile operators"
+     }
+    ],
+    "why": "Agreement grants exclusivity to mobile operators, not a category claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3101,
+  "output_tokens": 557,
+  "usd": 0.000589,
+  "ms": 2463,
+  "cached": false
+ }
+}

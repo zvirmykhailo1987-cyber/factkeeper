@@ -1,0 +1,167 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/isarco.html",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Type label, not a fact about a value, date, person or term."
+   },
+   {
+    "id": "s2",
+    "words": "third and last year",
+    "kind": "term",
+    "verdict": "stale",
+    "value": "Partnership runs 1.1.2024 to 31.12.2026; extended in later mail to end of 2028 only if assembly approves",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "three years from 1.1.2024 to 31.12.2026, EUR 24.000 per year, for which we receive 18 clips and 2 films every year."
+     },
+     {
+      "source": "S6",
+      "line": 10,
+      "text": "As we discussed, we would also like to prolong until the end of 2028, but for that I need the general assembly in November, so please do not plan with it yet."
+     }
+    ],
+    "why": "Old term; the 2028 prolongation is only a proposal not yet approved."
+   },
+   {
+    "id": "s3a",
+    "words": "Noor",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Noor Haidari",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Client: Isarco Climbing; Contact person: Benno Thaler; Account lead: Noor Haidari; State: customer (active); Touched: 2026-06-23"
+     }
+    ],
+    "why": "CRM lists Noor Haidari as account lead."
+   },
+   {
+    "id": "s3b",
+    "words": "Benno Thaler",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Benno Thaler",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Client: Isarco Climbing; Contact person: Benno Thaler; Account lead: Noor Haidari; State: customer (active); Touched: 2026-06-23"
+     }
+    ],
+    "why": "CRM and mail both name Benno Thaler as contact."
+   },
+   {
+    "id": "s4a",
+    "words": "24 TEUR p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "28.000 per year from 1 July 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "EUR 24.000 per year, for which we receive 18 clips and 2 films every year."
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "With effect from 1 July 2026 Isarco Climbing receives 24 clips a year rather than 18 and pays 28.000 instead of 24.000."
+     }
+    ],
+    "why": "Board raised the fee to 28.000 from 1 July 2026; 24k was earlier."
+   },
+   {
+    "id": "s4b",
+    "words": "31.12.2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31.12.2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "three years from 1.1.2024 to 31.12.2026, EUR 24.000 per year, for which we receive 18 clips and 2 films every year."
+     }
+    ],
+    "why": "End date is 31.12.2026 per the confirmed partnership; prolongation not yet approved."
+   },
+   {
+    "id": "s5a",
+    "words": "18 clips",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "24 clips a year from 1 July 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "for which we receive 18 clips and 2 films every year."
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "Isarco Climbing receives 24 clips a year rather than 18"
+     }
+    ],
+    "why": "Clip count raised to 24 from 1 July 2026."
+   },
+   {
+    "id": "s5b",
+    "words": "2 films",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "2",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "The films stay at two."
+     }
+    ],
+    "why": "Films remain at two per year."
+   },
+   {
+    "id": "s6",
+    "words": "alive and well",
+    "kind": "status",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Vague opinion with no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3652,
+  "output_tokens": 1266,
+  "usd": 0.000998,
+  "ms": 4933,
+  "cached": false
+ }
+}

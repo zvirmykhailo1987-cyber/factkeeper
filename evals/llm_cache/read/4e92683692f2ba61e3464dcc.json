@@ -1,0 +1,35 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Statement has no subject; sources show stage 'Customer' but never 'active', and the subject is unknown."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2929,
+  "output_tokens": 87,
+  "usd": 0.006728,
+  "ms": 1733,
+  "cached": false
+ }
+}

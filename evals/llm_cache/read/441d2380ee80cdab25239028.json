@@ -1,0 +1,94 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/crew.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Commercial Lead",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Commercial Lead",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 2,
+      "text": "Name: Marcus Heyl; E-Mail: marcus@ninetytwo.example; Title: Commercial Lead"
+     }
+    ],
+    "why": "Source table gives Marcus Heyl's title as Commercial Lead."
+   },
+   {
+    "id": "s2",
+    "words": "Head of Audio",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Director of Audio",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Name: Lena Ostrowska; E-Mail: lena@ninetytwo.example; Title: Head of Audio"
+     },
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "- Lena: promoted! Director of Audio as of 1 July. Cake."
+     }
+    ],
+    "why": "Lena was promoted to Director of Audio as of 1 July; the older title is out of date."
+   },
+   {
+    "id": "s3",
+    "words": "Presenter",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Presenter",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Name: Fabio Conte; E-Mail: fabio@ninetytwo.example; Title: Presenter"
+     }
+    ],
+    "why": "Source table gives Fabio Conte's title as Presenter."
+   },
+   {
+    "id": "s4",
+    "words": "Finance & Legal",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Finance & Legal",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Name: Yara Nassar; E-Mail: yara@ninetytwo.example; Title: Finance & Legal"
+     }
+    ],
+    "why": "Source table gives Yara Nassar's title as Finance & Legal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3450,
+  "output_tokens": 589,
+  "usd": 0.000639,
+  "ms": 2887,
+  "cached": false
+ }
+}

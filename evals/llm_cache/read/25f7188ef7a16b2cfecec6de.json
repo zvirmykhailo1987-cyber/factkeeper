@@ -1,0 +1,189 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-18-043-a-promotion.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Who does what.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "Ana Kovar",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Name: Ana Kovar; Email: ana.kovar@tallowmere.example; Role: Managing Director; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Ana Kovar is listed as Managing Director in the team directory."
+   },
+   {
+    "id": "s2",
+    "words": "Managing Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Managing Director",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Name: Ana Kovar; Email: ana.kovar@tallowmere.example; Role: Managing Director; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Directory confirms Ana Kovar's role as Managing Director."
+   },
+   {
+    "id": "s2",
+    "words": "2021",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states when Ana Kovar started."
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Head of Content",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "Jonas Keller has been promoted to Head of Content."
+     },
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Name: Jonas Keller; Email: jonas.keller@tallowmere.example; Role: Head of Production; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Jonas Keller was later promoted to Head of Content."
+   },
+   {
+    "id": "s3",
+    "words": "Head of Production",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Head of Content",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "Jonas Keller has been promoted to Head of Content."
+     },
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Name: Jonas Keller; Email: jonas.keller@tallowmere.example; Role: Head of Production; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Older directory says Head of Production; later promotion to Head of Content."
+   },
+   {
+    "id": "s3",
+    "words": "2021",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states when Jonas Keller started."
+   },
+   {
+    "id": "s4",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Name: Mara Bellini; Email: mara.bellini@tallowmere.example; Role: Senior Account Director; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Mara Bellini is listed in the team directory."
+   },
+   {
+    "id": "s4",
+    "words": "Senior Account Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Senior Account Director",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Name: Mara Bellini; Email: mara.bellini@tallowmere.example; Role: Senior Account Director; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Directory confirms Mara Bellini's role."
+   },
+   {
+    "id": "s4",
+    "words": "2019",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states when Mara Bellini started."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8656,
+  "output_tokens": 1171,
+  "usd": 0.001451,
+  "ms": 4308,
+  "cached": false
+ }
+}

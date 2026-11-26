@@ -1,0 +1,58 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/office.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Head of Partnerships",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Partnerships",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Name: Lena Fuchs; E-mail: lena.fuchs@corridorleague.example; Title: Head of Partnerships"
+     }
+    ],
+    "why": "Staff table gives Lena Fuchs this title."
+   },
+   {
+    "id": "s2",
+    "words": "Media Rights Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Media Rights Manager",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Name: Bruno Lang; E-mail: bruno.lang@corridorleague.example; Title: Media Rights Manager"
+     }
+    ],
+    "why": "Staff table gives Bruno Lang this title."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3453,
+  "output_tokens": 278,
+  "usd": 0.009686,
+  "ms": 2883,
+  "cached": false
+ }
+}

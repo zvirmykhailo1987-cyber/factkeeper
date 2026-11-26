@@ -1,0 +1,110 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/roles.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "CEO",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "CEO",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Name: Ilse Vandamme; Mail: ilse@longbow.example; Function: CEO"
+     }
+    ],
+    "why": "Staff table lists Ilse Vandamme as CEO."
+   },
+   {
+    "id": "s2",
+    "words": "Head of Client Services",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Client Services",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Name: Noor Haidari; Mail: noor@longbow.example; Function: Head of Client Services"
+     }
+    ],
+    "why": "Staff table lists Noor Haidari as Head of Client Services."
+   },
+   {
+    "id": "s3",
+    "words": "Executive Producer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Executive Producer",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Name: Teo Marin; Mail: teo@longbow.example; Function: Executive Producer"
+     }
+    ],
+    "why": "Staff table lists Teo Marin as Executive Producer."
+   },
+   {
+    "id": "s4",
+    "words": "Lead Camera",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Lead Camera",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Name: Gaspard Petit; Mail: gaspard@longbow.example; Function: Lead Camera"
+     }
+    ],
+    "why": "Staff table lists Gaspard Petit as Lead Camera."
+   },
+   {
+    "id": "s5",
+    "words": "Studio Coordinator",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Operations Manager",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 6,
+      "text": "Name: Wren Ellison; Mail: wren@longbow.example; Function: Studio Coordinator"
+     },
+     {
+      "source": "S10",
+      "line": 8,
+      "text": "Wren Ellison takes on the role of Operations Manager as of tomorrow."
+     }
+    ],
+    "why": "Wren became Operations Manager on 1 September 2026, replacing Studio Coordinator."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3946,
+  "output_tokens": 691,
+  "usd": 0.00074,
+  "ms": 3194,
+  "cached": false
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sheets/pipeline.csv",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/crm/hr.csv",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "Ponte Futsal",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ponte Futsal",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 1,
+      "text": "# Retainer agreement Ponte Futsal"
+     }
+    ],
+    "why": "Account exists as a retainer client."
+   },
+   {
+    "id": "s2",
+    "words": "15000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "15000",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "| Monthly retainer | EUR 1,250 |"
+     }
+    ],
+    "why": "1,250 x 12 = 15,000 per year, matching the original agreement."
+   },
+   {
+    "id": "s2",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| For the studio | Yusuf Demirel |"
+     },
+     {
+      "source": "S7",
+      "line": 6,
+      "text": "* Ponte Futsal: Yusuf hands it to Hana with immediate effect."
+     }
+    ],
+    "why": "Yusuf led it originally; handed to Hana in September 2026."
+   },
+   {
+    "id": "s2",
+    "words": "2027-01-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 January 2027",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "| End | 31 January 2027 |"
+     }
+    ],
+    "why": "Agreement end date matches."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2948,
+  "output_tokens": 469,
+  "usd": 0.010586,
+  "ms": 4333,
+  "cached": false
+ }
+}

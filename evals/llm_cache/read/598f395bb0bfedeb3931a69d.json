@@ -1,0 +1,221 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Arctic Biathlon",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Label only, no checkable fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "NR-2025-31",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "NR-2025-31",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 1,
+      "text": "# Streaming services agreement NR-2025-31"
+     }
+    ],
+    "why": "Agreement heading gives the same reference number."
+   },
+   {
+    "id": "s3",
+    "words": "Summary.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Section heading only, no fact."
+   },
+   {
+    "id": "s4",
+    "words": "nine",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "nine (9) stages per season",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "1. Northern Relay streams nine (9) stages per season."
+     }
+    ],
+    "why": "Agreement states nine stages per season."
+   },
+   {
+    "id": "s5",
+    "words": "October 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "14 October 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "between Northern Relay AS and Arctic Biathlon Oy, signed on 14 October 2025"
+     }
+    ],
+    "why": "Signed 14 October 2025, which is in October 2025."
+   },
+   {
+    "id": "s5",
+    "words": "1 November 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 November 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "2. The agreement runs from 1 November 2025 to 30 April 2028."
+     }
+    ],
+    "why": "Agreement runs from 1 November 2025."
+   },
+   {
+    "id": "s5",
+    "words": "30 April 2028",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 April 2028",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "2. The agreement runs from 1 November 2025 to 30 April 2028."
+     }
+    ],
+    "why": "Agreement ends 30 April 2028."
+   },
+   {
+    "id": "s7",
+    "words": "USD 210,000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "USD 210,000",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. Arctic Biathlon pays a fixed fee of USD 210,000 for each season and, on top, 10 per cent of its net advertising income from the stream."
+     }
+    ],
+    "why": "Fixed fee of USD 210,000 per season matches."
+   },
+   {
+    "id": "s7",
+    "words": "12.5%",
+    "kind": "commission",
+    "verdict": "contradicted",
+    "value": "10 per cent",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. Arctic Biathlon pays a fixed fee of USD 210,000 for each season and, on top, 10 per cent of its net advertising income from the stream."
+     }
+    ],
+    "why": "Agreement sets 10 per cent of net advertising income, not 12.5%."
+   },
+   {
+    "id": "s8",
+    "words": "45 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "forty-five days after receipt",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "4. Invoices fall due forty-five days after receipt."
+     }
+    ],
+    "why": "Invoices fall due forty-five days after receipt."
+   },
+   {
+    "id": "s9",
+    "words": "No exclusivity",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "without exclusivity",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "5. The rights are granted without exclusivity."
+     }
+    ],
+    "why": "Rights are granted without exclusivity."
+   },
+   {
+    "id": "s10",
+    "words": "People.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Section heading only, no fact."
+   },
+   {
+    "id": "s11",
+    "words": "Sunniva Moe",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Sunniva Moe",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Opportunity: Arctic Biathlon stream; Account: Arctic Biathlon; Phase: Won; Amount: 210000; Currency: USD; Responsible: Sunniva Moe; Modified: 2025-10-20"
+     }
+    ],
+    "why": "Sunniva Moe is responsible for the Arctic Biathlon opportunity."
+   },
+   {
+    "id": "s12",
+    "words": "Aleksi Korpi",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Aleksi Korpi",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "6. Contact at Arctic Biathlon: Aleksi Korpi. Contact at Northern Relay: Sunniva Moe."
+     }
+    ],
+    "why": "Aleksi Korpi is the client-side contact for Arctic Biathlon."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4054,
+  "output_tokens": 2977,
+  "usd": 0.001894,
+  "ms": 11054,
+  "cached": false
+ }
+}

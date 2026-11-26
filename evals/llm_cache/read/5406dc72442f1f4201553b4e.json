@@ -1,0 +1,107 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/home.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lowland Rowing Association",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lowland Rowing Association",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "The Lowland Rowing Association (\"LRA\") and Quayside Sport B.V. (\"Quayside\") agree as follows."
+     }
+    ],
+    "why": "Client name matches the agreement parties."
+   },
+   {
+    "id": "s2",
+    "words": "Ferrin Water",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ferrin Water",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "between Ferrin Water GmbH, Graz, and Quayside Sport B.V."
+     }
+    ],
+    "why": "Client name matches the production contract parties."
+   },
+   {
+    "id": "s3",
+    "words": "Regatta Live",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Regatta Live",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "**1.** Quayside produces live streams of eight regatta days per calendar year under the title Regatta Live."
+     }
+    ],
+    "why": "Title of the live stream product named in the agreement."
+   },
+   {
+    "id": "s4",
+    "words": "Ferrin athletes series",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ferrin athletes series",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Subject: Ferrin athletes series"
+     }
+    ],
+    "why": "Subject of the Ferrin production contract."
+   },
+   {
+    "id": "s5",
+    "words": "Our team",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Section heading, not a factual statement."
+   },
+   {
+    "id": "s6",
+    "words": "Deal overview",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Section heading, not a factual statement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3463,
+  "output_tokens": 606,
+  "usd": 0.000649,
+  "ms": 2542,
+  "cached": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-podcast.html",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S27",
+      "line": 6,
+      "text": "Ana Kovar hands Kestrel Footwear Podcast over to Jonas Keller."
+     }
+    ],
+    "why": "Handed over to Jonas Keller at the 10 August 2026 meeting."
+   },
+   {
+    "id": "s6",
+    "words": "31 Dec 26",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "December 31, 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "running from January 1, 2025 to December 31, 2026."
+     }
+    ],
+    "why": "Offer end date matches; accepted by S2."
+   },
+   {
+    "id": "s7",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the Kestrel Footwear Podcast is under contract."
+   },
+   {
+    "id": "s8",
+    "words": "1st January 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "January 1, 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "running from January 1, 2025 to December 31, 2026."
+     }
+    ],
+    "why": "Start date matches the offer accepted by S2."
+   },
+   {
+    "id": "s9",
+    "words": "Lukas Brandt",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Lukas Brandt",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 5,
+      "text": "Full name: Lukas Brandt; Email: lukas.brandt@kestrelfoo.example; Account: Kestrel Footwear"
+     }
+    ],
+    "why": "Lukas Brandt is the client's primary contact for Kestrel Footwear."
+   },
+   {
+    "id": "s10",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 4,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Ana Kovar; Last modified: 2025-10-11"
+     }
+    ],
+    "why": "Kestrel Footwear is the client account for the podcast."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8557,
+  "output_tokens": 743,
+  "usd": 0.001227,
+  "ms": 3436,
+  "cached": false
+ }
+}

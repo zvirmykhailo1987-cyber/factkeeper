@@ -1,0 +1,84 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Vaulters Union",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a client name, no fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "Grand Canal Swim",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a client name, no fact stated."
+   },
+   {
+    "id": "s3",
+    "words": "Isarco Climbing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a client name, no fact stated."
+   },
+   {
+    "id": "s4",
+    "words": "Marlow & Finch Outfitters",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a client name, no fact stated."
+   },
+   {
+    "id": "s5",
+    "words": "Roles",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a heading, no fact stated."
+   },
+   {
+    "id": "s6",
+    "words": "What we decided",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a heading, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3809,
+  "output_tokens": 413,
+  "usd": 0.000587,
+  "ms": 1895,
+  "cached": false
+ }
+}

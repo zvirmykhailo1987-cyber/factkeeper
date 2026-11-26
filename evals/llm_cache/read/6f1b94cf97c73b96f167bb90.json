@@ -1,0 +1,57 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/staff.html",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Lead Editor",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Head of Post-Production",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Full name: Oisin Byrne; Email: oisin@touchline.example; Job title: Lead Editor; Last update: 2025-01-01"
+     },
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "* Oisin steps up: from October he is Head of Post-Production."
+     }
+    ],
+    "why": "Staff table said Lead Editor; later call announced Head of Post-Production from October."
+   },
+   {
+    "id": "s3",
+    "words": "Cork",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions where Oisin Byrne is based."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3430,
+  "output_tokens": 260,
+  "usd": 0.00946,
+  "ms": 2709,
+  "cached": false
+ }
+}

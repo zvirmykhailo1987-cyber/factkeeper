@@ -1,0 +1,104 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-brand-film.md",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-21-026-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Wexcombe Marathon",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Wexcombe Marathon",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "This agreement is made on February 16, 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Wexcombe Marathon Ltd (\"the Client\"), represented by Ivan Markov."
+     }
+    ],
+    "why": "Client named in the agreement."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-025",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-025"
+     }
+    ],
+    "why": "Agreement reference matches the ID."
+   },
+   {
+    "id": "s3",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only describing what was agreed, no fact stated."
+   },
+   {
+    "id": "s4",
+    "words": "31,000 EUR",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "EUR 31.000 in total",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 7,
+      "text": "1. In section 3, \"€ 26,000 in total\" is deleted and replaced with \"EUR 31.000 in total\"."
+     },
+     {
+      "source": "S1",
+      "line": 12,
+      "text": "The Client shall pay a fee of EUR 26,000, excluding VAT. Invoices are payable within 60 days of receipt of the invoice."
+     }
+    ],
+    "why": "Amendment of July 2026 replaced the original 26,000 fee with 31,000."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8277,
+  "output_tokens": 545,
+  "usd": 0.0011,
+  "ms": 2496,
+  "cached": false
+ }
+}

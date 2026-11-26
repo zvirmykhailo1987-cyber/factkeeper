@@ -1,0 +1,85 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s8",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given; statement names no deal, so cannot be checked."
+   },
+   {
+    "id": "s9",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Veltrino Cycling"
+     }
+    ],
+    "why": "Contract for Highlights Package is between Tallowmere and Veltrino Cycling."
+   },
+   {
+    "id": "s10",
+    "words": "14 days after they are issued",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "two weeks after the date of invoice",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "Payment is due two weeks after the date of invoice."
+     }
+    ],
+    "why": "Two weeks equals 14 days; no later change to terms."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8385,
+  "output_tokens": 328,
+  "usd": 0.02005,
+  "ms": 3052,
+  "cached": false
+ }
+}

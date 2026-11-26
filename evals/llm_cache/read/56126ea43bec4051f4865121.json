@@ -1,0 +1,217 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions/decision-log.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "2025-12-15",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "2025-12-15",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Date: 15 December 2025"
+     }
+    ],
+    "why": "Weekly meeting dated 15 December 2025 records the decision."
+   },
+   {
+    "id": "s1",
+    "words": "Piotr Zielak",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "- Piotr Zielak decided that pilot a women's football newsletter in English and Italian."
+     }
+    ],
+    "why": "Meeting minutes name Piotr Zielak as decider."
+   },
+   {
+    "id": "s1",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the decision's current status."
+   },
+   {
+    "id": "s2",
+    "words": "2026-02-02",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "2026-02-02",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Date: 2 February 2026"
+     }
+    ],
+    "why": "Minutes dated 2 February 2026 record the microphone decision."
+   },
+   {
+    "id": "s2",
+    "words": "Leila Haddad",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "- We agreed that the old podcast studio microphones get replaced before summer. Leila Haddad approved."
+     }
+    ],
+    "why": "Minutes say Leila Haddad approved the replacement."
+   },
+   {
+    "id": "s2",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "reversed",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 8,
+      "text": "| Decisions | We are reversing the decision to replace the old podcast studio microphones before summer. |"
+     }
+    ],
+    "why": "Later meeting reversed the microphone replacement decision."
+   },
+   {
+    "id": "s3",
+    "words": "2026-03-02",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "2026-03-02",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 3,
+      "text": "Date: 2 March 2026"
+     }
+    ],
+    "why": "Minutes dated 2 March 2026 record the programme decision."
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 9,
+      "text": "Decision - we stop producing printed match programmes after the winter season (Jonas Keller)."
+     }
+    ],
+    "why": "Minutes attribute the decision to Jonas Keller."
+   },
+   {
+    "id": "s3",
+    "words": "cancelled",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "overturned",
+    "quotes": [
+     {
+      "source": "S21",
+      "line": 8,
+      "text": "- Overturned: we stop producing printed match programmes after the winter season. We go back to how it was."
+     }
+    ],
+    "why": "Later meeting overturned the programme decision."
+   },
+   {
+    "id": "s4",
+    "words": "2026-04-13",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "2026-04-13",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 3,
+      "text": "Date: 13 April 2026"
+     }
+    ],
+    "why": "Weekly meeting dated 13 April 2026 records the calendar decision."
+   },
+   {
+    "id": "s4",
+    "words": "Samir Okafor",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 6,
+      "text": "- Samir Okafor decided that all shoots and edit bookings go into a single shared calendar."
+     }
+    ],
+    "why": "Meeting notes name Samir Okafor as decider."
+   },
+   {
+    "id": "s4",
+    "words": "in force",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the decision's current status."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8659,
+  "output_tokens": 1276,
+  "usd": 0.001504,
+  "ms": 4614,
+  "cached": false
+ }
+}

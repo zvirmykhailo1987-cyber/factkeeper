@@ -1,0 +1,85 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castelln-fc.md",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "castellanfc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Account: Castellan FC BV; Domain: castellanfc.example; Industry: football club; Primary contact: Dario Conti; Account owner: Ines Duarte; Last modified: 2025-10-24"
+     }
+    ],
+    "why": "Domain listed for Castellan FC BV in the account record."
+   },
+   {
+    "id": "s2",
+    "words": "Football club",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "football club",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Account: Castellan FC BV; Domain: castellanfc.example; Industry: football club; Primary contact: Dario Conti; Account owner: Ines Duarte; Last modified: 2025-10-24"
+     }
+    ],
+    "why": "Industry recorded as football club for Castellan FC BV."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Castellan FC BV."
+     }
+    ],
+    "why": "Signed order forms with Castellan FC BV make it a client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6463,
+  "output_tokens": 432,
+  "usd": 0.000862,
+  "ms": 2559,
+  "cached": false
+ }
+}

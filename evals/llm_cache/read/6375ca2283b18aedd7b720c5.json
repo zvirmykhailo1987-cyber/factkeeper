@@ -1,0 +1,42 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/price-ideas.md",
+  "sources/contracts/grand-canal.md",
+  "sources/mail/isarco-2026.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Half day, full day, per deliverable.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Price ideas list with no concrete fact asserted."
+   },
+   {
+    "id": "s2",
+    "words": "To be discussed.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Status note, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2231,
+  "output_tokens": 146,
+  "usd": 0.000296,
+  "ms": 1833,
+  "cached": false
+ }
+}

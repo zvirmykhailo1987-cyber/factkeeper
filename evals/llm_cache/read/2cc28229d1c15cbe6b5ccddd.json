@@ -1,0 +1,161 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/northgate-athletics.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Description of a client type, no checkable fact in sources."
+   },
+   {
+    "id": "s2",
+    "words": "northgateath.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "northgateath.example",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 3,
+      "text": "Account: Northgate Athletics AS; Domain: northgateath.example; Industry: athletics club; Primary contact: Marco Fontana; Account owner: Piotr Zielak; Last modified: 2025-09-23"
+     }
+    ],
+    "why": "Account table lists the same domain for Northgate Athletics."
+   },
+   {
+    "id": "s3",
+    "words": "Piotr Zielak",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 12,
+      "text": "4. Representatives. On the client's side: Marco Fontana. On the producer's side: Piotr Zielak, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Piotr Zielak as responsible for the account."
+   },
+   {
+    "id": "s4",
+    "words": "Marco Fontana",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Marco Fontana",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 12,
+      "text": "4. Representatives. On the client's side: Marco Fontana. On the producer's side: Piotr Zielak, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Marco Fontana as the client representative."
+   },
+   {
+    "id": "s5",
+    "words": "Currently ongoing",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "ongoing",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on 15 May 2025 and continues until May 14, 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     }
+    ],
+    "why": "Contract runs from May 2025 to May 2027, so ongoing as of 2026."
+   },
+   {
+    "id": "s6",
+    "words": "Northgate Athletics Highlights Package",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Northgate Athletics Highlights Package",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Project: Northgate Athletics Highlights Package"
+     }
+    ],
+    "why": "Contract project name matches the referenced deal."
+   },
+   {
+    "id": "s7",
+    "words": "101000",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "86000",
+    "quotes": [
+     {
+      "source": "S24",
+      "line": 10,
+      "text": "we have agreed with Northgate Athletics the new price, it is EUR 86k/year starting from next Monday, before it was EUR 101k p.a.."
+     }
+    ],
+    "why": "Later email sets new price EUR 86k/year, replacing EUR 101k."
+   },
+   {
+    "id": "s8",
+    "words": "Closed won",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Deal ID: TM-2026-015; Deal: Northgate Athletics Highlights Package; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 101000; Owner: Piotr Zielak; Close date: 2025-04-29; Last modified: 2026-09-18"
+     }
+    ],
+    "why": "CRM deal stage shows Closed won."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8598,
+  "output_tokens": 1110,
+  "usd": 0.001415,
+  "ms": 4492,
+  "cached": false
+ }
+}

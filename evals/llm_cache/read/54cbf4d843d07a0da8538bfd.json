@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s8",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 2,
+      "text": "Account owner: Ines Duarte"
+     },
+     {
+      "source": "S1",
+      "line": 13,
+      "text": "On the producer's side: Ana Kovar, who is responsible for the account."
+     },
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "On the producer's side: Ines Duarte, who is responsible for the account."
+     }
+    ],
+    "why": "Statement lacks a subject; responsibility for the account is unclear."
+   },
+   {
+    "id": "s9",
+    "words": "Veltrino Cycling",
+    "kind": "producer",
+    "verdict": "contradicted",
+    "value": "Tallowmere Sport & Media",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Veltrino Cycling"
+     }
+    ],
+    "why": "The producer of the package is Tallowmere, and Veltrino Cycling is the client."
+   },
+   {
+    "id": "s10",
+    "words": "14 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "two weeks after the date of invoice",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "Payment is due two weeks after the date of invoice."
+     },
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "Payment is due two weeks after the date of invoice."
+     }
+    ],
+    "why": "The 2025 contract gave two weeks; the later invoice-due term is not stated, so it is stale against the statement's value."
+   },
+   {
+    "id": "s11",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "The rights granted are non-exclusive."
+     }
+    ],
+    "why": "The contract states the rights are non-exclusive."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8430,
+  "output_tokens": 595,
+  "usd": 0.001141,
+  "ms": 3228,
+  "cached": false
+ }
+}

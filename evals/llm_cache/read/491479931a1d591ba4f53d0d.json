@@ -1,0 +1,113 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energy-drinks.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Owen Brightwell",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Owen Brightwell",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Lumen Energy Drinks Matchday Live; Account: Lumen Energy Drinks; Stage: Terminated; Amount (EUR): 66000; Owner: Owen Brightwell; Close date: 2025-06-21; Last modified: 2026-09-21"
+     }
+    ],
+    "why": "Deal owner for Lumen Matchday Live is Owen Brightwell in the deal table."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "terminated",
+    "quotes": [
+     {
+      "source": "S28",
+      "line": 10,
+      "text": "unfortunately Lumen Energy Drinks gave notice today and the contract for Lumen Energy Drinks Matchday Live is terminated."
+     },
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Lumen Energy Drinks Matchday Live; Account: Lumen Energy Drinks; Stage: Terminated; Amount (EUR): 66000; Owner: Owen Brightwell; Close date: 2025-06-21; Last modified: 2026-09-21"
+     }
+    ],
+    "why": "Lumen's Matchday Live contract is terminated; status 'client' is not the latest state for that deal."
+   },
+   {
+    "id": "s3",
+    "words": "Lumen Energy Drinks GmbH",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks GmbH",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks GmbH."
+     }
+    ],
+    "why": "Order form names the client as Lumen Energy Drinks GmbH; sponsor brand is described in the account table."
+   },
+   {
+    "id": "s4",
+    "words": "lumendri.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "lumendri.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Agnes Kowal; Account owner: Owen Brightwell; Last modified: 2025-10-06"
+     }
+    ],
+    "why": "Account table lists the domain as lumendri.example."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8561,
+  "output_tokens": 825,
+  "usd": 0.001269,
+  "ms": 3192,
+  "cached": false
+ }
+}

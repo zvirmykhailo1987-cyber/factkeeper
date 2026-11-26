@@ -1,0 +1,101 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-podcast.md",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "€ 4,000/mo",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "€4,000 pcm",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "The Client shall pay a fee of €4,000 pcm, excluding VAT. Invoices are payable within thirty (30) days of receipt of the invoice."
+     }
+    ],
+    "why": "Agreement fee of €4,000 per month, excluding VAT, matches statement."
+   },
+   {
+    "id": "s14",
+    "words": "July 20, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "20 July 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "This agreement is made on 20 July 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Castellan FC GmbH (\"the Client\"), represented by Priya Raman."
+     }
+    ],
+    "why": "Agreement dated and signed 20 July 2025, same date as statement."
+   },
+   {
+    "id": "s15",
+    "words": "7.5%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives any discount percentage for this deal."
+   },
+   {
+    "id": "s16",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "thirty (30) days of receipt of the invoice",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "The Client shall pay a fee of €4,000 pcm, excluding VAT. Invoices are payable within thirty (30) days of receipt of the invoice."
+     }
+    ],
+    "why": "Invoices payable within 30 days of receipt, matching statement."
+   },
+   {
+    "id": "s17",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A see-also link to another page, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5584,
+  "output_tokens": 611,
+  "usd": 0.000864,
+  "ms": 3157,
+  "cached": false
+ }
+}

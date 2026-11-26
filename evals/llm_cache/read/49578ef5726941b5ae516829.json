@@ -1,0 +1,86 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-brand-film.html",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-21-026-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s6",
+    "words": "running",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states a status for the Lumen Energy Drinks Brand Film."
+   },
+   {
+    "id": "s7",
+    "words": "2 March 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "2 March 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "4. Delivery. The final masters shall be delivered no later than 2 March 2026."
+     }
+    ],
+    "why": "Contract sets final masters delivery 2 March 2026; never amended."
+   },
+   {
+    "id": "s12",
+    "words": "four films",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "4 films",
+    "quotes": [
+     {
+      "source": "S14",
+      "line": 7,
+      "text": "1. The scope is changed from three films to 4 films."
+     }
+    ],
+    "why": "Amendment of 3 March 2026 changed scope to 4 films."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8125,
+  "output_tokens": 304,
+  "usd": 0.01929,
+  "ms": 3268,
+  "cached": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley-tourist-board.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/velmora-france.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Henrik Solberg",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Priya Anand",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     }
+    ],
+    "why": "Statement is about owner of a page; sources show Henrik owns Tarn Valley Tourism only, page owner not given"
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives the status of this page or account as active"
+   },
+   {
+    "id": "s3",
+    "words": "Camille Aubert",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Camille Aubert",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     }
+    ],
+    "why": "Camille Aubert is the client's primary contact per the account table"
+   },
+   {
+    "id": "s4",
+    "words": "www.tarnvalley.example",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A website address, not a business fact"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2642,
+  "output_tokens": 465,
+  "usd": 0.000497,
+  "ms": 2849,
+  "cached": false
+ }
+}

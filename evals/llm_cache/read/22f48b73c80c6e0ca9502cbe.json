@@ -1,0 +1,125 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energy-drinks.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive label with no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "lumendri.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "lumendri.example",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 10,
+      "text": "Account: Lumen Energy Drinks Ltd; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-11-03"
+     }
+    ],
+    "why": "Domain matches the account record."
+   },
+   {
+    "id": "s3",
+    "words": "Tomas Reyes",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Tomas Reyes",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 17,
+      "text": "| Account manager | Tomas Reyes |"
+     },
+     {
+      "source": "S12",
+      "line": 10,
+      "text": "Account: Lumen Energy Drinks Ltd; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-11-03"
+     }
+    ],
+    "why": "Account manager and account owner are both Tomas Reyes."
+   },
+   {
+    "id": "s4",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "ongoing",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 12,
+      "text": "Lumen Energy Drinks agreed to keep going - the agreement is extended through 31st May 2028."
+     }
+    ],
+    "why": "Latest email says the agreement continues; status is ongoing."
+   },
+   {
+    "id": "s5",
+    "words": "Lumen Energy Drinks Training Clips",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Training Clips",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "| Project | Lumen Energy Drinks Training Clips |"
+     }
+    ],
+    "why": "Project name matches the order form."
+   },
+   {
+    "id": "s6",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label with no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6556,
+  "output_tokens": 739,
+  "usd": 0.001025,
+  "ms": 2836,
+  "cached": false
+ }
+}

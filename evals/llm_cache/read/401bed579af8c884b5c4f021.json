@@ -1,0 +1,142 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions.md",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "2026-02-09",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "2026-02-09",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 1,
+      "text": "# Partners' lunch, 9 Feb 2026"
+     },
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "We've had enough of unpaid pitches. From now on no more unpaid pitches for new clients - Rosa made the call and nobody objected."
+     }
+    ],
+    "why": "Lunch dated 9 Feb 2026 records the decision."
+   },
+   {
+    "id": "s1",
+    "words": "Rosa Lindgren",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Rosa Lindgren",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "We've had enough of unpaid pitches. From now on no more unpaid pitches for new clients - Rosa made the call and nobody objected."
+     }
+    ],
+    "why": "Minutes say Rosa made the call."
+   },
+   {
+    "id": "s2",
+    "words": "2026-04-20",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "20/04/2026",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 3,
+      "text": "20/04/2026"
+     },
+     {
+      "source": "S9",
+      "line": 5,
+      "text": "1. Van. Mei has run the numbers and decided to buy the second mobile recording van instead of renting it."
+     }
+    ],
+    "why": "Monday meeting dated 20/04/2026 records the decision."
+   },
+   {
+    "id": "s2",
+    "words": "Mei Tanaka",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Mei Tanaka",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 5,
+      "text": "1. Van. Mei has run the numbers and decided to buy the second mobile recording van instead of renting it."
+     }
+    ],
+    "why": "Minutes say Mei decided the van purchase."
+   },
+   {
+    "id": "s3",
+    "words": "2026-06-08",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "8 June 2026",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 1,
+      "text": "# Monday meeting 8 June 2026"
+     },
+     {
+      "source": "S10",
+      "line": 3,
+      "text": "Callum decided to publish the podcast on Wednesdays, not Mondays."
+     }
+    ],
+    "why": "Meeting of 8 June 2026 records the decision."
+   },
+   {
+    "id": "s3",
+    "words": "Callum Drew",
+    "kind": "decided_by",
+    "verdict": "stale",
+    "value": "Callum Drew",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 3,
+      "text": "Callum decided to publish the podcast on Wednesdays, not Mondays."
+     },
+     {
+      "source": "S11",
+      "line": 3,
+      "text": "Podcast day: the numbers on Wednesday are worse. Callum: scrap the Wednesday idea, we go back to publishing the podcast on Mondays. Agreed."
+     }
+    ],
+    "why": "Wednesday decision was reversed to Mondays on 6 July 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4025,
+  "output_tokens": 950,
+  "usd": 0.000878,
+  "ms": 4042,
+  "cached": false
+ }
+}

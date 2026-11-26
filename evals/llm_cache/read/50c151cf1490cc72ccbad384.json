@@ -1,0 +1,201 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/extra-time.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Aurora Mobile",
+    "kind": "owner",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label with no fact about a value, date, person or status."
+   },
+   {
+    "id": "s2",
+    "words": "Thursdays",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the day of the week for Extra Time."
+   },
+   {
+    "id": "s3",
+    "words": "our own format; Aurora Mobile sponsors it",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 6,
+      "text": "Property: the podcast \"Extra Time\""
+     },
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Sponsor: Aurora Mobile Sp. z o.o."
+     }
+    ],
+    "why": "Agreement names Aurora Mobile as sponsor of Extra Time; own-format claim unsupported."
+   },
+   {
+    "id": "s4",
+    "words": "Fabio Conte",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Presenter",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Name: Fabio Conte; E-Mail: fabio@ninetytwo.example; Title: Presenter"
+     }
+    ],
+    "why": "Contact table lists Fabio Conte as Presenter, i.e. host."
+   },
+   {
+    "id": "s5",
+    "words": "Lena Ostrowska",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Director of Audio",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "- Lena: promoted! Director of Audio as of 1 July. Cake."
+     },
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Name: Lena Ostrowska; E-Mail: lena@ninetytwo.example; Title: Head of Audio"
+     }
+    ],
+    "why": "Older table says Head of Audio; later note promotes her to Director of Audio."
+   },
+   {
+    "id": "s6",
+    "words": "5.5k a month",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "EUR 6,200 a month",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "Sponsorship fee: EUR 5,500 net per month"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "as agreed on Friday we raise the sponsoring of Extra Time to EUR 6,200 a month from August, in exchange for the mid-roll. I attach the signed amendment."
+     }
+    ],
+    "why": "Raised to EUR 6,200 a month from August by later mail; 5,500 was the original."
+   },
+   {
+    "id": "s7",
+    "words": "1 Mar 2026 > 28 Feb 2027",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "1 March 2026 until 28 February 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "Period: 1 March 2026 until 28 February 2027"
+     }
+    ],
+    "why": "Sponsorship period matches exactly."
+   },
+   {
+    "id": "s8",
+    "words": "48 episodes a year",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "52 episodes",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "- Extra Time: 48 episodes confirmed for this year, average 61k listeners per the June report."
+     },
+     {
+      "source": "S6",
+      "line": 10,
+      "text": "BTW, could you think about 52 episodes?"
+     }
+    ],
+    "why": "Note confirms 48 episodes this year; the 52 mention is only a question, so not contradicting a year count."
+   },
+   {
+    "id": "s9",
+    "words": "average 61,000 listeners",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "61k",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "- Extra Time: 48 episodes confirmed for this year, average 61k listeners per the June report."
+     }
+    ],
+    "why": "June report gives average of 61k listeners, same value."
+   },
+   {
+    "id": "s10",
+    "words": "Lena",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Ostrowska",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "Lena keeps Aurora Mobile."
+     },
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Account: Aurora Mobile; Show: Extra Time; Owner: Lena Ostrowska; Phase: Won; Last change: 2026-03-01"
+     }
+    ],
+    "why": "Lena Ostrowska owns the Aurora Mobile account and sponsor relationship."
+   },
+   {
+    "id": "s11",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current sponsor status; only the agreement phase Won is given."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3601,
+  "output_tokens": 1497,
+  "usd": 0.001109,
+  "ms": 5466,
+  "cached": false
+ }
+}

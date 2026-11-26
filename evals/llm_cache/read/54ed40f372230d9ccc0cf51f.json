@@ -1,0 +1,182 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-brand-film.html",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "5%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for Kestrel Footwear Brand Film."
+   },
+   {
+    "id": "s6",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "contradicted",
+    "value": "sixty (60) days after the date of invoice",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays EUR 22.000. Payment is due sixty (60) days after the date of invoice."
+     }
+    ],
+    "why": "Contract S6 states payment due 60 days after invoice, not 30."
+   },
+   {
+    "id": "s7",
+    "words": "EUR 22,000 total",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 22.000",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays EUR 22.000. Payment is due sixty (60) days after the date of invoice."
+     }
+    ],
+    "why": "Contract and CRM both give EUR 22,000 for this deal."
+   },
+   {
+    "id": "s8",
+    "words": "Mara Bellini",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 14,
+      "text": "6. Representatives. On the client's side: Lukas Brandt. On the producer's side: Mara Bellini, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Mara Bellini as the producer's account lead."
+   },
+   {
+    "id": "s9",
+    "words": "30 Nov 26",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "November 30, 2026",
+    "quotes": [
+     {
+      "source": "S20",
+      "line": 8,
+      "text": "the launch of Kestrel Footwear Brand Film is postponed, new date is November 30, 2026, the client confirmed."
+     }
+    ],
+    "why": "Later email confirms the launch moved to November 30, 2026."
+   },
+   {
+    "id": "s10",
+    "words": "09/07/2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 9th day of July 2025",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "dated the 9th day of July 2025"
+     }
+    ],
+    "why": "Contract dated 9 July 2025, matching the statement's date."
+   },
+   {
+    "id": "s11",
+    "words": "31st July 2027",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "October 31, 2027",
+    "quotes": [
+     {
+      "source": "S11",
+      "line": 7,
+      "text": "1. The term is extended until October 31, 2027."
+     },
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on 1 August 2025 and continues until July 31, 2027, unless terminated earlier by either party giving not less than 30 days notice in writing."
+     }
+    ],
+    "why": "Original term ended July 31, 2027; amendment extended it to October 31, 2027."
+   },
+   {
+    "id": "s12",
+    "words": "1st August 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 August 2025",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on 1 August 2025 and continues until July 31, 2027, unless terminated earlier by either party giving not less than 30 days notice in writing."
+     }
+    ],
+    "why": "Contract states the start date as 1 August 2025."
+   },
+   {
+    "id": "s13",
+    "words": "under contract at the moment",
+    "kind": "status",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Vague status statement without a checkable fact."
+   },
+   {
+    "id": "s14",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client name label, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8504,
+  "output_tokens": 1212,
+  "usd": 0.001456,
+  "ms": 4717,
+  "cached": false
+ }
+}

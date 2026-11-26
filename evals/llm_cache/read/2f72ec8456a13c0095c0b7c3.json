@@ -1,0 +1,83 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/grand-canal-swim.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "What we have",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading text, no checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "live coverage + after-movie",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "live and delivers an after-movie",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The contractor covers the 2026 edition live and delivers an after-movie."
+     }
+    ],
+    "why": "Contract covers edition live and delivers an after-movie."
+   },
+   {
+    "id": "s4",
+    "words": "€38,500",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 38,500",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Remuneration: EUR 38,500 for the whole job"
+     }
+    ],
+    "why": "Contract remuneration matches for the 2026 edition."
+   },
+   {
+    "id": "s5",
+    "words": "50% at signature, rest on delivery",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "half of it at signature and the other half on delivery",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "half of it at signature and the other half on delivery"
+     }
+    ],
+    "why": "Half at signature, half on delivery matches."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3491,
+  "output_tokens": 412,
+  "usd": 0.011102,
+  "ms": 3613,
+  "cached": false
+ }
+}

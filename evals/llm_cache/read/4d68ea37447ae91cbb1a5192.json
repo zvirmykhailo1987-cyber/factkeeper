@@ -1,0 +1,146 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/northgate-athletics-highlights-package.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Northgate Athletics",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Northgate Athletics",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Northgate Athletics AS"
+     }
+    ],
+    "why": "Client named in the contract."
+   },
+   {
+    "id": "s2",
+    "words": "Piotr Zielak",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "On the producer's side: Piotr Zielak, who is responsible for the account."
+     }
+    ],
+    "why": "Named as producer's account lead."
+   },
+   {
+    "id": "s3",
+    "words": "15th June 2025",
+    "kind": "start",
+    "verdict": "contradicted",
+    "value": "15 May 2025",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "The contract starts on 15 May 2025 and continues until May 14, 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     }
+    ],
+    "why": "Contract states start 15 May 2025, not June."
+   },
+   {
+    "id": "s4",
+    "words": "€86,000 p.a.",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 86k/year",
+    "quotes": [
+     {
+      "source": "S24",
+      "line": 10,
+      "text": "we have agreed with Northgate Athletics the new price, it is EUR 86k/year starting from next Monday, before it was EUR 101k p.a.."
+     }
+    ],
+    "why": "Agreed new price of 86k per year, later than original 101k."
+   },
+   {
+    "id": "s5",
+    "words": "Marco Fontana",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Marco Fontana",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "On the client's side: Marco Fontana."
+     }
+    ],
+    "why": "Client-side representative in the contract."
+   },
+   {
+    "id": "s6",
+    "words": "14/05/2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "May 14, 2027",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "The contract starts on 15 May 2025 and continues until May 14, 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     }
+    ],
+    "why": "Expiry date matches May 14, 2027."
+   },
+   {
+    "id": "s7",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Contract executed, but no source confirms current running status."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8427,
+  "output_tokens": 810,
+  "usd": 0.001248,
+  "ms": 3140,
+  "cached": false
+ }
+}

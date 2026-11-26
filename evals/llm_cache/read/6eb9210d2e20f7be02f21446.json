@@ -1,0 +1,40 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/old-studio-floor-plan.md",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "green wall",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a green wall in the studio."
+   },
+   {
+    "id": "s1",
+    "words": "two desks",
+    "kind": "count",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions the number of desks in the studio."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2003,
+  "output_tokens": 132,
+  "usd": 0.000266,
+  "ms": 1740,
+  "cached": false
+ }
+}

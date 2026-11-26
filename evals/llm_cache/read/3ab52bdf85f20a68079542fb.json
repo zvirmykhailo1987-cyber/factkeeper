@@ -1,0 +1,81 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-05-18-023-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "Ostrava Hoops",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is just a client name with no fact about it."
+   },
+   {
+    "id": "s11",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is just a client name with no fact about it."
+   },
+   {
+    "id": "s12",
+    "words": "Wexcombe Marathon",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is just a client name with no fact about it."
+   },
+   {
+    "id": "s13",
+    "words": "Team",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is just a heading with no fact about people."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8651,
+  "output_tokens": 279,
+  "usd": 0.001005,
+  "ms": 2078,
+  "cached": false
+ }
+}

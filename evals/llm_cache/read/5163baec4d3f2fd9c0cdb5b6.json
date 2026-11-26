@@ -1,0 +1,54 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ostrava-hoops.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Currently running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Currently running",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The agreement takes effect on 1 June 2025 and expires on the 30th day of November 2026."
+     },
+     {
+      "source": "S4",
+      "line": 14,
+      "text": "Deal ID: TM-2026-037; Deal: Ostrava Hoops Social Retainer; Account: Ostrava Hoops; Stage: Closed won; Amount (EUR): 12000; Owner: Ana Kovar; Close date: 2025-05-19; Last modified: 2026-03-25"
+     }
+    ],
+    "why": "Contract runs June 2025 to Nov 2026; page dated Aug 2026, no termination or extension decided."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5060,
+  "output_tokens": 266,
+  "usd": 0.01278,
+  "ms": 2753,
+  "cached": false
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-02-16.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Nils Aronsen (Managing Partner)",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Managing Partner",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "Dario becomes Head of Social on 1 September. Nils remains Managing Partner."
+     }
+    ],
+    "why": "Nils remains Managing Partner per S8."
+   },
+   {
+    "id": "s1",
+    "words": "Pia Voll (Partnerships)",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states Pia's job title."
+   },
+   {
+    "id": "s1",
+    "words": "Dario Fink (Social Lead)",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Head of Social",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "Dario becomes Head of Social on 1 September. Nils remains Managing Partner."
+     }
+    ],
+    "why": "Dario becomes Head of Social on 1 September; no source ever says Social Lead."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3046,
+  "output_tokens": 333,
+  "usd": 0.009422,
+  "ms": 3422,
+  "cached": false
+ }
+}

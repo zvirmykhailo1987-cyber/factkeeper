@@ -1,0 +1,135 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/vaulters-union.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "since 2022",
+    "kind": "start",
+    "verdict": "contradicted",
+    "value": "1 September 2024",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| A1 | Commencement | 1 September 2024 |"
+     }
+    ],
+    "why": "Agreement commenced September 2024, not 2022."
+   },
+   {
+    "id": "s2",
+    "words": "expires at the end of August 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 August 2027",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "| A2 | Expiry | 31 August 2027 |"
+     }
+    ],
+    "why": "Expiry 31 August 2027 matches end of August 2027."
+   },
+   {
+    "id": "s2",
+    "words": "all four of them",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "4 national championships per year",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 17,
+      "text": "| A5 | Scope | 4 national championships per year |"
+     }
+    ],
+    "why": "Scope is four national championships per year."
+   },
+   {
+    "id": "s3",
+    "words": "one hundred and twelve thousand euros per year",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 112.000 per contract year",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 15,
+      "text": "| A3 | Base fee | EUR 112.000 per contract year, payable in two equal instalments |"
+     }
+    ],
+    "why": "Base fee 112,000 per year matches."
+   },
+   {
+    "id": "s3",
+    "words": "paid in two halves",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "payable in two equal instalments",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 15,
+      "text": "| A3 | Base fee | EUR 112.000 per contract year, payable in two equal instalments |"
+     }
+    ],
+    "why": "Two equal instalments equals two halves."
+   },
+   {
+    "id": "s3",
+    "words": "a fifth (20 %)",
+    "kind": "commission",
+    "verdict": "contradicted",
+    "value": "15%",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 16,
+      "text": "| A4 | Sponsorship income | Longbow retains 15% |"
+     }
+    ],
+    "why": "Longbow retains 15%, not 20%."
+   },
+   {
+    "id": "s6",
+    "words": "six months' warning",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "six months' notice",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 18,
+      "text": "| A6 | Termination | six months' notice |"
+     }
+    ],
+    "why": "Termination requires six months' notice."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3712,
+  "output_tokens": 794,
+  "usd": 0.015364,
+  "ms": 5340,
+  "cached": false
+ }
+}

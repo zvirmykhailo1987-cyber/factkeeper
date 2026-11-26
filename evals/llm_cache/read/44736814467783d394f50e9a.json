@@ -1,0 +1,94 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-social-retainer.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "10th January 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "January 10, 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "dated January 10, 2025"
+     }
+    ],
+    "why": "Contract is dated January 10, 2025; CRM close date matches."
+   },
+   {
+    "id": "s15",
+    "words": "31 October 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "October 31, 2027",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "I confirm that the Halvorsen Cup Social Retainer is extended until October 31, 2027 instead of 2027-07-31."
+     }
+    ],
+    "why": "Leila's email confirms extension to October 31, 2027, replacing the contract's July 2027 end."
+   },
+   {
+    "id": "s17",
+    "words": "1 February 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "February 1, 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on February 1, 2025"
+     }
+    ],
+    "why": "Contract commencement clause gives February 1, 2025."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8327,
+  "output_tokens": 371,
+  "usd": 0.020364,
+  "ms": 3616,
+  "cached": false
+ }
+}

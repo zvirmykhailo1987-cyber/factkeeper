@@ -1,0 +1,102 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-podcast.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "Mara Bellini",
+    "kind": "producer",
+    "verdict": "contradicted",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 6,
+      "text": "Deal ID: TM-2026-019; Deal: Veltrino Cycling Podcast; Account: Veltrino Cycling; Stage: Closed won; Amount (EUR): 5000; Owner: Samir Okafor; Close date: 2025-04-27; Last modified: 2026-07-05"
+     }
+    ],
+    "why": "Deal owner is Samir Okafor, not Mara Bellini; no producer role stated for the podcast"
+   },
+   {
+    "id": "s11",
+    "words": "twenty-one episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "21 episodes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 6,
+      "text": "Tallowmere will produce the Veltrino Cycling Podcast for the Client. The services comprise 21 episodes."
+     }
+    ],
+    "why": "Services agreement TM-2026-019 states 21 episodes"
+   },
+   {
+    "id": "s12",
+    "words": "14/11/2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14 November 2027",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 7,
+      "text": "1. The agreement, which would have ended on the 14th day of May 2027, shall now continue until 14 November 2027."
+     }
+    ],
+    "why": "Amendment of 23 March 2026 extends expiry to 14 November 2027"
+   },
+   {
+    "id": "s13",
+    "words": "2,750 EUR",
+    "kind": "kill_fee",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a kill fee for the Veltrino Cycling Podcast"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8457,
+  "output_tokens": 569,
+  "usd": 0.00113,
+  "ms": 2870,
+  "cached": false
+ }
+}

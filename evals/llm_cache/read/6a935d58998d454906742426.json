@@ -1,0 +1,77 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/summer-routes.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage says status is 'active'; the CRM shows stage Customer but not for this page's subject."
+   },
+   {
+    "id": "s6",
+    "words": "Eight route guides",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "10 guides",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide."
+     },
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Tarn Valley: they want 10 guides now instead of 8, signed off by Camille on Friday. Same price per guide."
+     }
+    ],
+    "why": "Order of 8 guides later raised to 10."
+   },
+   {
+    "id": "s6",
+    "words": "€3,100 each",
+    "kind": "rate",
+    "verdict": "contradicted",
+    "value": "EUR 2,900 per guide",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide."
+     },
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Same price per guide."
+     }
+    ],
+    "why": "Price per guide is 2,900, unchanged later; never 3,100."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3435,
+  "output_tokens": 412,
+  "usd": 0.01099,
+  "ms": 3902,
+  "cached": false
+ }
+}

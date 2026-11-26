@@ -1,0 +1,118 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions/decision-log.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "ID: D-11; Date: 2025-12-15; Decision: Cap weekend shoots at two per crew member each month; Decided by: Nadia Verhoeven; Status: in force",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "dropped",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "- We agreed that weekend shoots are capped at two per crew member each month. Nadia Verhoeven approved."
+     },
+     {
+      "source": "S13",
+      "line": 9,
+      "text": "| Decisions | The decision that weekend shoots are capped at two per crew member each month is dropped. |"
+     }
+    ],
+    "why": "Decision made 2025-12-15 by Nadia, but dropped on 6 April 2026."
+   },
+   {
+    "id": "s2",
+    "words": "ID: D-12; Date: 2026-01-26; Decision: Replace the old podcast studio microphones before summer; Decided by: Leila Haddad; Status: in force",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in force",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 6,
+      "text": "- Decision - the old podcast studio microphones get replaced before summer (Leila Haddad)."
+     }
+    ],
+    "why": "Decision recorded 26 Jan 2026 by Leila; no later change."
+   },
+   {
+    "id": "s3",
+    "words": "ID: D-13; Date: 2026-02-23; Decision: Move the Friday highlights show to a Thursday evening slot; Decided by: Owen Brightwell; Status: in force",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in force",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 6,
+      "text": "Resolved: the Friday highlights show moves to a Thursday evening slot, approved by Owen Brightwell."
+     }
+    ],
+    "why": "Resolved 23 Feb 2026, approved by Owen; no reversal."
+   },
+   {
+    "id": "s4",
+    "words": "ID: D-14; Date: 2026-04-20; Decision: Open a second edit suite in the north office; Decided by: Ana Kovar; Status: cancelled",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "cancelled",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 8,
+      "text": "| Decisions | Decision - open a second edit suite in the north office (Ana Kovar). |"
+     },
+     {
+      "source": "S21",
+      "line": 13,
+      "text": "- The decision that open a second edit suite in the north office is dropped."
+     }
+    ],
+    "why": "Decided 20 April by Ana, later dropped on 22 June."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8674,
+  "output_tokens": 819,
+  "usd": 0.025538,
+  "ms": 5704,
+  "cached": false
+ }
+}

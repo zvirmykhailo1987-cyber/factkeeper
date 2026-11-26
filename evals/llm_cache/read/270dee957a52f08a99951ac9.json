@@ -1,0 +1,147 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Veltrino Cycling"
+     }
+    ],
+    "why": "Client named in the contract."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-011",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-011",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Reference: TM-2026-011"
+     }
+    ],
+    "why": "Deal reference matches contract reference."
+   },
+   {
+    "id": "s3",
+    "words": "on hold",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "On hold",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Stage: On hold"
+     }
+    ],
+    "why": "CRM stage is on hold; client also asked to pause."
+   },
+   {
+    "id": "s4",
+    "words": "€46k p.a.",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 46.000 per annum",
+    "quotes": [
+     {
+      "source": "S11",
+      "line": 7,
+      "text": "1. In section 3, \"EUR 38,000.00/year\" is deleted and replaced with \"EUR 46.000 per annum\"."
+     }
+    ],
+    "why": "Amendment replaces €38k with €46k per annum."
+   },
+   {
+    "id": "s5",
+    "words": "15/06/2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "15 June 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on the 15th day of June 2025 and continues until the 14th day of December 2026, unless terminated earlier by either party giving not less than ninety (90) days notice in writing."
+     }
+    ],
+    "why": "Contract start date matches."
+   },
+   {
+    "id": "s6",
+    "words": "Agnes Kowal",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Agnes Kowal",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "5. Representatives. On the client's side: Agnes Kowal. On the producer's side: Ines Duarte, who is responsible for the account."
+     }
+    ],
+    "why": "Client-side representative in the contract."
+   },
+   {
+    "id": "s7",
+    "words": "14/12/2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14 December 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on the 15th day of June 2025 and continues until the 14th day of December 2026, unless terminated earlier by either party giving not less than ninety (90) days notice in writing."
+     }
+    ],
+    "why": "Contract end date matches; Ines's 2027 idea is only a mail suggestion."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8192,
+  "output_tokens": 888,
+  "usd": 0.001263,
+  "ms": 3860,
+  "cached": false
+ }
+}

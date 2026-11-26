@@ -1,0 +1,115 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/nordlys.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Supplements",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Nordlys as a supplements brand or its location."
+   },
+   {
+    "id": "s1",
+    "words": "Bergen",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Nordlys Nutrition's city of origin."
+   },
+   {
+    "id": "s2",
+    "words": "Ingrid Haug",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Ingrid Haug",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Contact at Nordlys: Ingrid Haug."
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Nordlys Nutrition; Domain: nordlys.example; Owner: Aoife Brennan; Primary contact: Ingrid Haug; Stage: Active; Last modified: 2026-07-01"
+     }
+    ],
+    "why": "Agreement and CRM both name Ingrid Haug as Nordlys contact."
+   },
+   {
+    "id": "s3",
+    "words": "Aoife Brennan",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Aoife Brennan",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Nordlys Nutrition; Domain: nordlys.example; Owner: Aoife Brennan; Primary contact: Ingrid Haug; Stage: Active; Last modified: 2026-07-01"
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "I am off from tomorrow until January. Aoife will look after Nordlys in the meantime and you can call her about anything."
+     }
+    ],
+    "why": "CRM lists Aoife as owner and she covers Nordlys during leave."
+   },
+   {
+    "id": "s4",
+    "words": "Active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Nordlys Nutrition; Domain: nordlys.example; Owner: Aoife Brennan; Primary contact: Ingrid Haug; Stage: Active; Last modified: 2026-07-01"
+     }
+    ],
+    "why": "CRM stage for Nordlys Nutrition is Active."
+   },
+   {
+    "id": "s5",
+    "words": "GBP 39,000",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "39,000 pounds",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds. The other terms do not change."
+     }
+    ],
+    "why": "May 2026 renewal signed at 39,000 pounds, replacing the 36,000 original fee."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2966,
+  "output_tokens": 890,
+  "usd": 0.000742,
+  "ms": 3873,
+  "cached": false
+ }
+}

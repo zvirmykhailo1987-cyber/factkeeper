@@ -1,0 +1,35 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/how-we-work.md",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Every client has one account manager.",
+    "kind": "role",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "General statement of practice; no specific verifiable fact about a particular client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3039,
+  "output_tokens": 85,
+  "usd": 0.006928,
+  "ms": 2052,
+  "cached": false
+ }
+}

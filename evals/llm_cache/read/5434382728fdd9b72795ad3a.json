@@ -1,0 +1,124 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-matchday-live.html",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "25 June 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "25 June 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "dated the 25th day of June 2025"
+     }
+    ],
+    "why": "S3 dated 25 June 2025; S2 close date 2025-06-25 matches."
+   },
+   {
+    "id": "s11",
+    "words": "14th July 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14 July 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "continues until 14 July 2027, unless terminated earlier by either party giving not less than 30 days notice in writing."
+     }
+    ],
+    "why": "S3 states term ends 14 July 2027."
+   },
+   {
+    "id": "s12",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 12,
+      "text": "Nothing in this agreement grants exclusivity; the licence is non-exclusive."
+     }
+    ],
+    "why": "S3 clause 4 states the licence is non-exclusive."
+   },
+   {
+    "id": "s13",
+    "words": "15.7.2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "July 15, 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The contract starts on July 15, 2025 and continues until 14 July 2027"
+     }
+    ],
+    "why": "S3 states the contract starts on July 15, 2025."
+   },
+   {
+    "id": "s14",
+    "words": "19 events",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "19 live events",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "The producer shall deliver 19 live events during the term."
+     }
+    ],
+    "why": "S3 scope is 19 live events; S18 question of 24 is only a proposal."
+   },
+   {
+    "id": "s15",
+    "words": "Kestrel Footwear",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a bare client name, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7297,
+  "output_tokens": 663,
+  "usd": 0.001061,
+  "ms": 2944,
+  "cached": false
+ }
+}

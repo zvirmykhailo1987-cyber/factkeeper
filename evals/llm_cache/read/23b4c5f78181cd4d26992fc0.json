@@ -1,0 +1,103 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/team.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Commercial Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Commercial Director",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Name: Sunniva Moe; Email: sunniva@northernrelay.example; Role: Commercial Director"
+     }
+    ],
+    "why": "Team table lists Sunniva Moe as Commercial Director."
+   },
+   {
+    "id": "s2",
+    "words": "Senior Producer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Senior Producer",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Name: Eirik Dahl; Email: eirik@northernrelay.example; Role: Senior Producer"
+     }
+    ],
+    "why": "Team table lists Eirik Dahl as Senior Producer."
+   },
+   {
+    "id": "s3",
+    "words": "Studio Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Studio Manager",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Name: Jonna Lind; Email: jonna@northernrelay.example; Role: Studio Manager"
+     }
+    ],
+    "why": "Team table lists Jonna Lind as Studio Manager."
+   },
+   {
+    "id": "s4",
+    "words": "Junior Editor",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Editor",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "**Aron** - probation is over. He is now an Editor, no longer junior."
+     },
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "Name: Aron Bakke; Email: aron@northernrelay.example; Role: Junior Editor"
+     }
+    ],
+    "why": "Later minutes say Aron is now Editor, no longer junior."
+   },
+   {
+    "id": "s4b",
+    "words": "March 2026",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Aron Bakke's joining date."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4040,
+  "output_tokens": 622,
+  "usd": 0.000715,
+  "ms": 2448,
+  "cached": false
+ }
+}

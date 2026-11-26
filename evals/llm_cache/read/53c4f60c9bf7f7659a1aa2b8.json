@@ -1,0 +1,169 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/granata-tennis-academy-social-retainer.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Granata Tennis Academy",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Granata Tennis Academy",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Granata Tennis Academy GmbH"
+     }
+    ],
+    "why": "Client named in the contract, matches the statement."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-013",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-013",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Reference: TM-2026-013"
+     }
+    ],
+    "why": "Reference number matches the contract."
+   },
+   {
+    "id": "s3",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Stage: Closed won"
+     }
+    ],
+    "why": "CRM shows closed won; contract is in force from 2025-01-01."
+   },
+   {
+    "id": "s4",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S14",
+      "line": 2,
+      "text": "Account owner: Piotr Zielak"
+     },
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "On the producer's side: Piotr Zielak, who is responsible for the account."
+     }
+    ],
+    "why": "Contract and account record name Piotr Zielak as account owner."
+   },
+   {
+    "id": "s5",
+    "words": "Diego Salas",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Diego Salas",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 10,
+      "text": "Sofia Marchetti has moved on from Granata Tennis Academy, so our point of contact from now on is Diego Salas."
+     }
+    ],
+    "why": "Diego Salas named as point of contact in a later email."
+   },
+   {
+    "id": "s6",
+    "words": "2025-01-01",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1st day of January 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "The contract starts on the 1st day of January 2025 and continues until December 31, 2026"
+     }
+    ],
+    "why": "Contract commencement date is 1 January 2025."
+   },
+   {
+    "id": "s7",
+    "words": "EUR 6,500 monthly",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€ 6,500 a month",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "In return the client pays € 6,500 a month."
+     }
+    ],
+    "why": "Monthly fee matches the contract."
+   },
+   {
+    "id": "s8",
+    "words": "31st December 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "December 31, 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "continues until December 31, 2026"
+     }
+    ],
+    "why": "Contract end date matches."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8218,
+  "output_tokens": 916,
+  "usd": 0.00128,
+  "ms": 3717,
+  "cached": false
+ }
+}

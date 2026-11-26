@@ -1,0 +1,82 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/office.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lena Fuchs",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Partnerships",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Name: Lena Fuchs; E-mail: lena.fuchs@corridorleague.example; Title: Head of Partnerships"
+     }
+    ],
+    "why": "Lena Fuchs title matches S4 directory."
+   },
+   {
+    "id": "s2",
+    "words": "Bruno Lang",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Media Rights Manager",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Name: Bruno Lang; E-mail: bruno.lang@corridorleague.example; Title: Media Rights Manager"
+     }
+    ],
+    "why": "Bruno Lang title matches S4 directory."
+   },
+   {
+    "id": "s3",
+    "words": "Tomasz Wrona",
+    "kind": "role",
+    "verdict": "contradicted",
+    "value": "Operations Manager",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Name: Tomasz Wrona; E-mail: tomasz.wrona@corridorleague.example; Title: Operations Manager"
+     }
+    ],
+    "why": "Directory gives Tomasz Wrona the title Operations Manager, not Venue Manager."
+   },
+   {
+    "id": "s4",
+    "words": "city",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement about who pays office rent; no passage addresses office rent."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3519,
+  "output_tokens": 495,
+  "usd": 0.000599,
+  "ms": 2695,
+  "cached": false
+ }
+}

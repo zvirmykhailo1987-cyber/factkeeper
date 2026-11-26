@@ -1,0 +1,113 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan-fc.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "notice",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive statement with no checkable fact beyond the club relationship."
+   },
+   {
+    "id": "s2",
+    "words": "castellanfc.example",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Diego Salas; Account owner: Leila Haddad; Last modified: 2026-06-18"
+     }
+    ],
+    "why": "CRM account domain matches the statement's website."
+   },
+   {
+    "id": "s3",
+    "words": "Leila Haddad",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "On the producer's side: Leila Haddad, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Leila Haddad as account lead for Castellan FC."
+   },
+   {
+    "id": "s4",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "Deal ID: TM-2026-030; Deal: Castellan FC Highlights Package; Account: Castellan FC; Stage: Closed won; Amount (EUR): 49000; Owner: Leila Haddad; Close date: 2025-04-25; Last modified: 2026-07-24"
+     }
+    ],
+    "why": "Deal is closed won and extended, so the client is under contract."
+   },
+   {
+    "id": "s5",
+    "words": "Castellan FC Highlights Package",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Castellan FC Highlights Package",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Project: Castellan FC Highlights Package"
+     }
+    ],
+    "why": "The project name matches the contract project."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7613,
+  "output_tokens": 644,
+  "usd": 0.001083,
+  "ms": 2784,
+  "cached": false
+ }
+}

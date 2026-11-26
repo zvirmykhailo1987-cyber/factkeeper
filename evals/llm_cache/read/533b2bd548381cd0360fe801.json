@@ -1,0 +1,80 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energgy-drinks.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "lumendri.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "lumendri.example",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Yara Mansour; Account owner: Piotr Zielak; Last modified: 2026-08-10"
+     }
+    ],
+    "why": "Domain of the Lumen Energy Drinks account matches the statement."
+   },
+   {
+    "id": "s2",
+    "words": "Sponsor brand",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "sponsor brand",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Yara Mansour; Account owner: Piotr Zielak; Last modified: 2026-08-10"
+     }
+    ],
+    "why": "Industry field of the account is sponsor brand."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Lumen Energy Drinks AS"
+     }
+    ],
+    "why": "Lumen Energy Drinks signed a production contract as the client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5496,
+  "output_tokens": 453,
+  "usd": 0.000776,
+  "ms": 2143,
+  "cached": false
+ }
+}

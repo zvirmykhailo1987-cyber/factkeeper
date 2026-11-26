@@ -1,0 +1,195 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/backline.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Pellegrin Motors",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label heading with no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "Branded rugby documentary",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source describes the product as a branded rugby documentary."
+   },
+   {
+    "id": "s3",
+    "words": "EUR 140k",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 140,000",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000."
+     }
+    ],
+    "why": "Lump sum of EUR 140,000 matches statement."
+   },
+   {
+    "id": "s3b",
+    "words": "4 episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "4",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000."
+     }
+    ],
+    "why": "Four episodes stated in contract."
+   },
+   {
+    "id": "s3c",
+    "words": "26 minutes",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "26 minutes",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000."
+     }
+    ],
+    "why": "Episode length of 26 minutes stated in contract."
+   },
+   {
+    "id": "s4",
+    "words": "10 February 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "10 February 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Principal work starts on 10 February 2026; final delivery is due on 20 November 2026; the contract ends on 31 December 2026."
+     }
+    ],
+    "why": "Principal work start date matches contract."
+   },
+   {
+    "id": "s5a",
+    "words": "20 November 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "11 December 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "fine with me, take the extra time. Let us say 11 December instead of 20 November for the final delivery of Backline."
+     },
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000. Principal work starts on 10 February 2026; final delivery is due on 20 November 2026; the contract ends on 31 December 2026."
+     }
+    ],
+    "why": "Client agreed by email in September to move delivery to 11 December."
+   },
+   {
+    "id": "s5b",
+    "words": "31 Dec 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Principal work starts on 10 February 2026; final delivery is due on 20 November 2026; the contract ends on 31 December 2026."
+     }
+    ],
+    "why": "Contract end date matches statement."
+   },
+   {
+    "id": "s6",
+    "words": "Marcus Heyl",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Yara Nassar",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "I'm handing Pellegrin Motors to Yara as of 1 October, she already knows Sandrine. Lena keeps Aurora Mobile."
+     },
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+     }
+    ],
+    "why": "Account handed from Marcus to Yara as of 1 October 2026."
+   },
+   {
+    "id": "s7",
+    "words": "Sandrine Cole",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Sandrine Cole",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Brand Director Sandrine Cole represents Pellegrin Motors; Marcus Heyl represents Ninety Two."
+     }
+    ],
+    "why": "Sandrine Cole is the Pellegrin contact."
+   },
+   {
+    "id": "s8",
+    "words": "In production",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current production phase."
+   },
+   {
+    "id": "s9",
+    "words": "Crew of 9",
+    "kind": "count",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source mentions crew size."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3471,
+  "output_tokens": 1460,
+  "usd": 0.001077,
+  "ms": 5624,
+  "cached": false
+ }
+}

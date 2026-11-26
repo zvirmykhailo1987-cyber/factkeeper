@@ -1,0 +1,100 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/marlow-and-finch.md",
+  "sources/contracts/grand-canal.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Teo Marin",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Gaspard Petit",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series."
+     },
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Client: Grand Canal Swim; Contact person: Ottavia Zanetti; Account lead: Teo Marin; State: customer (active); Touched: 2026-05-07"
+     }
+    ],
+    "why": "Owner of this item changed; Gaspard Petit took over later per newer mail."
+   },
+   {
+    "id": "s2",
+    "words": "Adaeze Obi",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Adaeze Obi",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     }
+    ],
+    "why": "Source lists Adaeze Obi as contact person for Marlow & Finch Outfitters."
+   },
+   {
+    "id": "s3",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "lost",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze."
+     }
+    ],
+    "why": "Later mail says the client went with another agency; status no longer lead."
+   },
+   {
+    "id": "s4",
+    "words": "14 January",
+    "kind": "other",
+    "verdict": "contradicted",
+    "value": "15 January",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     }
+    ],
+    "why": "Source gives 15 January as the touch date; no passage states a first call on 14 January."
+   },
+   {
+    "id": "s5",
+    "words": "Nice people",
+    "kind": "notice",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Opinion, not a verifiable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2803,
+  "output_tokens": 729,
+  "usd": 0.000645,
+  "ms": 3483,
+  "cached": false
+ }
+}

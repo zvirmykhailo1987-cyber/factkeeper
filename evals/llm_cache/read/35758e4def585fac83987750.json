@@ -1,0 +1,122 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/sierra-trail.md",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "54.000 €",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 54.000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "The fee is EUR 54.000 for the season, travel expenses on top."
+     }
+    ],
+    "why": "Contract states the same season fee with travel on top; option email confirms same price."
+   },
+   {
+    "id": "s4",
+    "words": "Hana is the one who answers when they call",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Hana Cerna is responsible for the studio and Marti Soler for the association."
+     }
+    ],
+    "why": "Hana is responsible for the studio on this contract."
+   },
+   {
+    "id": "s4",
+    "words": "Martí Soler",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Nuria Vidal",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Hana Cerna is responsible for the studio and Marti Soler for the association."
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "my colleague Nuria Vidal will be your contact from 1 September on."
+     }
+    ],
+    "why": "Marti leaves; Nuria Vidal is the contact from 1 September 2026."
+   },
+   {
+    "id": "s5",
+    "words": "31 October 2026",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "31 October 2027",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "finishes on 31 October 2026; the association can extend it by one year"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "we take the option. So the Sierra Trail Series continues with you through 31 October 2027"
+     }
+    ],
+    "why": "The option was taken on 21 Aug 2026, extending the end to 2027."
+   },
+   {
+    "id": "s5",
+    "words": "1 September 2026",
+    "kind": "notice_by",
+    "verdict": "supported",
+    "value": "1 September 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "the association can extend it by one year if it says so before 1 September 2026."
+     }
+    ],
+    "why": "Contract gives this option deadline."
+   },
+   {
+    "id": "s7",
+    "words": "status -> live",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a live status for Sierra Trail Series."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3338,
+  "output_tokens": 749,
+  "usd": 0.014166,
+  "ms": 5632,
+  "cached": false
+ }
+}

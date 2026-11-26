@@ -1,0 +1,106 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/velmora.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Priya Anand",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Priya Anand",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24"
+     }
+    ],
+    "why": "CRM row for Velmora Bikes lists Priya Anand as owner."
+   },
+   {
+    "id": "s2",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "Customer",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24"
+     }
+    ],
+    "why": "CRM shows Velmora Bikes at Customer stage, not lead."
+   },
+   {
+    "id": "s3",
+    "words": "Anneke de Groot",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Anneke de Groot",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24"
+     }
+    ],
+    "why": "CRM lists Anneke de Groot as Velmora's primary contact."
+   },
+   {
+    "id": "s4",
+    "words": "Bike maker from Ghent.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive background note, not a checkable fact in the sources."
+   },
+   {
+    "id": "s5a",
+    "words": "launch campaign",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source mentions a launch campaign request from Velmora."
+   },
+   {
+    "id": "s5b",
+    "words": "around 40k",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "41,500 euros",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Quoted pitch to Velmora was 41,500 euros, not around 40k."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3487,
+  "output_tokens": 749,
+  "usd": 0.000723,
+  "ms": 3363,
+  "cached": false
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-02-11-044-a-promotion.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Tomas Reyes",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Partnerships Manager",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "Name: Tomas Reyes; Email: tomas.reyes@tallowmere.example; Role: Partnerships Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Directory lists Tomas Reyes as Partnerships Manager."
+   },
+   {
+    "id": "s5b",
+    "words": "2024",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a since-year for Tomas Reyes."
+   },
+   {
+    "id": "s6",
+    "words": "Ines Duarte",
+    "kind": "role",
+    "verdict": "contradicted",
+    "value": "Creative Director",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 10,
+      "text": "Ines Duarte has been promoted to Creative Director."
+     }
+    ],
+    "why": "Newer mail says Ines Duarte was promoted to Creative Director."
+   },
+   {
+    "id": "s6b",
+    "words": "2023",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a since-year for Ines Duarte."
+   },
+   {
+    "id": "s7",
+    "words": "Piotr Zielak",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Finance Manager",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "Name: Piotr Zielak; Email: piotr.zielak@tallowmere.example; Role: Finance Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Directory lists Piotr Zielak as Finance Manager."
+   },
+   {
+    "id": "s7b",
+    "words": "2022",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a since-year for Piotr Zielak."
+   },
+   {
+    "id": "s8",
+    "words": "Leila Haddad",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Social Media Lead",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "Name: Leila Haddad; Email: leila.haddad@tallowmere.example; Role: Social Media Lead; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Directory lists Leila Haddad as Social Media Lead."
+   },
+   {
+    "id": "s8b",
+    "words": "2023",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a since-year for Leila Haddad."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8676,
+  "output_tokens": 828,
+  "usd": 0.001282,
+  "ms": 3534,
+  "cached": false
+ }
+}

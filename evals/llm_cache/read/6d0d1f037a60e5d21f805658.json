@@ -1,0 +1,72 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-enery-drinks.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "lumendri.example",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a website for Lumen Energy Drinks, only a domain in S7 table."
+   },
+   {
+    "id": "s2",
+    "words": "Sponsor brand",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "sponsor brand",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "Account: Lumen Energy Drinks Ltd; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-11-03"
+     }
+    ],
+    "why": "S7 lists the industry of Lumen Energy Drinks Ltd as sponsor brand."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks Ltd."
+     }
+    ],
+    "why": "A signed order form shows Lumen Energy Drinks as a client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5053,
+  "output_tokens": 393,
+  "usd": 0.000702,
+  "ms": 1888,
+  "cached": false
+ }
+}

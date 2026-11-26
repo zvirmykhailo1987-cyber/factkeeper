@@ -1,0 +1,103 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-newsletter.html",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states a status for the newsletter deal; the deal stage is Closed won."
+   },
+   {
+    "id": "s5",
+    "words": "November 30, 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30th November 2026",
+    "quotes": [
+     {
+      "source": "S17",
+      "line": 8,
+      "text": "extension signed, Veltrino Cycling Newsletter runs through 30th November 2026"
+     }
+    ],
+    "why": "Extension signed runs through 30 November 2026, replacing the earlier 2026-08-31 end."
+   },
+   {
+    "id": "s6",
+    "words": "1st March 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "01/03/2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "| Term | 01/03/2025 - 2026-08-31 |"
+     }
+    ],
+    "why": "Term starts 01/03/2025, the same date written differently."
+   },
+   {
+    "id": "s8",
+    "words": "24/02/2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "Feb 24",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 10,
+      "text": "we confirmed with Veltrino Cycling that the Veltrino Cycling Newsletter now launches on Feb 24."
+     },
+     {
+      "source": "S2",
+      "line": 18,
+      "text": "| Launch date | 20 January 2026 |"
+     }
+    ],
+    "why": "Later email moves launch from 20 January 2026 to Feb 24, matching the statement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8456,
+  "output_tokens": 501,
+  "usd": 0.021922,
+  "ms": 4300,
+  "cached": false
+ }
+}

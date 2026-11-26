@@ -1,0 +1,84 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/halvorsen-cup.md",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Stefan Ilic",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Stefan Ilic",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "5. Representatives. On the client's side: Stefan Ilic. On the producer's side: Leila Haddad, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Stefan Ilic as client representative for contractual matters."
+   },
+   {
+    "id": "s6",
+    "words": "Halvorsen Cup Social Retainer",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a see-also link title, not a factual claim."
+   },
+   {
+    "id": "s7",
+    "words": "Halvorsen Cup Matchday Live",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a see-also link title, not a factual claim."
+   },
+   {
+    "id": "s8",
+    "words": "10%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for the Social Retainer."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6776,
+  "output_tokens": 372,
+  "usd": 0.000864,
+  "ms": 2387,
+  "cached": false
+ }
+}

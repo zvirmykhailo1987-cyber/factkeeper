@@ -1,0 +1,98 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/orchard-tennis-week.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "ten-day grass-court tournament",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes the tournament's length or court surface."
+   },
+   {
+    "id": "s1",
+    "words": "nightly recap show",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "ten (10) recap shows",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Studio supplies recap shows per edition; 'nightly' is not stated but the work matches."
+   },
+   {
+    "id": "s1",
+    "words": "stadium screens package",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "a package for the stadium screens",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Contract includes a stadium screens package."
+   },
+   {
+    "id": "s5",
+    "words": "186.000 euro",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "EUR 168,000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "**3 Money.** The Organiser shall pay the Studio EUR 168,000 (one hundred and sixty-eight thousand euros) per edition. Fifty per cent falls due upon signature and the remainder within 14 days after the final."
+     }
+    ],
+    "why": "Contract says EUR 168,000 per edition, not 186,000."
+   },
+   {
+    "id": "s5",
+    "words": "half upon signing and the other half after the final",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "Fifty per cent falls due upon signature and the remainder within 14 days after the final",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "**3 Money.** The Organiser shall pay the Studio EUR 168,000 (one hundred and sixty-eight thousand euros) per edition. Fifty per cent falls due upon signature and the remainder within 14 days after the final."
+     }
+    ],
+    "why": "50% on signature, remainder after the final, matches."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3820,
+  "output_tokens": 754,
+  "usd": 0.01518,
+  "ms": 6285,
+  "cached": false
+ }
+}

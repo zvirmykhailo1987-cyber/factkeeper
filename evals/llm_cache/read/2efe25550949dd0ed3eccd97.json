@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/freelancer-onboarding.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Send the welcome pack and the safety sheet.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "An instruction to send documents, not a fact stated in the sources."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1856,
+  "output_tokens": 90,
+  "usd": 0.000231,
+  "ms": 1649,
+  "cached": false
+ }
+}

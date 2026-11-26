@@ -1,0 +1,76 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/northgatte-athletics.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-03-30.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "northgateath.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "northgateath.example",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "Account: Northgate Athletics Ltd; Domain: northgateath.example; Industry: athletics club; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-09-26"
+     }
+    ],
+    "why": "Account table lists the domain northgateath.example for Northgate Athletics."
+   },
+   {
+    "id": "s2",
+    "words": "Athletics club",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "athletics club",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "Account: Northgate Athletics Ltd; Domain: northgateath.example; Industry: athletics club; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-09-26"
+     }
+    ],
+    "why": "Account table lists the industry as athletics club."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "Deal ID: TM-2026-031; Deal: Northgate Athletics Brand Film; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 41000; Owner: Tomas Reyes; Close date: 2025-07-10; Last modified: 2026-07-08"
+     }
+    ],
+    "why": "Deal stage is Closed won, with the order form signed by the client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4500,
+  "output_tokens": 527,
+  "usd": 0.000714,
+  "ms": 2852,
+  "cached": false
+ }
+}

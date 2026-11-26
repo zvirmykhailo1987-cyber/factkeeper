@@ -1,0 +1,120 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-13-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Tomas Reyes",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Partnerships",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 8,
+      "text": "From this month Tomas Reyes steps up as Head of Partnerships."
+     }
+    ],
+    "why": "S23 confirms Tomas Reyes is Head of Partnerships, replacing earlier Partnerships Manager."
+   },
+   {
+    "id": "s5",
+    "words": "2024",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Tomas Reyes's start year."
+   },
+   {
+    "id": "s7",
+    "words": "Piotr Zielak",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Finance Manager",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Name: Piotr Zielak; Email: piotr.zielak@tallowmere.example; Role: Finance Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "S4 lists Piotr Zielak as Finance Manager."
+   },
+   {
+    "id": "s7",
+    "words": "2022",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Piotr Zielak's start year."
+   },
+   {
+    "id": "s8",
+    "words": "Leila Haddad",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Social Media Lead",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Name: Leila Haddad; Email: leila.haddad@tallowmere.example; Role: Social Media Lead; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "S4 lists Leila Haddad as Social Media Lead."
+   },
+   {
+    "id": "s8",
+    "words": "2022",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Leila Haddad's start year."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8508,
+  "output_tokens": 624,
+  "usd": 0.023256,
+  "ms": 5337,
+  "cached": false
+ }
+}

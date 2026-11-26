@@ -1,0 +1,77 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-07-27-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "castellanfc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 8,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Anouk Visser; Account owner: Mara Bellini; Last modified: 2026-10-02"
+     }
+    ],
+    "why": "Account table lists Castellan FC domain castellanfc.example."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Vague note with no factual claim."
+   },
+   {
+    "id": "s3",
+    "words": "Football club",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "football club",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 8,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Anouk Visser; Account owner: Mara Bellini; Last modified: 2026-10-02"
+     }
+    ],
+    "why": "Account industry for Castellan FC is football club."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5147,
+  "output_tokens": 374,
+  "usd": 0.000702,
+  "ms": 2343,
+  "cached": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-brand-film.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "74 000 €",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€74k in total",
+    "quotes": [
+     {
+      "source": "S24",
+      "line": 8,
+      "text": "| Wexcombe Marathon | Wexcombe Marathon Brand Film - new fee €74k in total, confirmed by Rhys |"
+     },
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "Deal ID: TM-2026-022; Deal: Wexcombe Marathon Brand Film; Account: Wexcombe Marathon; Stage: Closed won; Amount (EUR): 74000; Owner: Ana Kovar; Close date: 2025-06-26; Last modified: 2026-10-08"
+     }
+    ],
+    "why": "Brand Film fee updated to 74k in the 28 Sep 2026 meeting and the CRM deal amount."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7903,
+  "output_tokens": 286,
+  "usd": 0.018666,
+  "ms": 2764,
+  "cached": false
+ }
+}

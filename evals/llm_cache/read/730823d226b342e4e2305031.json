@@ -1,0 +1,97 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Henrik Solberg",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Henrik Solberg",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     }
+    ],
+    "why": "Table names Henrik Solberg as owner of Tarn Valley Tourism."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives an account status of active."
+   },
+   {
+    "id": "s3",
+    "words": "Regional board",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Tarn Valley Tourism as a regional board."
+   },
+   {
+    "id": "s4",
+    "words": "Camille Aubert",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Camille Aubert",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     },
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Your contact with us: Henrik Solberg. Our contact at your side: Camille Aubert."
+     }
+    ],
+    "why": "Camille Aubert is the client's primary contact per table and order confirmation."
+   },
+   {
+    "id": "s4b",
+    "words": "Yves Mercier",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Yves Mercier or invoice contacts."
+   },
+   {
+    "id": "s5",
+    "words": "Summer routes",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3097,
+  "output_tokens": 639,
+  "usd": 0.000629,
+  "ms": 3066,
+  "cached": false
+ }
+}

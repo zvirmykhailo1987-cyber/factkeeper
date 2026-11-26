@@ -1,0 +1,58 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/rates.csv",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "3200",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "£3,200 a month",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "From April we pay £3,200 a month rather than £2,900 and you add the women's show."
+     }
+    ],
+    "why": "Board-approved increase to £3,200 monthly from April 2026 replaced £2,900."
+   },
+   {
+    "id": "s1",
+    "words": "Callum Drew",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Callum Drew",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Relationship owner: Callum Drew"
+     }
+    ],
+    "why": "CRM lists Callum Drew as relationship owner for Bexmoor Rugby."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2777,
+  "output_tokens": 248,
+  "usd": 0.008034,
+  "ms": 2717,
+  "cached": false
+ }
+}

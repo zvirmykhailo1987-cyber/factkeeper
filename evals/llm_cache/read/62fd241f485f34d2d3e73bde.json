@@ -1,0 +1,70 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Hartmann Optics, Kolibri Air, Vitalis Water",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Hartmann Optics, Kolibri Air, Vitalis Water",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Hartmann Optics; Owner: Lena Fuchs; Stage: won; Yearly value (kEUR): 75; Last update: 2025-07-02"
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Kolibri Air; Owner: Tomasz Wrona; Stage: won; Yearly value (kEUR): 40; Last update: 2026-08-25"
+     },
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Vitalis Water; Owner: Tomasz Wrona; Stage: won; Yearly value (kEUR): 21; Last update: 2026-06-19"
+     }
+    ],
+    "why": "All three accounts are listed as won sponsors."
+   },
+   {
+    "id": "s2",
+    "words": "broadcast",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare heading word, no fact stated."
+   },
+   {
+    "id": "s3",
+    "words": "office",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare heading word, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3190,
+  "output_tokens": 456,
+  "usd": 0.01094,
+  "ms": 3652,
+  "cached": false
+ }
+}

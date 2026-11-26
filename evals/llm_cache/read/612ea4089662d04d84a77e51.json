@@ -1,0 +1,50 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/mira.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/inbox/skeld-lead.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives any status of lead for this page."
+   },
+   {
+    "id": "s4",
+    "words": "Nils Aronsen",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Nils Aronsen",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Contacts are Elena Ruiz for Mira and Nils Aronsen for Hallside."
+     }
+    ],
+    "why": "Nils Aronsen is Hallside's contact for the Mira agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2412,
+  "output_tokens": 200,
+  "usd": 0.006824,
+  "ms": 2551,
+  "cached": false
+ }
+}

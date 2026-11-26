@@ -1,0 +1,102 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s9",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S16",
+      "line": 7,
+      "text": "1. Invoices are payable within 60 days, instead of 30 days, from receipt of the invoice."
+     }
+    ],
+    "why": "Amendment changed payment from 30 to 60 days for TM-2026-023."
+   },
+   {
+    "id": "s12",
+    "words": "€44.000 p.a.",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€44,000 per annum",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "| Fee | €44,000 per annum |"
+     }
+    ],
+    "why": "Order form fee matches; no later change to the fee."
+   },
+   {
+    "id": "s13",
+    "words": "36 fixtures",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "36 fixtures",
+    "quotes": [
+     {
+      "source": "S18",
+      "line": 7,
+      "text": "1. The scope is changed from 34 fixtures to 36 fixtures."
+     }
+    ],
+    "why": "April 2026 amendment raised scope to 36 fixtures."
+   },
+   {
+    "id": "s14",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare cross-reference heading, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8375,
+  "output_tokens": 426,
+  "usd": 0.02101,
+  "ms": 3547,
+  "cached": false
+ }
+}

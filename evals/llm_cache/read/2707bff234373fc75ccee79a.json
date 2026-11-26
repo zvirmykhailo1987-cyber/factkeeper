@@ -1,0 +1,77 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-newsletter.html",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "33,000 EUR p.a.",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "33k € p.a.",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "| Castellan FC | Castellan FC: fee agreed at 33k € p.a. from 25 May (was €29k per year) |"
+     }
+    ],
+    "why": "Minutes record fee agreed at 33k p.a., replacing the 29k in the order form."
+   },
+   {
+    "id": "s6",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Closed won",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "Deal ID: TM-2026-022; Deal: Castellan FC Newsletter; Account: Castellan FC; Stage: Closed won; Amount (EUR): 33000; Owner: Ines Duarte; Close date: 2025-08-09; Last modified: 2026-10-02"
+     }
+    ],
+    "why": "Newsletter deal is closed won; no termination of it appears (only the Highlights Package)."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8256,
+  "output_tokens": 352,
+  "usd": 0.020032,
+  "ms": 3310,
+  "cached": false
+ }
+}

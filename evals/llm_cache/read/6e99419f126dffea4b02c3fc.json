@@ -1,0 +1,80 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/team.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Partnerships Director",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Aoife Brennan's job title."
+   },
+   {
+    "id": "s2",
+    "words": "Partnerships Manager",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Ife Okafor's job title; S1 only calls her account manager."
+   },
+   {
+    "id": "s3",
+    "words": "Producer",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives Tomas Riha's job title as producer; S9 makes him Head of Audio."
+   },
+   {
+    "id": "s4",
+    "words": "Host",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Dev Kapoor is named host in S2, but S8 says he left Deep End after episode 11; not a current role."
+   },
+   {
+    "id": "s5",
+    "words": "Head of Audio",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Tomas Riha",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 5,
+      "text": "Lena leaves at the end of September, Tomas becomes Head of Audio on 1 October."
+     }
+    ],
+    "why": "Lena Voss was Head of Audio; Tomas Riha replaces her from 1 October 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3262,
+  "output_tokens": 447,
+  "usd": 0.00055,
+  "ms": 2673,
+  "cached": false
+ }
+}

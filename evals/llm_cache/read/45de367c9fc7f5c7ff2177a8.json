@@ -1,0 +1,79 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/home.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Gravel Diaries",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Gravel Diaries",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Project: Gravel Diaries; Client: Morrow Bikes; Status: running; Responsible: Agnes Pohl; Modified: 2026-03-01"
+     }
+    ],
+    "why": "S4 lists Gravel Diaries as a running project."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Bare title of a newsletter, states no fact."
+   },
+   {
+    "id": "s3",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Bare title of a book, states no fact."
+   },
+   {
+    "id": "s4",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading with no fact stated."
+   },
+   {
+    "id": "s5",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Single word heading, states no fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3224,
+  "output_tokens": 1068,
+  "usd": 0.000856,
+  "ms": 4593,
+  "cached": false
+ }
+}

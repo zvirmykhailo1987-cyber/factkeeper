@@ -1,0 +1,100 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-podcast.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-amendment-2026-01-19.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This agreement is made on the 27th day of April 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Veltrino Cycling (\"the Client\"), represented by Dario Conti."
+     }
+    ],
+    "why": "Client name confirmed in agreement TM-2026-019 passage."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-019",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-019",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-019"
+     }
+    ],
+    "why": "Agreement ID matches the Veltrino Cycling Podcast agreement."
+   },
+   {
+    "id": "s3",
+    "words": "What we agreed with Veltrino Cycling on the podcast.",
+    "kind": "notice",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only; contains no checkable fact."
+   },
+   {
+    "id": "s4",
+    "words": "15 May 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "15 May 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The agreement takes effect on May 15, 2025 and expires on the 14th day of May 2027."
+     }
+    ],
+    "why": "Start date of the podcast agreement matches source."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8437,
+  "output_tokens": 492,
+  "usd": 0.00109,
+  "ms": 2790,
+  "cached": false
+ }
+}

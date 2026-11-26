@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/old-equipment-list.md",
+  "sources/crm/accounts.csv",
+  "sources/email/velmora-delay.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Two gimbals, one of them broken.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is an equipment list item with no checkable fact about a client or deal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1796,
+  "output_tokens": 91,
+  "usd": 0.000225,
+  "ms": 1270,
+  "cached": false
+ }
+}

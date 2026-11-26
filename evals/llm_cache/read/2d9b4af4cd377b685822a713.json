@@ -1,0 +1,90 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Hartmann Optics",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "between Corridor League Office and Hartmann Optik GmbH"
+     }
+    ],
+    "why": "Client name differs slightly (Optik GmbH vs Optics); sponsor link unclear."
+   },
+   {
+    "id": "s1",
+    "words": "Kolibri Air",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 1,
+      "text": "From: \"Sol, Amira\" <a.sol@kolibriair.example>"
+     }
+    ],
+    "why": "Sponsor status of Kolibri Air is not stated in a passage."
+   },
+   {
+    "id": "s1",
+    "words": "Vitalis Water",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "So we go on for another two years with Vitalis Water"
+     }
+    ],
+    "why": "Relationship exists but sponsor role is not explicitly stated."
+   },
+   {
+    "id": "s2",
+    "words": "broadcast",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Bare word with no fact; meaning unclear."
+   },
+   {
+    "id": "s3",
+    "words": "office",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Bare word with no fact; meaning unclear."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3190,
+  "output_tokens": 471,
+  "usd": 0.000554,
+  "ms": 4816,
+  "cached": false
+ }
+}

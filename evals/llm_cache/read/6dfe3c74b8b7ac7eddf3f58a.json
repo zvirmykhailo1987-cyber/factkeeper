@@ -1,0 +1,154 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ostrava-hoops.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "basketball league",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Ostrava Hoops' business; only S6 mentions an industry field"
+   },
+   {
+    "id": "s1",
+    "words": "Ostrava Hoops",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Name of the client and page heading only"
+   },
+   {
+    "id": "s2",
+    "words": "ostravahoo.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "ostravahoo.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Account: Ostrava Hoops; Domain: ostravahoo.example; Industry: basketball league; Primary contact: Paloma Vega; Account owner: Jonas Keller; Last modified: 2025-09-23"
+     }
+    ],
+    "why": "CRM record gives this domain for Ostrava Hoops"
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 14,
+      "text": "6. Representatives. On the client's side: Paloma Vega. On the producer's side: Jonas Keller, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Jonas Keller as responsible for the account"
+   },
+   {
+    "id": "s4",
+    "words": "Paloma Vega",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Paloma Vega",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Account: Ostrava Hoops; Domain: ostravahoo.example; Industry: basketball league; Primary contact: Paloma Vega; Account owner: Jonas Keller; Last modified: 2025-09-23"
+     }
+    ],
+    "why": "CRM lists Paloma Vega as primary contact"
+   },
+   {
+    "id": "s5",
+    "words": "running at the moment",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Current status of the account is not stated in the passages"
+   },
+   {
+    "id": "s6",
+    "words": "Ostrava Hoops Newsletter",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label only"
+   },
+   {
+    "id": "s7",
+    "words": "8200",
+    "kind": "bonus",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a bonus for Ostrava Hoops"
+   },
+   {
+    "id": "s8",
+    "words": "12%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a discount for Ostrava Hoops"
+   },
+   {
+    "id": "s9",
+    "words": "8,200 EUR",
+    "kind": "deposit",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a deposit for Ostrava Hoops"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7923,
+  "output_tokens": 957,
+  "usd": 0.001271,
+  "ms": 4105,
+  "cached": false
+ }
+}

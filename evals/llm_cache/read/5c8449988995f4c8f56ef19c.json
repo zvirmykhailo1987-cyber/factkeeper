@@ -1,0 +1,71 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/brackwater.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "brackwaterrow.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "brackwaterrow.example",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Account: Brackwater Rowing; Domain: brackwaterrow.example; Industry: rowing federation; Primary contact: Anouk Visser; Account owner: Ines Duarte; Last modified: 2025-09-13"
+     }
+    ],
+    "why": "Source S4 gives the domain brackwaterrow.example for Brackwater Rowing."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement 'Old notes.' is not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement 'Rowing federation.' describes industry, not a checkable fact about a value, date or person."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5657,
+  "output_tokens": 335,
+  "usd": 0.000733,
+  "ms": 2309,
+  "cached": false
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/tarn-podcast.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given for the statement; status cannot be checked."
+   },
+   {
+    "id": "s5",
+    "words": "Eirik runs the account",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Eirik Dahl",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Opportunity: Tarn Triathlon podcast; Account: Tarn Triathlon; Phase: Won; Amount: 16500; Currency: GBP; Responsible: Eirik Dahl; Modified: 2026-04-23"
+     }
+    ],
+    "why": "Eirik Dahl is responsible for the Tarn Triathlon podcast."
+   },
+   {
+    "id": "s5",
+    "words": "Moira Keane",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Moira Keane",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 1,
+      "text": "From: Moira Keane <moira@tarntri.example>"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "Works for us. Please proceed."
+     }
+    ],
+    "why": "Moira Keane is the client correspondent who accepted the proposal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3491,
+  "output_tokens": 393,
+  "usd": 0.010912,
+  "ms": 3021,
+  "cached": false
+ }
+}
