@@ -1,0 +1,67 @@
+{
+ "faults": [
+  {
+   "class": "stale",
+   "page": "pages/clients/lowland-rowing.html",
+   "attr": "contact",
+   "quote": "Bram Kuiper",
+   "correct": "Wieke de Haan"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/ferrin-water.html",
+   "attr": "status",
+   "quote": "On hold",
+   "correct": "active"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/regatta-live.html",
+   "attr": "count",
+   "quote": "Nine regatta days",
+   "correct": "8"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/regatta-live.html",
+   "attr": "payment_terms",
+   "quote": "45 days",
+   "correct": "30"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/ferrin-athletes.html",
+   "attr": "value",
+   "quote": "&euro;57,000",
+   "correct": "54000"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/ferrin-athletes.html",
+   "attr": "delivery",
+   "quote": "30 October 2026",
+   "correct": "2026-10-16"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/ferrin-athletes.html",
+   "attr": "territory",
+   "quote": "Austria and Germany",
+   "correct": "Austria, Germany and Switzerland"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/team.html",
+   "attr": "role",
+   "quote": "Vision Mixer",
+   "correct": "Technical Director"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals.csv",
+   "attr": "value",
+   "quote": "57000",
+   "correct": "54000"
+  }
+ ]
+}

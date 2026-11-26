@@ -1,0 +1,274 @@
+{
+ "at": "2026-11-24T20:46:45+00:00",
+ "folders": [
+  "hallside-handball-media",
+  "quayside-sport"
+ ],
+ "workspaces": 2,
+ "files": 34,
+ "page_claims": 61,
+ "verdicts": {
+  "contradicted": 8,
+  "not_checked": 6,
+  "stale": 1,
+  "supported": 25,
+  "unsupported": 11,
+  "unsure": 2,
+  "weak": 8
+ },
+ "questions_for_a_person": 2,
+ "factkeeper": {
+  "classes": {
+   "contradicted": {
+    "faults": 9,
+    "found": 5,
+    "missed": 4,
+    "false_alarms": 3,
+    "precision": 0.625,
+    "precision_ci95": [
+     0.306,
+     0.863
+    ],
+    "recall": 0.556,
+    "recall_ci95": [
+     0.267,
+     0.811
+    ]
+   },
+   "stale": {
+    "faults": 7,
+    "found": 1,
+    "missed": 6,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "precision_ci95": [
+     0.207,
+     1.0
+    ],
+    "recall": 0.143,
+    "recall_ci95": [
+     0.026,
+     0.513
+    ]
+   },
+   "unsupported": {
+    "faults": 2,
+    "found": 0,
+    "missed": 2,
+    "false_alarms": 11,
+    "precision": 0.0,
+    "precision_ci95": [
+     0.0,
+     0.259
+    ],
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.658
+    ]
+   },
+   "pages_disagree": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "missing_field": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 2,
+    "precision": 0.0,
+    "precision_ci95": [
+     0.0,
+     0.658
+    ],
+    "recall": null,
+    "recall_ci95": null
+   },
+   "duplicate_entity": {
+    "faults": 1,
+    "found": 0,
+    "missed": 1,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.793
+    ]
+   },
+   "orphan": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "precision_ci95": [
+     0.207,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "all": {
+    "faults": 20,
+    "found": 7,
+    "missed": 13,
+    "false_alarms": 16,
+    "precision": 0.304,
+    "precision_ci95": [
+     0.156,
+     0.509
+    ],
+    "recall": 0.35,
+    "recall_ci95": [
+     0.181,
+     0.567
+    ]
+   }
+  },
+  "right_place_other_class": 5,
+  "corrections": {
+   "compared": 6,
+   "right": 6,
+   "ci95": [
+    0.61,
+    1.0
+   ]
+  }
+ },
+ "baseline": {
+  "classes": {
+   "contradicted": {
+    "faults": 9,
+    "found": 3,
+    "missed": 6,
+    "false_alarms": 8,
+    "precision": 0.273,
+    "precision_ci95": [
+     0.097,
+     0.566
+    ],
+    "recall": 0.333,
+    "recall_ci95": [
+     0.121,
+     0.646
+    ]
+   },
+   "stale": {
+    "faults": 7,
+    "found": 0,
+    "missed": 7,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.354
+    ]
+   },
+   "unsupported": {
+    "faults": 2,
+    "found": 0,
+    "missed": 2,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.658
+    ]
+   },
+   "pages_disagree": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "missing_field": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 5,
+    "precision": 0.0,
+    "precision_ci95": [
+     0.0,
+     0.434
+    ],
+    "recall": null,
+    "recall_ci95": null
+   },
+   "duplicate_entity": {
+    "faults": 1,
+    "found": 0,
+    "missed": 1,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.793
+    ]
+   },
+   "orphan": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 1,
+    "precision": 0.5,
+    "precision_ci95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "all": {
+    "faults": 20,
+    "found": 4,
+    "missed": 16,
+    "false_alarms": 14,
+    "precision": 0.222,
+    "precision_ci95": [
+     0.09,
+     0.452
+    ],
+    "recall": 0.2,
+    "recall_ci95": [
+     0.081,
+     0.416
+    ]
+   }
+  },
+  "right_place_other_class": 0
+ },
+ "cost": {
+  "model_calls": 0,
+  "usd": 0,
+  "note": "rules only"
+ },
+ "latency": {
+  "median_ms_per_workspace": 105,
+  "max_ms": 111,
+  "median_ms_per_file": 6.2
+ }
+}

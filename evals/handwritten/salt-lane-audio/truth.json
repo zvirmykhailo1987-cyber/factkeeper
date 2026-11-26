@@ -1,0 +1,122 @@
+{
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/shows/deep-end.md",
+   "attr": "count",
+   "quote": "24 episodes",
+   "correct": "22 episodes"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/partners/harbour-half.md",
+   "attr": "role",
+   "quote": "marketing manager",
+   "correct": ""
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/deep-end.md",
+   "attr": "other",
+   "quote": "Dev Kapoor",
+   "correct": "Marnie Cole"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/shows/deep-end.md",
+   "attr": "count",
+   "quote": "12,000 listens",
+   "correct": ""
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/physio-room.md",
+   "attr": "value",
+   "quote": "GBP 36,000 a year",
+   "correct": "39000"
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/physio-room.md",
+   "attr": "end",
+   "quote": "30 June 2026",
+   "correct": "2027-06-30"
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/physio-room.md",
+   "attr": "owner",
+   "quote": "Ife Okafor",
+   "correct": "Aoife Brennan"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/shows/physio-room.md",
+   "attr": "notice",
+   "quote": "60 days",
+   "correct": "90"
+  },
+  {
+   "class": "stale",
+   "page": "pages/money.csv",
+   "attr": "value",
+   "quote": "36000",
+   "correct": "39000"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/money.csv",
+   "attr": "payment_terms",
+   "quote": "30",
+   "correct": "14",
+   "line_has": "Harbour Half"
+  },
+  {
+   "class": "stale",
+   "page": "pages/decisions.md",
+   "attr": "status",
+   "quote": "in force",
+   "correct": "ended",
+   "line_has": "Release on Tuesdays"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/team.md",
+   "attr": "role",
+   "quote": "Producer",
+   "correct": "Head of Audio",
+   "line_has": "Tomas Riha"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/team.md",
+   "attr": "role",
+   "quote": "Head of Audio",
+   "correct": "",
+   "line_has": "Lena Voss"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/team.md",
+   "attr": "role",
+   "quote": "Partnerships Director",
+   "correct": "",
+   "line_has": "Aoife"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/team.md",
+   "attr": "role",
+   "quote": "Partnerships Manager",
+   "correct": "",
+   "line_has": "Ife Okafor"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/shows/deep-end.md",
+   "attr": "producer",
+   "quote": "Tomas Riha",
+   "correct": ""
+  }
+ ]
+}

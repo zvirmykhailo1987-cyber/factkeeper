@@ -1,0 +1,47 @@
+{
+ "clean_claims": 28,
+ "faults": [
+  {
+   "class": "stale",
+   "page": "pages/projects/gravel-diaries.md",
+   "attr": "contact",
+   "quote": "Teddy Okoye",
+   "correct": "Bea Lund"
+  },
+  {
+   "class": "stale",
+   "page": "pages/projects/keepers-log.md",
+   "attr": "status",
+   "quote": "paused by the client in August",
+   "correct": "active"
+  },
+  {
+   "class": "stale",
+   "page": "pages/projects/keepers-log.md",
+   "attr": "value",
+   "quote": "€1,900 monthly",
+   "correct": "1700"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/projects/ring-side.md",
+   "attr": "delivery",
+   "quote": "1 March 2027",
+   "correct": "2027-02-01"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/printing.md",
+   "attr": "count",
+   "quote": "4,000 copies",
+   "correct": "5000 copy"
+  },
+  {
+   "class": "stale",
+   "page": "pages/who.md",
+   "attr": "role",
+   "quote": "Production Manager",
+   "correct": "Head of Operations"
+  }
+ ]
+}

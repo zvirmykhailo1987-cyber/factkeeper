@@ -1,0 +1,138 @@
+{
+ "measured": "2026-11-26",
+ "url": "http://127.0.0.1:8166",
+ "checks": 26,
+ "passed": 26,
+ "results": [
+  {
+   "check": "API: the summary counts what the list holds",
+   "ok": true,
+   "info": "39 open"
+  },
+  {
+   "check": "API: the planted wrong values of the demo are reported",
+   "ok": true,
+   "info": "17 of 17"
+  },
+  {
+   "check": "the overview shows the same number",
+   "ok": true,
+   "info": "17 wrong"
+  },
+  {
+   "check": "144 pages answer, with CSP, no script, no outside address",
+   "ok": true,
+   "info": "slowest 39 ms"
+  },
+  {
+   "check": "an editor never sees a confidential word, on any page",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "files and API answer without a confidential word",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "unknown addresses are 404 pages",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "numbers of any size are answered, not stumbled over",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "another name for this machine, or a session somebody chose, is not taken",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "hostile search text is escaped",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a form without its token is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "another visitor's token is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a correction that was not the one shown is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "accepting writes the page",
+   "ok": true,
+   "info": "/findings/cf044fb87a089a00?done=accepted"
+  },
+  {
+   "check": "the old value is off the page (for this visitor only) and the finding is gone",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the second visitor still has the finding",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the log has the change and verifies",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "rejecting needs a reason",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "rejecting with a reason is kept",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the change is taken back",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a hostile file is added and shown as text",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a file that is too large is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a viewer cannot decide",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "an owner reads the confidential page, the report still does not",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "reset gives the first state back",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "load: 400 requests, 16 at a time, all 200",
+   "ok": true,
+   "info": "p50 65 ms, p95 184 ms, 188 requests/s"
+  }
+ ]
+}

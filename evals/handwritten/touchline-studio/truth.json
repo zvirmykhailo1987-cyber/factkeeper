@@ -1,0 +1,73 @@
+{
+ "clean_claims": 30,
+ "faults": [
+  {
+   "class": "stale",
+   "page": "pages/accounts/blackthorn.html",
+   "attr": "status",
+   "quote": "We are still negotiating",
+   "correct": "active"
+  },
+  {
+   "class": "stale",
+   "page": "pages/accounts/sierra-trail.md",
+   "attr": "end",
+   "quote": "31 October 2026",
+   "correct": "2027-10-31"
+  },
+  {
+   "class": "stale",
+   "page": "pages/accounts/sierra-trail.md",
+   "attr": "contact",
+   "quote": "Martí Soler",
+   "correct": "Nuria Vidal"
+  },
+  {
+   "class": "stale",
+   "page": "pages/accounts/ponte-futsal.md",
+   "attr": "value",
+   "quote": "1,250 EUR/mo",
+   "correct": "1400"
+  },
+  {
+   "class": "stale",
+   "page": "pages/accounts/ponte-futsal.md",
+   "attr": "count",
+   "quote": "15 posts",
+   "correct": "20 posts"
+  },
+  {
+   "class": "stale",
+   "page": "pages/accounts/ponte-futsal.md",
+   "attr": "owner",
+   "quote": "Yusuf Demirel",
+   "correct": "Hana Cerna"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sheets/pipeline.csv",
+   "attr": "value",
+   "quote": "15000",
+   "correct": "16800"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sheets/pipeline.csv",
+   "attr": "owner",
+   "quote": "Yusuf Demirel",
+   "line_has": "Ponte",
+   "correct": "Hana Cerna"
+  },
+  {
+   "class": "stale",
+   "page": "pages/staff.html",
+   "attr": "role",
+   "quote": "Lead Editor",
+   "correct": "Head of Post-Production"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/tips-for-interviews.md"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "clean_claims": 30,
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/clients/orchard-tennis-week.md",
+   "attr": "value",
+   "entity": "Orchard Tennis Week",
+   "quote": "186.000 euro",
+   "correct": "168000"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/clients/orchard-tennis-week.md",
+   "attr": "count",
+   "entity": "Orchard Tennis Week",
+   "quote": "24 short clips",
+   "correct": "30 clips"
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/bexmoor-rfc.md",
+   "related": "pages/clients/bexmoor.md",
+   "entity": "Bexmoor RFC"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/nordlys.html",
+   "attr": "status",
+   "entity": "Nordlys Ski Federation",
+   "quote": "on hold",
+   "correct": "active"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/clients/nordlys.html",
+   "attr": "count",
+   "entity": "Nordlys Ski Federation",
+   "quote": "6",
+   "line_has": "Films",
+   "correct": "8 films"
+  },
+  {
+   "class": "stale",
+   "page": "pages/people.md",
+   "attr": "role",
+   "entity": "Wiktor Baran",
+   "quote": "Senior Producer",
+   "correct": "Executive Producer"
+  },
+  {
+   "class": "stale",
+   "page": "pages/decisions.md",
+   "attr": "status",
+   "entity": "Publish the podcast on Wednesdays, not Mondays",
+   "quote": "applies",
+   "line_has": "Wednesdays",
+   "correct": "ended"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/old-kit-list.md"
+  }
+ ]
+}

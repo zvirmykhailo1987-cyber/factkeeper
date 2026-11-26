@@ -1,0 +1,58 @@
+{
+ "clean_claims": 34,
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/deals/biathlon-stream.md",
+   "attr": "commission",
+   "quote": "12.5%",
+   "correct": "10"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/skerry-film.md",
+   "attr": "budget",
+   "quote": "61,000 euros"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/skerry-film.md",
+   "attr": "delivery",
+   "quote": "15 September 2026",
+   "correct": "2026-09-29"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/skerry-film.md",
+   "attr": "launch",
+   "quote": "12 December 2026",
+   "correct": "2026-12-19"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/curling-news.md",
+   "attr": "status",
+   "quote": "won",
+   "correct": "ended"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/tarn-podcast.md",
+   "attr": "rate",
+   "quote": "GBP 1,800 per episode",
+   "correct": "1650"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/deals/tarn-podcast.md",
+   "attr": "end"
+  },
+  {
+   "class": "stale",
+   "page": "pages/team.md",
+   "attr": "role",
+   "quote": "Junior Editor",
+   "correct": "Editor"
+  }
+ ]
+}

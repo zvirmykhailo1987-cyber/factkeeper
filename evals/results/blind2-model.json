@@ -1,0 +1,101 @@
+{
+ "what": "Second blind test, written 26.11.2026 by an author who read only evals/HOLDOUT_FORMAT.md: 8 new invented companies, 131 planted faults. Version 0.3.0 with the two fixes found on the first hidden set (deal -> client, first names). Measured by the coordinator; only these totals are kept here.",
+ "version": "0.3.0+fixes",
+ "companies": 8,
+ "statements": 606,
+ "read": 606,
+ "read_again_by_stronger": 221,
+ "usd": 1.23337,
+ "calls": 327,
+ "estimated_usd": 0.668,
+ "models": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "strong_model": "claude-sonnet-5-5"
+ },
+ "rules": {
+  "faults": 131,
+  "found": 53,
+  "false_alarms": 20,
+  "recall": 0.405,
+  "recall_ci95": [
+   0.324,
+   0.49
+  ],
+  "precision": 0.726,
+  "precision_ci95": [
+   0.614,
+   0.815
+  ],
+  "questions": 97
+ },
+ "model": {
+  "faults": 131,
+  "found": 52,
+  "false_alarms": 8,
+  "recall": 0.397,
+  "recall_ci95": [
+   0.317,
+   0.483
+  ],
+  "precision": 0.867,
+  "precision_ci95": [
+   0.758,
+   0.931
+  ],
+  "questions": 193
+ },
+ "rules_and_model": {
+  "faults": 131,
+  "found": 81,
+  "false_alarms": 26,
+  "recall": 0.618,
+  "recall_ci95": [
+   0.533,
+   0.697
+  ],
+  "precision": 0.757,
+  "precision_ci95": [
+   0.668,
+   0.828
+  ],
+  "questions": 187
+ },
+ "by_class_rules_and_model": {
+  "contradicted": {
+   "faults": 39,
+   "found": 29,
+   "false_alarms": 9
+  },
+  "stale": {
+   "faults": 36,
+   "found": 16,
+   "false_alarms": 12
+  },
+  "unsupported": {
+   "faults": 18,
+   "found": 9,
+   "false_alarms": 0
+  },
+  "pages_disagree": {
+   "faults": 8,
+   "found": 0,
+   "false_alarms": 0
+  },
+  "missing_field": {
+   "faults": 16,
+   "found": 16,
+   "false_alarms": 5
+  },
+  "duplicate_entity": {
+   "faults": 7,
+   "found": 4,
+   "false_alarms": 0
+  },
+  "orphan": {
+   "faults": 7,
+   "found": 7,
+   "false_alarms": 0
+  }
+ }
+}

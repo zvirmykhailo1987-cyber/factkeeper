@@ -1,0 +1,42 @@
+{
+ "what": "Independent blind test of version 0.1.0 (rules only). Only these totals were given to the author; the test set is hidden from him on purpose and is not in this repository.",
+ "version": "0.1.0",
+ "mode": "rules only",
+ "faults": 123,
+ "found": 51,
+ "recall": 0.4146,
+ "recall_ci95": [
+  0.331,
+  0.503
+ ],
+ "false_alarms": 143,
+ "false_alarms_unsupported": 118,
+ "precision": 0.2629,
+ "precision_ci95": [
+  0.206,
+  0.329
+ ],
+ "questions": 36,
+ "by_class": {
+  "contradicted": {
+   "faults": 38,
+   "found": 9
+  },
+  "stale": {
+   "faults": 35,
+   "found": 8
+  },
+  "duplicate_entity": {
+   "faults": 5,
+   "found": 0
+  }
+ },
+ "corrections": {
+  "offered": 17,
+  "right": 17
+ },
+ "baseline": {
+  "found": 30,
+  "false_alarms": 49
+ }
+}

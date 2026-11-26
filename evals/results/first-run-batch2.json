@@ -1,0 +1,273 @@
+{
+ "at": "2026-11-24T19:21:43+00:00",
+ "folders": [
+  "northern-relay",
+  "touchline-studio"
+ ],
+ "workspaces": 2,
+ "files": 34,
+ "page_claims": 71,
+ "verdicts": {
+  "contradicted": 5,
+  "not_checked": 3,
+  "stale": 5,
+  "supported": 45,
+  "unsupported": 6,
+  "weak": 7
+ },
+ "questions_for_a_person": 0,
+ "factkeeper": {
+  "classes": {
+   "contradicted": {
+    "faults": 2,
+    "found": 1,
+    "missed": 1,
+    "false_alarms": 4,
+    "precision": 0.2,
+    "precision_ci95": [
+     0.036,
+     0.624
+    ],
+    "recall": 0.5,
+    "recall_ci95": [
+     0.095,
+     0.905
+    ]
+   },
+   "stale": {
+    "faults": 13,
+    "found": 4,
+    "missed": 9,
+    "false_alarms": 1,
+    "precision": 0.8,
+    "precision_ci95": [
+     0.376,
+     0.964
+    ],
+    "recall": 0.308,
+    "recall_ci95": [
+     0.127,
+     0.576
+    ]
+   },
+   "unsupported": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 5,
+    "precision": 0.167,
+    "precision_ci95": [
+     0.03,
+     0.564
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "pages_disagree": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "missing_field": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 6,
+    "precision": 0.143,
+    "precision_ci95": [
+     0.026,
+     0.513
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "duplicate_entity": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "orphan": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "precision_ci95": [
+     0.207,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "all": {
+    "faults": 18,
+    "found": 8,
+    "missed": 10,
+    "false_alarms": 16,
+    "precision": 0.333,
+    "precision_ci95": [
+     0.18,
+     0.533
+    ],
+    "recall": 0.444,
+    "recall_ci95": [
+     0.246,
+     0.663
+    ]
+   }
+  },
+  "right_place_other_class": 2,
+  "corrections": {
+   "compared": 5,
+   "right": 4,
+   "ci95": [
+    0.376,
+    0.964
+   ]
+  }
+ },
+ "baseline": {
+  "classes": {
+   "contradicted": {
+    "faults": 2,
+    "found": 2,
+    "missed": 0,
+    "false_alarms": 6,
+    "precision": 0.25,
+    "precision_ci95": [
+     0.071,
+     0.591
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.342,
+     1.0
+    ]
+   },
+   "stale": {
+    "faults": 13,
+    "found": 0,
+    "missed": 13,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.228
+    ]
+   },
+   "unsupported": {
+    "faults": 1,
+    "found": 0,
+    "missed": 1,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": 0.0,
+    "recall_ci95": [
+     0.0,
+     0.793
+    ]
+   },
+   "pages_disagree": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "missing_field": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 13,
+    "precision": 0.071,
+    "precision_ci95": [
+     0.013,
+     0.315
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "duplicate_entity": {
+    "faults": 0,
+    "found": 0,
+    "missed": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "precision_ci95": null,
+    "recall": null,
+    "recall_ci95": null
+   },
+   "orphan": {
+    "faults": 1,
+    "found": 1,
+    "missed": 0,
+    "false_alarms": 1,
+    "precision": 0.5,
+    "precision_ci95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_ci95": [
+     0.207,
+     1.0
+    ]
+   },
+   "all": {
+    "faults": 18,
+    "found": 4,
+    "missed": 14,
+    "false_alarms": 20,
+    "precision": 0.167,
+    "precision_ci95": [
+     0.067,
+     0.359
+    ],
+    "recall": 0.222,
+    "recall_ci95": [
+     0.09,
+     0.452
+    ]
+   }
+  },
+  "right_place_other_class": 2
+ },
+ "cost": {
+  "model_calls": 0,
+  "usd": 0,
+  "note": "rules only"
+ },
+ "latency": {
+  "median_ms_per_workspace": 89,
+  "max_ms": 102,
+  "median_ms_per_file": 5.3
+ }
+}

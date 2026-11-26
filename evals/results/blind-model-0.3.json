@@ -1,0 +1,96 @@
+{
+ "what": "Blind test of version 0.3.0 with a model reading (claude-haiku-5-5; claude-sonnet-5-5 for what it could not settle), on the same hidden set as before. Measured by the coordinator on 26.11.2026; only these totals are kept here. One change was made between the first and this run: thinking turned off, found on a hand-written company, because with it 383 of 421 statements were never read.",
+ "version": "0.3.0",
+ "companies": 8,
+ "statements": 421,
+ "read": 416,
+ "read_again_by_stronger": 261,
+ "usd": 1.01904,
+ "calls": 214,
+ "estimated_usd": 0.4212,
+ "rules": {
+  "faults": 123,
+  "found": 41,
+  "false_alarms": 25,
+  "recall": 0.333,
+  "recall_ci95": [
+   0.256,
+   0.421
+  ],
+  "precision": 0.621,
+  "precision_ci95": [
+   0.501,
+   0.729
+  ],
+  "questions": 167
+ },
+ "model": {
+  "faults": 123,
+  "found": 44,
+  "false_alarms": 15,
+  "recall": 0.358,
+  "recall_ci95": [
+   0.279,
+   0.446
+  ],
+  "precision": 0.746,
+  "precision_ci95": [
+   0.622,
+   0.839
+  ],
+  "questions": 227
+ },
+ "rules_and_model": {
+  "faults": 123,
+  "found": 70,
+  "false_alarms": 37,
+  "recall": 0.569,
+  "recall_ci95": [
+   0.481,
+   0.653
+  ],
+  "precision": 0.654,
+  "precision_ci95": [
+   0.56,
+   0.738
+  ],
+  "questions": 233
+ },
+ "by_class_rules_and_model": {
+  "contradicted": {
+   "faults": 38,
+   "found": 21,
+   "false_alarms": 24
+  },
+  "stale": {
+   "faults": 35,
+   "found": 14,
+   "false_alarms": 2
+  },
+  "unsupported": {
+   "faults": 17,
+   "found": 9,
+   "false_alarms": 2
+  },
+  "pages_disagree": {
+   "faults": 7,
+   "found": 4,
+   "false_alarms": 0
+  },
+  "missing_field": {
+   "faults": 15,
+   "found": 14,
+   "false_alarms": 9
+  },
+  "duplicate_entity": {
+   "faults": 5,
+   "found": 2,
+   "false_alarms": 0
+  },
+  "orphan": {
+   "faults": 6,
+   "found": 6,
+   "false_alarms": 0
+  }
+ }
+}

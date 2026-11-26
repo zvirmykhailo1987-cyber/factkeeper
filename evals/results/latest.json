@@ -1,0 +1,858 @@
+{
+ "at": "2026-11-26T03:14:24+00:00",
+ "mode": "rules only",
+ "dev_synthetic": {
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "workspaces": 20,
+  "files": 2393,
+  "page_claims": 4722,
+  "verdicts": {
+   "contradicted": 178,
+   "not_checked": 100,
+   "stale": 157,
+   "supported": 3811,
+   "unsupported": 280,
+   "unsure": 191,
+   "weak": 5
+  },
+  "questions_for_a_person": 315,
+  "factkeeper": {
+   "classes": {
+    "contradicted": {
+     "faults": 180,
+     "found": 178,
+     "missed": 2,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.979,
+      1.0
+     ],
+     "recall": 0.989,
+     "recall_ci95": [
+      0.96,
+      0.997
+     ]
+    },
+    "stale": {
+     "faults": 160,
+     "found": 157,
+     "missed": 3,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.976,
+      1.0
+     ],
+     "recall": 0.981,
+     "recall_ci95": [
+      0.946,
+      0.994
+     ]
+    },
+    "unsupported": {
+     "faults": 120,
+     "found": 0,
+     "missed": 120,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "pages_disagree": {
+     "faults": 80,
+     "found": 78,
+     "missed": 2,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.953,
+      1.0
+     ],
+     "recall": 0.975,
+     "recall_ci95": [
+      0.913,
+      0.993
+     ]
+    },
+    "missing_field": {
+     "faults": 264,
+     "found": 264,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.986,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.986,
+      1.0
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 60,
+     "found": 60,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.94,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.94,
+      1.0
+     ]
+    },
+    "orphan": {
+     "faults": 60,
+     "found": 60,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.94,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.94,
+      1.0
+     ]
+    },
+    "all": {
+     "faults": 924,
+     "found": 797,
+     "missed": 127,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.995,
+      1.0
+     ],
+     "recall": 0.863,
+     "recall_ci95": [
+      0.839,
+      0.883
+     ]
+    }
+   },
+   "right_place_other_class": 0,
+   "missed_but_asked_about": 123,
+   "corrections": {
+    "compared": 335,
+    "right": 335,
+    "ci95": [
+     0.989,
+     1.0
+    ],
+    "offered": 331,
+    "written_right": 331,
+    "refused": 4
+   }
+  },
+  "baseline": {
+   "classes": {
+    "contradicted": {
+     "faults": 180,
+     "found": 21,
+     "missed": 159,
+     "false_alarms": 627,
+     "precision": 0.032,
+     "precision_ci95": [
+      0.021,
+      0.049
+     ],
+     "recall": 0.117,
+     "recall_ci95": [
+      0.078,
+      0.172
+     ]
+    },
+    "stale": {
+     "faults": 160,
+     "found": 0,
+     "missed": 160,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.023
+     ]
+    },
+    "unsupported": {
+     "faults": 120,
+     "found": 0,
+     "missed": 120,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "pages_disagree": {
+     "faults": 80,
+     "found": 0,
+     "missed": 80,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.046
+     ]
+    },
+    "missing_field": {
+     "faults": 264,
+     "found": 264,
+     "missed": 0,
+     "false_alarms": 1046,
+     "precision": 0.202,
+     "precision_ci95": [
+      0.181,
+      0.224
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.986,
+      1.0
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 60,
+     "found": 0,
+     "missed": 60,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.06
+     ]
+    },
+    "orphan": {
+     "faults": 60,
+     "found": 60,
+     "missed": 0,
+     "false_alarms": 105,
+     "precision": 0.364,
+     "precision_ci95": [
+      0.294,
+      0.439
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.94,
+      1.0
+     ]
+    },
+    "all": {
+     "faults": 924,
+     "found": 345,
+     "missed": 579,
+     "false_alarms": 1778,
+     "precision": 0.163,
+     "precision_ci95": [
+      0.147,
+      0.179
+     ],
+     "recall": 0.373,
+     "recall_ci95": [
+      0.343,
+      0.405
+     ]
+    }
+   },
+   "right_place_other_class": 132
+  },
+  "fair_baseline": {
+   "classes": {
+    "contradicted": {
+     "faults": 180,
+     "found": 78,
+     "missed": 102,
+     "false_alarms": 401,
+     "precision": 0.163,
+     "precision_ci95": [
+      0.132,
+      0.199
+     ],
+     "recall": 0.433,
+     "recall_ci95": [
+      0.363,
+      0.506
+     ]
+    },
+    "stale": {
+     "faults": 160,
+     "found": 18,
+     "missed": 142,
+     "false_alarms": 174,
+     "precision": 0.094,
+     "precision_ci95": [
+      0.06,
+      0.143
+     ],
+     "recall": 0.113,
+     "recall_ci95": [
+      0.072,
+      0.171
+     ]
+    },
+    "unsupported": {
+     "faults": 120,
+     "found": 0,
+     "missed": 120,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "pages_disagree": {
+     "faults": 80,
+     "found": 0,
+     "missed": 80,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.046
+     ]
+    },
+    "missing_field": {
+     "faults": 264,
+     "found": 241,
+     "missed": 23,
+     "false_alarms": 259,
+     "precision": 0.482,
+     "precision_ci95": [
+      0.439,
+      0.526
+     ],
+     "recall": 0.913,
+     "recall_ci95": [
+      0.873,
+      0.941
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 60,
+     "found": 33,
+     "missed": 27,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.896,
+      1.0
+     ],
+     "recall": 0.55,
+     "recall_ci95": [
+      0.425,
+      0.669
+     ]
+    },
+    "orphan": {
+     "faults": 60,
+     "found": 60,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.94,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.94,
+      1.0
+     ]
+    },
+    "all": {
+     "faults": 924,
+     "found": 430,
+     "missed": 494,
+     "false_alarms": 834,
+     "precision": 0.34,
+     "precision_ci95": [
+      0.315,
+      0.367
+     ],
+     "recall": 0.465,
+     "recall_ci95": [
+      0.433,
+      0.498
+     ]
+    }
+   },
+   "right_place_other_class": 91
+  },
+  "cost": {
+   "model_calls": 0,
+   "usd": 0,
+   "note": "rules only"
+  }
+ },
+ "dev_handwritten": {
+  "workspaces": 11,
+  "files": 195,
+  "page_claims": 395,
+  "verdicts": {
+   "contradicted": 31,
+   "not_checked": 23,
+   "stale": 48,
+   "supported": 237,
+   "unsupported": 22,
+   "unsure": 8,
+   "weak": 26
+  },
+  "questions_for_a_person": 29,
+  "factkeeper": {
+   "classes": {
+    "contradicted": {
+     "faults": 34,
+     "found": 30,
+     "missed": 4,
+     "false_alarms": 1,
+     "precision": 0.968,
+     "precision_ci95": [
+      0.838,
+      0.994
+     ],
+     "recall": 0.882,
+     "recall_ci95": [
+      0.734,
+      0.953
+     ]
+    },
+    "stale": {
+     "faults": 52,
+     "found": 47,
+     "missed": 5,
+     "false_alarms": 1,
+     "precision": 0.979,
+     "precision_ci95": [
+      0.891,
+      0.996
+     ],
+     "recall": 0.904,
+     "recall_ci95": [
+      0.794,
+      0.958
+     ]
+    },
+    "unsupported": {
+     "faults": 20,
+     "found": 0,
+     "missed": 20,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.161
+     ]
+    },
+    "pages_disagree": {
+     "faults": 1,
+     "found": 1,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.207,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.207,
+      1.0
+     ]
+    },
+    "missing_field": {
+     "faults": 5,
+     "found": 5,
+     "missed": 0,
+     "false_alarms": 3,
+     "precision": 0.625,
+     "precision_ci95": [
+      0.306,
+      0.863
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.566,
+      1.0
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 4,
+     "found": 4,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.51,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.51,
+      1.0
+     ]
+    },
+    "orphan": {
+     "faults": 8,
+     "found": 8,
+     "missed": 0,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.676,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.676,
+      1.0
+     ]
+    },
+    "all": {
+     "faults": 124,
+     "found": 95,
+     "missed": 29,
+     "false_alarms": 5,
+     "precision": 0.95,
+     "precision_ci95": [
+      0.888,
+      0.978
+     ],
+     "recall": 0.766,
+     "recall_ci95": [
+      0.684,
+      0.832
+     ]
+    }
+   },
+   "right_place_other_class": 0,
+   "missed_but_asked_about": 18,
+   "corrections": {
+    "compared": 77,
+    "right": 77,
+    "ci95": [
+     0.952,
+     1.0
+    ],
+    "offered": 74,
+    "written_right": 74,
+    "refused": 3
+   }
+  },
+  "baseline": {
+   "classes": {
+    "contradicted": {
+     "faults": 34,
+     "found": 11,
+     "missed": 23,
+     "false_alarms": 49,
+     "precision": 0.183,
+     "precision_ci95": [
+      0.106,
+      0.299
+     ],
+     "recall": 0.324,
+     "recall_ci95": [
+      0.191,
+      0.492
+     ]
+    },
+    "stale": {
+     "faults": 52,
+     "found": 0,
+     "missed": 52,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.069
+     ]
+    },
+    "unsupported": {
+     "faults": 20,
+     "found": 0,
+     "missed": 20,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.161
+     ]
+    },
+    "pages_disagree": {
+     "faults": 1,
+     "found": 0,
+     "missed": 1,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.793
+     ]
+    },
+    "missing_field": {
+     "faults": 5,
+     "found": 2,
+     "missed": 3,
+     "false_alarms": 42,
+     "precision": 0.045,
+     "precision_ci95": [
+      0.013,
+      0.151
+     ],
+     "recall": 0.4,
+     "recall_ci95": [
+      0.118,
+      0.769
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 4,
+     "found": 0,
+     "missed": 4,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.49
+     ]
+    },
+    "orphan": {
+     "faults": 8,
+     "found": 8,
+     "missed": 0,
+     "false_alarms": 12,
+     "precision": 0.4,
+     "precision_ci95": [
+      0.219,
+      0.613
+     ],
+     "recall": 1.0,
+     "recall_ci95": [
+      0.676,
+      1.0
+     ]
+    },
+    "all": {
+     "faults": 124,
+     "found": 21,
+     "missed": 103,
+     "false_alarms": 103,
+     "precision": 0.169,
+     "precision_ci95": [
+      0.114,
+      0.245
+     ],
+     "recall": 0.169,
+     "recall_ci95": [
+      0.114,
+      0.245
+     ]
+    }
+   },
+   "right_place_other_class": 12
+  },
+  "fair_baseline": {
+   "classes": {
+    "contradicted": {
+     "faults": 34,
+     "found": 6,
+     "missed": 28,
+     "false_alarms": 10,
+     "precision": 0.375,
+     "precision_ci95": [
+      0.185,
+      0.614
+     ],
+     "recall": 0.176,
+     "recall_ci95": [
+      0.083,
+      0.335
+     ]
+    },
+    "stale": {
+     "faults": 52,
+     "found": 4,
+     "missed": 48,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.51,
+      1.0
+     ],
+     "recall": 0.077,
+     "recall_ci95": [
+      0.03,
+      0.182
+     ]
+    },
+    "unsupported": {
+     "faults": 20,
+     "found": 0,
+     "missed": 20,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.161
+     ]
+    },
+    "pages_disagree": {
+     "faults": 1,
+     "found": 0,
+     "missed": 1,
+     "false_alarms": 0,
+     "precision": null,
+     "precision_ci95": null,
+     "recall": 0.0,
+     "recall_ci95": [
+      0.0,
+      0.793
+     ]
+    },
+    "missing_field": {
+     "faults": 5,
+     "found": 2,
+     "missed": 3,
+     "false_alarms": 27,
+     "precision": 0.069,
+     "precision_ci95": [
+      0.019,
+      0.22
+     ],
+     "recall": 0.4,
+     "recall_ci95": [
+      0.118,
+      0.769
+     ]
+    },
+    "duplicate_entity": {
+     "faults": 4,
+     "found": 1,
+     "missed": 3,
+     "false_alarms": 0,
+     "precision": 1.0,
+     "precision_ci95": [
+      0.207,
+      1.0
+     ],
+     "recall": 0.25,
+     "recall_ci95": [
+      0.046,
+      0.699
+     ]
+    },
+    "orphan": {
+     "faults": 8,
+     "found": 7,
+     "missed": 1,
+     "false_alarms": 3,
+     "precision": 0.7,
+     "precision_ci95": [
+      0.397,
+      0.892
+     ],
+     "recall": 0.875,
+     "recall_ci95": [
+      0.529,
+      0.978
+     ]
+    },
+    "all": {
+     "faults": 124,
+     "found": 20,
+     "missed": 104,
+     "false_alarms": 40,
+     "precision": 0.333,
+     "precision_ci95": [
+      0.227,
+      0.459
+     ],
+     "recall": 0.161,
+     "recall_ci95": [
+      0.107,
+      0.236
+     ]
+    }
+   },
+   "right_place_other_class": 2
+  },
+  "cost": {
+   "model_calls": 0,
+   "usd": 0,
+   "note": "rules only"
+  }
+ },
+ "latency": {
+  "dev_synthetic": {
+   "median_ms_per_workspace": 625,
+   "max_ms": 789,
+   "median_ms_per_file": 5.2
+  },
+  "dev_handwritten": {
+   "median_ms_per_workspace": 61,
+   "max_ms": 91,
+   "median_ms_per_file": 3.9
+  }
+ }
+}
