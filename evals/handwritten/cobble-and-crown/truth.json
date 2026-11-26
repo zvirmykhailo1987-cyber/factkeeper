@@ -1,0 +1,123 @@
+{
+ "faults": [
+  {
+   "class": "stale",
+   "page": "pages/clients/ardennes-wheelers.md",
+   "attr": "payment_terms",
+   "quote": "net 21",
+   "correct": "30"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/ardennes-wheelers.md",
+   "attr": "contact",
+   "quote": "Luc Delvaux",
+   "correct": "Sofie Maes"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/velmora.md",
+   "attr": "status",
+   "quote": "lead",
+   "correct": "active"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/clients/tarn-valley.md",
+   "attr": "contact",
+   "quote": "Yves Mercier",
+   "correct": ""
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/tarn-valley-tourist-board.md",
+   "related": "pages/clients/tarn-valley.md"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/race-weekend-film.md",
+   "attr": "delivery",
+   "quote": "28 August 2026",
+   "correct": "2026-09-11"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/race-weekend-film.md",
+   "attr": "territory",
+   "quote": "Benelux and France",
+   "correct": "Benelux"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/race-weekend-film.md",
+   "attr": "other",
+   "quote": "10 July 2026",
+   "correct": ""
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/summer-routes.md",
+   "attr": "rate",
+   "quote": "\u20ac3,100 each",
+   "correct": "2900"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/summer-routes.md",
+   "attr": "count",
+   "quote": "Eight route guides",
+   "correct": "10 guides"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/summer-routes.md",
+   "attr": "producer",
+   "quote": "Joana Reis",
+   "correct": ""
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Editor",
+   "correct": "Lead Editor",
+   "line_has": "Joana Reis"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Account Director",
+   "correct": "",
+   "line_has": "Priya Anand"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Senior Producer",
+   "correct": "",
+   "line_has": "Henrik"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Finance Manager",
+   "correct": "",
+   "line_has": "Mats"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/board/salaries.md"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/old-equipment-list.md"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/clients/tarn-valley-tourist-board.md"
+  }
+ ]
+}

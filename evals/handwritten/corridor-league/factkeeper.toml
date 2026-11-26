@@ -1,0 +1,6 @@
+[company]
+name = "Corridor League Office"
+domain = "corridorleague.example"
+
+[required]
+sponsor = ["owner", "value", "end"]

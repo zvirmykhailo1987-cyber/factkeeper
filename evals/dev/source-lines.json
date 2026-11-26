@@ -1,0 +1,814 @@
+{
+ "what": "For each planted contradicted or stale statement of the hand-written companies: the source line that settles it, and the older line that agreed with the page. Written by hand; used to measure retrieval and the losses of verification.",
+ "workspaces": {
+  "cobble-and-crown": {
+   "0": {
+    "class": "stale",
+    "source": "sources/email/ardennes-fee.eml",
+    "line": 8,
+    "quote": "the board said yes to your 2,400 a month from January. Payment: our new treasurer wants 30 days instead of 21, I told him that is fine with you as we said on the phone.",
+    "value": "30 days",
+    "older": {
+     "source": "sources/contracts/ardennes-2024.md",
+     "line": 6,
+     "quote": "2. The fee is EUR 2,150 per month, excluding VAT, invoiced at the end of each month and payable within 21 days."
+    }
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/email/ardennes-luc.eml",
+    "line": 1,
+    "quote": "From: Sofie Maes <sofie.maes@ardenneswheelers.example>",
+    "value": "Sofie Maes",
+    "older": {
+     "source": "sources/contracts/ardennes-2024.md",
+     "line": 8,
+     "quote": "4. Contact for the federation: Mr Luc Delvaux. Account lead at Cobble & Crown: Ms Priya Anand."
+    }
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/crm/accounts.csv",
+    "line": 4,
+    "quote": "Account: Velmora Bikes; Stage: Customer; Owner: Priya Anand; Primary contact: Anneke de Groot; Last modified: 2026-03-24",
+    "value": "Customer"
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/email/velmora-delay.eml",
+    "line": 8,
+    "quote": "as agreed this morning, the final film arrives two weeks later than planned, on 11 September. Everything else stays as it is.",
+    "value": "11 September",
+    "older": {
+     "source": "sources/email/velmora-go.eml",
+     "line": 16,
+     "quote": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+    }
+   },
+   "6": {
+    "class": "contradicted",
+    "source": "sources/email/velmora-go.eml",
+    "line": 17,
+    "quote": "> Usage would be Benelux only, non-exclusive.",
+    "value": "Benelux only"
+   },
+   "8": {
+    "class": "contradicted",
+    "source": "sources/contracts/summer-routes.txt",
+    "line": 7,
+    "quote": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide.",
+    "value": "EUR 2,900 per guide"
+   },
+   "9": {
+    "class": "stale",
+    "source": "sources/notes/2026-06-15-weekly.md",
+    "line": 5,
+    "quote": "- Tarn Valley: they want 10 guides now instead of 8, signed off by Camille on Friday. Same price per guide.",
+    "value": "10 guides",
+    "older": {
+     "source": "sources/contracts/summer-routes.txt",
+     "line": 7,
+     "quote": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide."
+    }
+   },
+   "11": {
+    "class": "contradicted",
+    "source": "sources/notes/2026-06-15-weekly.md",
+    "line": 6,
+    "quote": "- Joana moves to Lead Editor as of July.",
+    "value": "Lead Editor"
+   }
+  },
+  "corridor-league": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/contracts/hartmann-sponsoring.md",
+    "line": 10,
+    "quote": "- Perimeter boards: 14 per venue",
+    "value": "14 per venue"
+   },
+   "1": {
+    "class": "contradicted",
+    "source": "sources/mail/kolibri-1.eml",
+    "line": 8,
+    "quote": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028. Option to renew has to be declared until 15 November 2027 latest.",
+    "value": "100 seats"
+   },
+   "2": {
+    "class": "contradicted",
+    "source": "sources/mail/kolibri-2.eml",
+    "line": 8,
+    "quote": "I am on parental leave from September. Kolibri Air goes to Tomasz Wrona, Hartmann Optics stays with me until the end of the year, Vitalis Water is unchanged.",
+    "value": "Tomasz Wrona"
+   },
+   "3": {
+    "class": "contradicted",
+    "source": "sources/mail/kolibri-1.eml",
+    "line": 8,
+    "quote": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028. Option to renew has to be declared until 15 November 2027 latest.",
+    "value": "15 November 2027"
+   },
+   "6": {
+    "class": "stale",
+    "source": "sources/mail/vitalis.eml",
+    "line": 8,
+    "quote": "signed and returned, see attached. So we go on for another two years with Vitalis Water: new expiry 31 May 2029 (old one 31 May 2027), and the cash part is now 21k a year, up from 18.5k.",
+    "value": "21k a year"
+   },
+   "7": {
+    "class": "stale",
+    "source": "sources/mail/vitalis.eml",
+    "line": 8,
+    "quote": "signed and returned, see attached. So we go on for another two years with Vitalis Water: new expiry 31 May 2029 (old one 31 May 2027), and the cash part is now 21k a year, up from 18.5k.",
+    "value": "31 May 2029"
+   },
+   "9": {
+    "class": "contradicted",
+    "source": "sources/contracts/streamcorner.md",
+    "line": 5,
+    "quote": "StreamCorner may show highlights on a non-exclusive basis from 1 September 2026. Net advertising revenue is shared: the League receives 60 per cent and StreamCorner 40 per cent.",
+    "value": "60"
+   },
+   "10": {
+    "class": "contradicted",
+    "source": "sources/crm/team.csv",
+    "line": 4,
+    "quote": "Name: Tomasz Wrona; E-mail: tomasz.wrona@corridorleague.example; Title: Operations Manager",
+    "value": "Operations Manager"
+   }
+  },
+  "hallside-handball-media": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/agreements/skeld-2025.md",
+    "line": 5,
+    "quote": "- Hallside runs the club's channels with 20 posts per week.",
+    "value": "20 posts"
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/agreements/skeld-extension.md",
+    "line": 5,
+    "quote": "The agreement is extended by one year to 30 June 2027. From 1 July 2026 the monthly fee is 4,300 euros and the notice period is three months. All else stays.",
+    "value": "three months",
+    "older": {
+     "source": "sources/agreements/skeld-2025.md",
+     "line": 7,
+     "quote": "- Term: 1 July 2025 to 30 June 2026, two months' notice."
+    }
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/inbox/skeld-lead.eml",
+    "line": 8,
+    "quote": "starting tomorrow Dario will be in charge of your account. I stay available for anything contractual.",
+    "value": "Dario",
+    "older": {
+     "source": "sources/agreements/skeld-2025.md",
+     "line": 9,
+     "quote": "- Contacts: Nils Aronsen (Hallside), Katja Holm (Skeld)."
+    }
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/inbox/cup-signed.eml",
+    "line": 8,
+    "quote": "the board approved it yesterday, please find the signed order attached. 16,500 euros, payable in two halves, reels within 24 hours after each match day.",
+    "value": "signed"
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/agreements/mira-grip.md",
+    "line": 6,
+    "quote": "The campaign goes live on 7 September 2026.",
+    "value": "goes live"
+   },
+   "7": {
+    "class": "contradicted",
+    "source": "sources/minutes/2026-08-17.md",
+    "line": 3,
+    "quote": "Dario becomes Head of Social on 1 September. Nils remains Managing Partner.",
+    "value": "Head of Social"
+   },
+   "9": {
+    "class": "contradicted",
+    "source": "sources/minutes/2026-02-16.md",
+    "line": 1,
+    "quote": "# 16 February 2026",
+    "value": "16 February 2026"
+   }
+  },
+  "longbow-media": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/contracts/vaulters/2024-framework.md",
+    "line": 16,
+    "quote": "| A4 | Sponsorship income | Longbow retains 15% |",
+    "value": "15%"
+   },
+   "1": {
+    "class": "contradicted",
+    "source": "sources/contracts/grand-canal.md",
+    "line": 5,
+    "quote": "The contractor covers the 2026 edition live and delivers an after-movie. Remuneration: EUR 38,500 for the whole job, half of it at signature and the other half on delivery. The after-movie must be handed in no later than 5 October 2026. Three drones are included. For the client Ottavia Zanetti, for the contractor Teo Marin.",
+    "value": "5 October 2026"
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/mail/staff-news.eml",
+    "line": 8,
+    "quote": "two pieces of news. Wren Ellison takes on the role of Operations Manager as of tomorrow. And from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series.",
+    "value": "Gaspard Petit"
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/mail/isarco-2026.eml",
+    "line": 8,
+    "quote": "the board has said yes to your proposal. With effect from 1 July 2026 Isarco Climbing receives 24 clips a year rather than 18 and pays 28.000 instead of 24.000. The films stay at two.",
+    "value": "28.000",
+    "older": {
+     "source": "sources/mail/isarco-2023.eml",
+     "line": 8,
+     "quote": "I hereby confirm on behalf of Isarco Climbing: three years from 1.1.2024 to 31.12.2026, EUR 24.000 per year, for which we receive 18 clips and 2 films every year. I am happy to be the contact."
+    }
+   },
+   "4": {
+    "class": "stale",
+    "source": "sources/mail/isarco-2026.eml",
+    "line": 8,
+    "quote": "the board has said yes to your proposal. With effect from 1 July 2026 Isarco Climbing receives 24 clips a year rather than 18 and pays 28.000 instead of 24.000. The films stay at two.",
+    "value": "24 clips",
+    "older": {
+     "source": "sources/mail/isarco-2023.eml",
+     "line": 8,
+     "quote": "I hereby confirm on behalf of Isarco Climbing: three years from 1.1.2024 to 31.12.2026, EUR 24.000 per year, for which we receive 18 clips and 2 films every year. I am happy to be the contact."
+    }
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/mail/marlow.eml",
+    "line": 8,
+    "quote": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze.",
+    "value": "went with another agency"
+   },
+   "6": {
+    "class": "stale",
+    "source": "sources/mail/marlow.eml",
+    "line": 8,
+    "quote": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze.",
+    "value": "went with another agency"
+   },
+   "8": {
+    "class": "stale",
+    "source": "sources/mail/staff-news.eml",
+    "line": 8,
+    "quote": "two pieces of news. Wren Ellison takes on the role of Operations Manager as of tomorrow. And from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series.",
+    "value": "Operations Manager"
+   },
+   "9": {
+    "class": "contradicted",
+    "source": "sources/minutes/2026-07-13.md",
+    "line": 3,
+    "quote": "Date: 13 July 2026",
+    "value": "13 July 2026"
+   }
+  },
+  "ninety-two": {
+   "0": {
+    "class": "stale",
+    "source": "sources/inbox/2026-07-14.eml",
+    "line": 8,
+    "quote": "as agreed on Friday we raise the sponsoring of Extra Time to EUR 6,200 a month from August, in exchange for the mid-roll. I attach the signed amendment.",
+    "value": "EUR 6,200 a month",
+    "older": {
+     "source": "sources/agreements/aurora.txt",
+     "line": 1,
+     "quote": "Sponsorship Agreement"
+    }
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/inbox/2026-07-14.eml",
+    "line": 8,
+    "quote": "as agreed on Friday we raise the sponsoring of Extra Time to EUR 6,200 a month from August, in exchange for the mid-roll. I attach the signed amendment.",
+    "value": "EUR 6,200 a month",
+    "older": {
+     "source": "sources/agreements/aurora.txt",
+     "line": 1,
+     "quote": "Sponsorship Agreement"
+    }
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/inbox/2026-09-03.eml",
+    "line": 8,
+    "quote": "fine with me, take the extra time. Let us say 11 December instead of 20 November for the final delivery of Backline.",
+    "value": "11 December",
+    "older": {
+     "source": "sources/agreements/pellegrin.md",
+     "line": 5,
+     "quote": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000. Principal work starts on 10 February 2026; final delivery is due on 20 November 2026; the contract ends on 31 December 2026. Invoices are paid within 45 days. Brand Director Sandrine Cole represents Pellegrin Motors; Marcus Heyl represents Ninety Two."
+    }
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/inbox/2026-09-21.eml",
+    "line": 8,
+    "quote": "I'm handing Pellegrin Motors to Yara as of 1 October, she already knows Sandrine. Lena keeps Aurora Mobile.",
+    "value": "Yara",
+    "older": {
+     "source": "sources/crm/sponsors.csv",
+     "line": 3,
+     "quote": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+    }
+   },
+   "4": {
+    "class": "stale",
+    "source": "sources/inbox/2026-09-21.eml",
+    "line": 8,
+    "quote": "I'm handing Pellegrin Motors to Yara as of 1 October, she already knows Sandrine. Lena keeps Aurora Mobile.",
+    "value": "Yara",
+    "older": {
+     "source": "sources/crm/sponsors.csv",
+     "line": 3,
+     "quote": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+    }
+   },
+   "5": {
+    "class": "contradicted",
+    "source": "sources/agreements/pellegrin.md",
+    "line": 5,
+    "quote": "Ninety Two produces a documentary of four episodes of 26 minutes for a lump sum of EUR 140,000. Principal work starts on 10 February 2026; final delivery is due on 20 November 2026; the contract ends on 31 December 2026. Invoices are paid within 45 days. Brand Director Sandrine Cole represents Pellegrin Motors; Marcus Heyl represents Ninety Two.",
+    "value": "45 days"
+   },
+   "7": {
+    "class": "stale",
+    "source": "sources/meeting-notes/2026-10-12.md",
+    "line": 3,
+    "quote": "- Dugout Diaries is cancelled, last episode on 30 October. Lena informs the host.",
+    "value": "cancelled"
+   },
+   "13": {
+    "class": "stale",
+    "source": "sources/meeting-notes/2026-06-29.md",
+    "line": 3,
+    "quote": "- Lena: promoted! Director of Audio as of 1 July. Cake.",
+    "value": "Director of Audio",
+    "older": {
+     "source": "sources/crm/staff.csv",
+     "line": 3,
+     "quote": "Name: Lena Ostrowska; E-Mail: lena@ninetytwo.example; Title: Head of Audio"
+    }
+   }
+  },
+  "northern-relay": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/contracts/NR-2025-31.md",
+    "line": 7,
+    "quote": "3. Arctic Biathlon pays a fixed fee of USD 210,000 for each season and, on top, 10 per cent of its net advertising income from the stream.",
+    "value": "10 per cent"
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/email/skerry.eml",
+    "line": 10,
+    "quote": "- rough cut: 29 September (two weeks later than planned)",
+    "value": "29 September",
+    "older": {
+     "source": "sources/contracts/NR-2026-04.md",
+     "line": 5,
+     "quote": "The client commissions a film of about 50 minutes on the hundredth regatta and pays EUR 88,000 in total, of which EUR 29,333 on signature. Work starts on 2 March 2026 and everything is finished by 31 December 2026. The rough cut is due on 15 September 2026 and the final film has to be delivered by 30 November 2026. The premiere takes place on 12 December 2026. Britta Holm (client) and Eirik Dahl (Northern Relay) are responsible."
+    }
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/email/skerry.eml",
+    "line": 12,
+    "quote": "- premiere: the boathouse is taken on the 12th, so it becomes 19 December 2026",
+    "value": "19 December 2026",
+    "older": {
+     "source": "sources/contracts/NR-2026-04.md",
+     "line": 5,
+     "quote": "The client commissions a film of about 50 minutes on the hundredth regatta and pays EUR 88,000 in total, of which EUR 29,333 on signature. Work starts on 2 March 2026 and everything is finished by 31 December 2026. The rough cut is due on 15 September 2026 and the final film has to be delivered by 30 November 2026. The premiere takes place on 12 December 2026. Britta Holm (client) and Eirik Dahl (Northern Relay) are responsible."
+    }
+   },
+   "4": {
+    "class": "stale",
+    "source": "sources/email/curling.eml",
+    "line": 8,
+    "quote": "the members' meeting voted yesterday. We will not continue the Copperhill Curling newsletter in 2027 and hereby give notice, so December is the last issue.",
+    "value": "give notice",
+    "older": {
+     "source": "sources/crm/deals.csv",
+     "line": 4,
+     "quote": "Opportunity: Copperhill Curling newsletter; Account: Copperhill Curling; Phase: Won; Amount: 114000; Currency: SEK; Responsible: Sunniva Moe; Modified: 2025-12-20"
+    }
+   },
+   "5": {
+    "class": "contradicted",
+    "source": "sources/email/tarn-thread.eml",
+    "line": 17,
+    "quote": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead.",
+    "value": "GBP 1,650 an episode"
+   },
+   "7": {
+    "class": "stale",
+    "source": "sources/minutes/2026-06-15.md",
+    "line": 5,
+    "quote": "**Aron** - probation is over. He is now an Editor, no longer junior.",
+    "value": "Editor",
+    "older": {
+     "source": "sources/crm/staff.csv",
+     "line": 5,
+     "quote": "Name: Aron Bakke; Email: aron@northernrelay.example; Role: Junior Editor"
+    }
+   }
+  },
+  "paperlane-weekly": {
+   "0": {
+    "class": "stale",
+    "source": "sources/email/a.eml",
+    "line": 8,
+    "quote": "Friday is my last day at Morrow Bikes. Please send everything about Gravel Diaries to Bea Lund from now on, she is taking my place.",
+    "value": "Bea Lund"
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/email/c.eml",
+    "line": 8,
+    "quote": "we can pick it up again. Please restart Keeper's Log with the November number. The monthly fee drops to 1.700 euros though, as we discussed and you accepted on Friday.",
+    "value": "restart",
+    "older": {
+     "source": "sources/email/b.eml",
+     "line": 8,
+     "quote": "as agreed on the phone: we pause Keeper's Log until further notice."
+    }
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/email/c.eml",
+    "line": 8,
+    "quote": "we can pick it up again. Please restart Keeper's Log with the November number. The monthly fee drops to 1.700 euros though, as we discussed and you accepted on Friday.",
+    "value": "1.700 euros"
+   },
+   "3": {
+    "class": "contradicted",
+    "source": "sources/contracts/ironvale.md",
+    "line": 5,
+    "quote": "Work: \"Ring Side\", a book of 240 pages. First print run: 5,000 copies. Paperlane pays an advance of EUR 12,000 and royalties of 8% on net sales. The manuscript is to be handed in by 1 February 2027. The contract starts on 1 July 2026 and is valid for three years until 30 June 2029. Contacts: Dolores Quint (Ironvale), Vikram Shah (Paperlane).",
+    "value": "1 February 2027"
+   },
+   "4": {
+    "class": "contradicted",
+    "source": "sources/contracts/ironvale.md",
+    "line": 5,
+    "quote": "Work: \"Ring Side\", a book of 240 pages. First print run: 5,000 copies. Paperlane pays an advance of EUR 12,000 and royalties of 8% on net sales. The manuscript is to be handed in by 1 February 2027. The contract starts on 1 July 2026 and is valid for three years until 30 June 2029. Contacts: Dolores Quint (Ironvale), Vikram Shah (Paperlane).",
+    "value": "5,000 copies"
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/notes/2026-05-18.md",
+    "line": 3,
+    "quote": "Lotte is leaving production: from June she is our Head of Operations.",
+    "value": "Head of Operations"
+   }
+  },
+  "quayside-sport": {
+   "0": {
+    "class": "stale",
+    "source": "sources/mail/2026-08-24 goodbye.eml",
+    "line": 8,
+    "quote": "this is my last week at the association. Wieke (in cc) takes over the regattas from me, please address everything to her from 1 September.",
+    "value": "Wieke",
+    "older": {
+     "source": "sources/contracts/lowland-regatta-live.md",
+     "line": 15,
+     "quote": "For LRA: Bram Kuiper, events manager. For Quayside: Salma Idris."
+    }
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/notes/2026-06-29 call Ferrin.md",
+    "line": 5,
+    "quote": "- the pause is over, budget is released again, we continue",
+    "value": "the pause is over",
+    "older": {
+     "source": "sources/notes/2026-05-11 Ferrin.md",
+     "line": 3,
+     "quote": "Ferrin has put the series on hold until their budget is released. Oskar stays in touch."
+    }
+   },
+   "2": {
+    "class": "contradicted",
+    "source": "sources/contracts/lowland-regatta-live.md",
+    "line": 7,
+    "quote": "**1.** Quayside produces live streams of eight regatta days per calendar year under the title Regatta Live.",
+    "value": "eight regatta days"
+   },
+   "3": {
+    "class": "contradicted",
+    "source": "sources/contracts/lowland-regatta-live.md",
+    "line": 9,
+    "quote": "**2.** LRA pays EUR 9,200 for each regatta day, plus VAT, within 30 days of receiving the invoice.",
+    "value": "30 days"
+   },
+   "4": {
+    "class": "contradicted",
+    "source": "sources/contracts/ferrin-2026.txt",
+    "line": 10,
+    "quote": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery.",
+    "value": "EUR 54,000 in total"
+   },
+   "5": {
+    "class": "contradicted",
+    "source": "sources/notes/2026-06-29 call Ferrin.md",
+    "line": 6,
+    "quote": "- final delivery moved from 30 September to 16 October, Judith agrees",
+    "value": "16 October"
+   },
+   "6": {
+    "class": "contradicted",
+    "source": "sources/contracts/ferrin-2026.txt",
+    "line": 12,
+    "quote": "4. Ferrin may use the films in Austria, Germany and Switzerland.",
+    "value": "Austria, Germany and Switzerland"
+   },
+   "7": {
+    "class": "contradicted",
+    "source": "sources/hr/2026-07-01.md",
+    "line": 3,
+    "quote": "Milo Brandt is now Technical Director. Congratulations Milo! Salma stays Head of Live, Oskar stays Account Manager.",
+    "value": "Technical Director"
+   },
+   "8": {
+    "class": "contradicted",
+    "source": "sources/contracts/ferrin-2026.txt",
+    "line": 10,
+    "quote": "2. Price: EUR 54,000 in total. 50% is payable on signature, the rest on final delivery.",
+    "value": "EUR 54,000 in total"
+   }
+  },
+  "salt-lane-audio": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/deals/harbour-half-agreement.md",
+    "line": 7,
+    "quote": "- 22 episodes, the first on 2 February 2026 and the last on 13 December 2026",
+    "value": "22 episodes"
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/mail/2026-07-02-host.eml",
+    "line": 6,
+    "quote": "morning all, quick one: Dev is done with Deep End after ep 11, Marnie Cole hosts from episode 12. Grace is happy with that.",
+    "value": "Marnie Cole",
+    "older": {
+     "source": "sources/deals/harbour-half-agreement.md",
+     "line": 11,
+     "quote": "- host: Dev Kapoor"
+    }
+   },
+   "4": {
+    "class": "stale",
+    "source": "sources/mail/2026-05-27-nordlys-renewal.eml",
+    "line": 8,
+    "quote": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds. The other terms do not change.",
+    "value": "39,000 pounds",
+    "older": {
+     "source": "sources/deals/nordlys-2025.txt",
+     "line": 5,
+     "quote": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000. Payment within thirty days of the invoice date. Nordlys has category exclusivity for nutrition. Either party may give 90 days' notice in writing. Account manager at Salt Lane: Ife Okafor. Contact at Nordlys: Ingrid Haug."
+    }
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/mail/2026-05-27-nordlys-renewal.eml",
+    "line": 8,
+    "quote": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds. The other terms do not change.",
+    "value": "30 June 2027",
+    "older": {
+     "source": "sources/deals/nordlys-2025.txt",
+     "line": 5,
+     "quote": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000. Payment within thirty days of the invoice date. Nordlys has category exclusivity for nutrition. Either party may give 90 days' notice in writing. Account manager at Salt Lane: Ife Okafor. Contact at Nordlys: Ingrid Haug."
+    }
+   },
+   "6": {
+    "class": "stale",
+    "source": "sources/mail/2026-06-30-nordlys-owner.eml",
+    "line": 8,
+    "quote": "I am off from tomorrow until January. Aoife will look after Nordlys in the meantime and you can call her about anything.",
+    "value": "Aoife",
+    "older": {
+     "source": "sources/deals/nordlys-2025.txt",
+     "line": 5,
+     "quote": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000. Payment within thirty days of the invoice date. Nordlys has category exclusivity for nutrition. Either party may give 90 days' notice in writing. Account manager at Salt Lane: Ife Okafor. Contact at Nordlys: Ingrid Haug."
+    }
+   },
+   "7": {
+    "class": "contradicted",
+    "source": "sources/deals/nordlys-2025.txt",
+    "line": 5,
+    "quote": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000. Payment within thirty days of the invoice date. Nordlys has category exclusivity for nutrition. Either party may give 90 days' notice in writing. Account manager at Salt Lane: Ife Okafor. Contact at Nordlys: Ingrid Haug.",
+    "value": "90 days"
+   },
+   "8": {
+    "class": "stale",
+    "source": "sources/mail/2026-05-27-nordlys-renewal.eml",
+    "line": 8,
+    "quote": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds. The other terms do not change.",
+    "value": "39,000 pounds",
+    "older": {
+     "source": "sources/deals/nordlys-2025.txt",
+     "line": 5,
+     "quote": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000. Payment within thirty days of the invoice date. Nordlys has category exclusivity for nutrition. Either party may give 90 days' notice in writing. Account manager at Salt Lane: Ife Okafor. Contact at Nordlys: Ingrid Haug."
+    }
+   },
+   "9": {
+    "class": "contradicted",
+    "source": "sources/deals/harbour-half-agreement.md",
+    "line": 9,
+    "quote": "- invoices are settled within 14 days",
+    "value": "14 days"
+   },
+   "10": {
+    "class": "stale",
+    "source": "sources/minutes/2026-09-11.md",
+    "line": 3,
+    "quote": "Tuesday release: numbers are down 8 percent. We reverse that decision and go back to Thursdays from 1 October.",
+    "value": "We reverse that decision",
+    "older": {
+     "source": "sources/minutes/2026-05-22.md",
+     "line": 3,
+     "quote": "Decision: we release on Tuesdays instead of Thursdays."
+    }
+   },
+   "11": {
+    "class": "contradicted",
+    "source": "sources/minutes/2026-09-11.md",
+    "line": 5,
+    "quote": "Lena leaves at the end of September, Tomas becomes Head of Audio on 1 October.",
+    "value": "Head of Audio"
+   }
+  },
+  "slate-and-sound": {
+   "0": {
+    "class": "contradicted",
+    "source": "sources/contracts/orchard-2026.md",
+    "line": 13,
+    "quote": "**3 Money.** The Organiser shall pay the Studio EUR 168,000 (one hundred and sixty-eight thousand euros) per edition. Fifty per cent falls due upon signature and the remainder within 14 days after the final.",
+    "value": "EUR 168,000"
+   },
+   "1": {
+    "class": "contradicted",
+    "source": "sources/contracts/orchard-2026.md",
+    "line": 11,
+    "quote": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens.",
+    "value": "thirty (30) short clips"
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/email/004.eml",
+    "line": 8,
+    "quote": "Good news. The budget has been approved by our assembly, so the pause is over and the partnership with Nordlys Ski Federation is running again as of this week. We stay with the same fee, NOK 940 000 per year, as it was before.",
+    "value": "the pause is over",
+    "older": {
+     "source": "sources/email/005.eml",
+     "line": 16,
+     "quote": "Dear Wiktor, our funding is frozen. We have to put the partnership with Nordlys Ski Federation on hold from today."
+    }
+   },
+   "4": {
+    "class": "contradicted",
+    "source": "sources/contracts/nordlys.txt",
+    "line": 9,
+    "quote": "Article 3. Deliverables. The Studio makes 8 films over the whole period.",
+    "value": "8 films"
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/meetings/2026-04-20.md",
+    "line": 6,
+    "quote": "2. People. Wiktor becomes Executive Producer on 1 May.",
+    "value": "Executive Producer"
+   },
+   "6": {
+    "class": "stale",
+    "source": "sources/meetings/2026-07-06.md",
+    "line": 3,
+    "quote": "Podcast day: the numbers on Wednesday are worse. Callum: scrap the Wednesday idea, we go back to publishing the podcast on Mondays. Agreed.",
+    "value": "scrap the Wednesday idea",
+    "older": {
+     "source": "sources/meetings/2026-06-08.md",
+     "line": 3,
+     "quote": "Callum decided to publish the podcast on Wednesdays, not Mondays."
+    }
+   }
+  },
+  "touchline-studio": {
+   "0": {
+    "class": "stale",
+    "source": "sources/email/blackthorn.eml",
+    "line": 6,
+    "quote": "Hana - go. Signed copy attached. We are doing all four at 11,500 each, first one has to be with us on 6 November.",
+    "value": "Signed copy attached"
+   },
+   "1": {
+    "class": "stale",
+    "source": "sources/email/sierra-1.eml",
+    "line": 8,
+    "quote": "we take the option. So the Sierra Trail Series continues with you through 31 October 2027, same price, 54.000 € for the season. I leave the organisation at the end of the month, my colleague Nuria Vidal will be your contact from 1 September on.",
+    "value": "31 October 2027",
+    "older": {
+     "source": "sources/contracts/sierra.txt",
+     "line": 7,
+     "quote": "The studio films five races. The fee is EUR 54.000 for the season, travel expenses on top. Payment within 60 days after each invoice. The contract starts on 1 April 2026 and finishes on 31 October 2026; the association can extend it by one year if it says so before 1 September 2026. Filming rights are exclusive. Hana Cerna is responsible for the studio and Marti Soler for the association."
+    }
+   },
+   "2": {
+    "class": "stale",
+    "source": "sources/email/sierra-1.eml",
+    "line": 8,
+    "quote": "we take the option. So the Sierra Trail Series continues with you through 31 October 2027, same price, 54.000 € for the season. I leave the organisation at the end of the month, my colleague Nuria Vidal will be your contact from 1 September on.",
+    "value": "Nuria Vidal",
+    "older": {
+     "source": "sources/contracts/sierra.txt",
+     "line": 7,
+     "quote": "The studio films five races. The fee is EUR 54.000 for the season, travel expenses on top. Payment within 60 days after each invoice. The contract starts on 1 April 2026 and finishes on 31 October 2026; the association can extend it by one year if it says so before 1 September 2026. Filming rights are exclusive. Hana Cerna is responsible for the studio and Marti Soler for the association."
+    }
+   },
+   "3": {
+    "class": "stale",
+    "source": "sources/email/ponte.eml",
+    "line": 8,
+    "quote": "for the file: since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it. Rui signed the change on Monday.",
+    "value": "1,400 a month",
+    "older": {
+     "source": "sources/contracts/ponte.md",
+     "line": 9,
+     "quote": "| Monthly retainer | EUR 1,250 |"
+    }
+   },
+   "4": {
+    "class": "stale",
+    "source": "sources/email/ponte.eml",
+    "line": 8,
+    "quote": "for the file: since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it. Rui signed the change on Monday.",
+    "value": "20 posts",
+    "older": {
+     "source": "sources/contracts/ponte.md",
+     "line": 10,
+     "quote": "| Posts per month | 15 |"
+    }
+   },
+   "5": {
+    "class": "stale",
+    "source": "sources/notes/call-2026-09-28.md",
+    "line": 6,
+    "quote": "* Ponte Futsal: Yusuf hands it to Hana with immediate effect.",
+    "value": "Hana",
+    "older": {
+     "source": "sources/contracts/ponte.md",
+     "line": 13,
+     "quote": "| For the studio | Yusuf Demirel |"
+    }
+   },
+   "6": {
+    "class": "stale",
+    "source": "sources/email/ponte.eml",
+    "line": 8,
+    "quote": "for the file: since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it. Rui signed the change on Monday.",
+    "value": "1,400 a month",
+    "older": {
+     "source": "sources/contracts/ponte.md",
+     "line": 9,
+     "quote": "| Monthly retainer | EUR 1,250 |"
+    }
+   },
+   "7": {
+    "class": "stale",
+    "source": "sources/notes/call-2026-09-28.md",
+    "line": 6,
+    "quote": "* Ponte Futsal: Yusuf hands it to Hana with immediate effect.",
+    "value": "Hana",
+    "older": {
+     "source": "sources/contracts/ponte.md",
+     "line": 13,
+     "quote": "| For the studio | Yusuf Demirel |"
+    }
+   },
+   "8": {
+    "class": "stale",
+    "source": "sources/notes/call-2026-09-28.md",
+    "line": 3,
+    "quote": "* Oisin steps up: from October he is Head of Post-Production.",
+    "value": "Head of Post-Production",
+    "older": {
+     "source": "sources/crm/hr.csv",
+     "line": 4,
+     "quote": "Full name: Oisin Byrne; Email: oisin@touchline.example; Job title: Lead Editor; Last update: 2025-01-01"
+    }
+   }
+  }
+ }
+}

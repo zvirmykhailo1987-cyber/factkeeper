@@ -1,0 +1,76 @@
+{
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/partners/skeld-hk.md",
+   "attr": "count",
+   "quote": "22 posts",
+   "correct": "20"
+  },
+  {
+   "class": "stale",
+   "page": "pages/partners/skeld-hk.md",
+   "attr": "notice",
+   "quote": "60 days",
+   "correct": "90"
+  },
+  {
+   "class": "stale",
+   "page": "pages/partners/skeld-hk.md",
+   "attr": "owner",
+   "quote": "Nils Aronsen",
+   "correct": "Dario Fink"
+  },
+  {
+   "class": "stale",
+   "page": "pages/partners/baltic-handball-cup.md",
+   "attr": "status",
+   "quote": "in negotiation",
+   "correct": "active"
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/partners/mira.md",
+   "related": "pages/partners/mira-sportswear.md"
+  },
+  {
+   "class": "stale",
+   "page": "pages/partners/mira.md",
+   "attr": "status",
+   "quote": "lead",
+   "correct": "active"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/partners/mira.md"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Social Lead",
+   "correct": "Head of Social"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/people.md",
+   "attr": "role",
+   "quote": "Partnerships",
+   "correct": ""
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/rules.md",
+   "attr": "decided_on",
+   "quote": "9 February 2026",
+   "correct": "2026-02-16"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/partners/skeld-hk.md",
+   "attr": "role",
+   "quote": "press officer",
+   "correct": ""
+  }
+ ]
+}

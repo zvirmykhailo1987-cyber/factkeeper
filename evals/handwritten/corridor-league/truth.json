@@ -1,0 +1,78 @@
+{
+ "clean_claims": 25,
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/sponsors/hartmann.md",
+   "attr": "count",
+   "quote": "12 per venue",
+   "correct": "14 board"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/sponsors/kolibri-air.md",
+   "attr": "count",
+   "quote": "120 seats",
+   "correct": "100 seat"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/sponsors/kolibri-air.md",
+   "attr": "owner",
+   "quote": "Lena",
+   "correct": "Tomasz Wrona"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/sponsors/kolibri-air.md",
+   "attr": "renewal",
+   "quote": "15 Nov 2026",
+   "correct": "2027-11-15"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/sponsors/kolibri-air.md",
+   "attr": "discount",
+   "quote": "20%"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/sponsors/kolibri-air.md",
+   "attr": "end"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sponsors/vitalis.md",
+   "attr": "value",
+   "quote": "€18.5k p.a.",
+   "correct": "21000"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sponsors/vitalis.md",
+   "attr": "end",
+   "quote": "31/05/2027",
+   "correct": "2029-05-31"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/sponsors/vitalis.md",
+   "attr": "bonus",
+   "quote": "€2,500"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/broadcast.md",
+   "attr": "commission",
+   "quote": "70% of net ad revenue",
+   "correct": "60"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/office.md",
+   "attr": "role",
+   "quote": "Venue Manager",
+   "correct": "Operations Manager"
+  }
+ ]
+}

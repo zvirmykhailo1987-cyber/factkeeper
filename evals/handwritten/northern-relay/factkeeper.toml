@@ -1,0 +1,6 @@
+[company]
+name = "Northern Relay"
+domain = "northernrelay.example"
+
+[access]
+confidential = ["pages/private/**"]

@@ -1,0 +1,31 @@
+{
+ "what": "Which companies are scored together. The hand-written ones by the batch in which the rules first saw them; their first rules-only runs are evals/results/first-run-batch*.json. The model has seen none of them, but the code around it was written with all of them in view.",
+ "sets": {
+  "batch1": [
+   "corridor-league",
+   "paperlane-weekly",
+   "slate-and-sound"
+  ],
+  "batch2": [
+   "northern-relay",
+   "touchline-studio"
+  ],
+  "batch3": [
+   "longbow-media",
+   "ninety-two"
+  ],
+  "batch4": [
+   "cobble-and-crown",
+   "salt-lane-audio"
+  ],
+  "batch5": [
+   "hallside-handball-media",
+   "quayside-sport"
+  ],
+  "generated": [
+   "seed-1",
+   "seed-2",
+   "seed-3"
+  ]
+ }
+}

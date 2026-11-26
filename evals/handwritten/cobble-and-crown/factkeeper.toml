@@ -1,0 +1,6 @@
+[company]
+name = "Cobble & Crown"
+domain = "cobblecrown.example"
+
+[access]
+confidential = ["pages/board/**"]

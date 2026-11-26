@@ -1,0 +1,86 @@
+{
+ "clean_claims": 35,
+ "faults": [
+  {
+   "class": "contradicted",
+   "page": "pages/clients/vaulters-union.md",
+   "attr": "commission",
+   "quote": "20 %",
+   "correct": "15"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/clients/grand-canal-swim.md",
+   "attr": "delivery",
+   "quote": "12 October 2026",
+   "correct": "2026-10-05"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/grand-canal-swim.md",
+   "attr": "owner",
+   "quote": "Teo Marin",
+   "correct": "Gaspard Petit"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/isarco.html",
+   "attr": "value",
+   "quote": "24 TEUR p.a.",
+   "correct": "28000"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/isarco.html",
+   "attr": "count",
+   "quote": "18 clips",
+   "correct": "24 clips"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/marlow-finch.md",
+   "attr": "status",
+   "quote": "lead",
+   "correct": "lost"
+  },
+  {
+   "class": "stale",
+   "page": "pages/clients/marlow-and-finch.md",
+   "attr": "status",
+   "quote": "lead",
+   "correct": "lost"
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/marlow-and-finch.md",
+   "related": "pages/clients/marlow-finch.md"
+  },
+  {
+   "class": "stale",
+   "page": "pages/roles.md",
+   "attr": "role",
+   "quote": "Studio Coordinator",
+   "correct": "Operations Manager"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/what-we-decided.md",
+   "attr": "decided_on",
+   "quote": "8 July 2026",
+   "correct": "2026-07-13"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/vaulters-union.md",
+   "attr": "status"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/clients/marlow-and-finch.md"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/price-ideas.md"
+  }
+ ]
+}

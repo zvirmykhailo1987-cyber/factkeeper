@@ -1,0 +1,97 @@
+{
+ "clean_claims": 36,
+ "faults": [
+  {
+   "class": "stale",
+   "page": "pages/shows/extra-time.md",
+   "attr": "value",
+   "quote": "5.5k a month",
+   "correct": "6200"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sheets/sponsors.csv",
+   "attr": "value",
+   "quote": "5500",
+   "correct": "6200"
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/backline.md",
+   "attr": "delivery",
+   "quote": "20 November 2026",
+   "correct": "2026-12-11"
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/backline.md",
+   "attr": "owner",
+   "quote": "Marcus Heyl",
+   "correct": "Yara Nassar"
+  },
+  {
+   "class": "stale",
+   "page": "pages/sponsors/pellegrin.md",
+   "attr": "owner",
+   "quote": "Marcus Heyl",
+   "correct": "Yara Nassar"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/sponsors/pellegrin.md",
+   "attr": "payment_terms",
+   "quote": "60 days",
+   "correct": "45"
+  },
+  {
+   "class": "pages_disagree",
+   "page": "pages/sponsors/pellegrin.md",
+   "related": "pages/shows/backline.md",
+   "attr": "count",
+   "quote": "11 people",
+   "quote_related": "Crew of 9"
+  },
+  {
+   "class": "stale",
+   "page": "pages/shows/dugout-diaries.md",
+   "attr": "status",
+   "quote": "on air",
+   "correct": "ended"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/shows/dugout-diaries.md",
+   "attr": "budget",
+   "quote": "32,000 euros"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/shows/dugout-diaries.md",
+   "attr": "value"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/shows/dugout-diaries.md",
+   "attr": "owner",
+   "quote": "Lena Ostrowska"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/shows/extra-time.md",
+   "attr": "producer",
+   "quote": "Lena Ostrowska"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/shows/dugout-diaries.md",
+   "attr": "end"
+  },
+  {
+   "class": "stale",
+   "page": "pages/crew.md",
+   "attr": "role",
+   "quote": "Head of Audio",
+   "correct": "Director of Audio"
+  }
+ ]
+}
