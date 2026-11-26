@@ -1,0 +1,353 @@
+{
+ "seed": 7,
+ "as_of": "2026-10-30",
+ "clean_claims": 186,
+ "faults": [
+  {
+   "class": "missing_field",
+   "page": "pages/clients/pinecrest-swim-league.md",
+   "entity": "Pinecrest Swim League",
+   "attr": "contact",
+   "correct": ""
+  },
+  {
+   "class": "pages_disagree",
+   "page": "pages/clients/pinecrest-swim-league.md",
+   "entity": "Pinecrest Swim League Newsletter",
+   "attr": "discount",
+   "quote": "10%",
+   "related": "pages/deals/pinecrest-swim-league-newsletter.md",
+   "quote_related": "8%"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/halvorsen-cup.md",
+   "entity": "Halvorsen Cup",
+   "attr": "contact",
+   "correct": ""
+  },
+  {
+   "class": "pages_disagree",
+   "page": "pages/clients/halvorsen-cup.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "bonus",
+   "quote": "8,200 EUR",
+   "related": "pages/deals/halvorsen-cup-highlights-package.md",
+   "quote_related": "EUR 7,500"
+  },
+  {
+   "class": "pages_disagree",
+   "page": "pages/clients/halvorsen-cup.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "discount",
+   "quote": "10%",
+   "related": "pages/deals/halvorsen-cup-highlights-package.md",
+   "quote_related": "8%"
+  },
+  {
+   "class": "pages_disagree",
+   "page": "pages/clients/fjordline-sailing.md",
+   "entity": "Fjordline Sailing Training Clips",
+   "attr": "bonus",
+   "quote": "€9,400",
+   "related": "pages/deals/fjordline-sailing-training-clips.md",
+   "quote_related": "4 750 €"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/ostrava-hoops-matchday-live.md",
+   "entity": "Ostrava Hoops Matchday Live",
+   "attr": "owner",
+   "quote": "Jonas Keller",
+   "correct": "Samir Okafor"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/ostrava-hoops-matchday-live.md",
+   "entity": "Ostrava Hoops Matchday Live",
+   "attr": "notice",
+   "quote": "120 days",
+   "correct": "60"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/ostrava-hoops-matchday-live.md",
+   "entity": "Ostrava Hoops Matchday Live",
+   "attr": "discount",
+   "quote": "8%",
+   "correct": ""
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/veltrino-cycling-training-clips.html",
+   "entity": "Veltrino Cycling Training Clips",
+   "attr": "contact",
+   "quote": "Sofia Marchetti",
+   "correct": "Greta Holm"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/veltrino-cycling-training-clips.html",
+   "entity": "Veltrino Cycling Training Clips",
+   "attr": "count",
+   "quote": "60 short videos",
+   "correct": "53 video"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/pinecrest-swim-league-newsletter.md",
+   "entity": "Pinecrest Swim League Newsletter",
+   "attr": "value",
+   "quote": "€14.000 per year",
+   "correct": "15000"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/pinecrest-swim-league-newsletter.md",
+   "entity": "Pinecrest Swim League Newsletter",
+   "attr": "producer",
+   "quote": "Owen Brightwell",
+   "correct": ""
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/tessaro-volley-podcast.md",
+   "entity": "Tessaro Volley Podcast",
+   "attr": "contact",
+   "quote": "Ivan Markov",
+   "correct": "Tessa Quinn"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/tessaro-volley-docuseries.md",
+   "entity": "Tessaro Volley Docuseries",
+   "attr": "end",
+   "quote": "January 29, 2027",
+   "correct": "2027-02-28"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/tessaro-volley-docuseries.md",
+   "entity": "Tessaro Volley Docuseries",
+   "attr": "payment_terms",
+   "quote": "30 days",
+   "correct": "60"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/tessaro-volley-docuseries.md",
+   "entity": "Tessaro Volley Docuseries",
+   "attr": "territory",
+   "quote": "Benelux",
+   "correct": ""
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/deals/northgate-athletics-matchday-live.md",
+   "entity": "Northgate Athletics Matchday Live",
+   "attr": "start",
+   "correct": "2025-08-15"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/northgate-athletics-matchday-live.md",
+   "entity": "Northgate Athletics Matchday Live",
+   "attr": "notice",
+   "quote": "30 days",
+   "correct": "90"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/halvorsen-cup-brand-film.md",
+   "entity": "Halvorsen Cup Brand Film",
+   "attr": "launch",
+   "quote": "14 January 2027",
+   "correct": "2026-11-16"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/halvorsen-cup-highlights-package.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "value",
+   "quote": "€ 114,000 annually",
+   "correct": "131000"
+  },
+  {
+   "class": "stale",
+   "page": "pages/deals/halvorsen-cup-highlights-package.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "end",
+   "quote": "30 September 2026",
+   "correct": "2027-09-30"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/deals/halvorsen-cup-highlights-package.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "status",
+   "correct": "active"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/halvorsen-cup-highlights-package.md",
+   "entity": "Halvorsen Cup Highlights Package",
+   "attr": "commission",
+   "quote": "9%",
+   "correct": ""
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/deals/kestrel-footwear-social-retainer.md",
+   "entity": "Kestrel Footwear Social Retainer",
+   "attr": "start",
+   "correct": "2025-04-01"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/deals/castellan-fc-newsletter.md",
+   "entity": "Castellan FC Newsletter",
+   "attr": "start",
+   "correct": "2025-08-01"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/deals/castellan-fc-newsletter.md",
+   "entity": "Castellan FC Newsletter",
+   "attr": "bonus",
+   "quote": "3 500 €",
+   "correct": ""
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/deals/castellan-fc-docuseries.html",
+   "entity": "Castellan FC Docuseries",
+   "attr": "delivery",
+   "quote": "11 Dec 2027",
+   "correct": "2026-12-11"
+  },
+  {
+   "class": "stale",
+   "page": "pages/people/team.md",
+   "entity": "Ines Duarte",
+   "attr": "role",
+   "quote": "Executive Producer",
+   "correct": "Creative Director"
+  },
+  {
+   "class": "stale",
+   "page": "pages/decisions/decision-log.md",
+   "entity": "Ask every client for a written brief before quoting",
+   "attr": "status",
+   "quote": "in force",
+   "line_has": "D-12",
+   "correct": "ended"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/decisions/decision-log.md",
+   "entity": "Stop producing printed match programmes after the winter season",
+   "attr": "decided_on",
+   "quote": "2026-05-11",
+   "line_has": "D-14",
+   "correct": "2026-04-20"
+  },
+  {
+   "class": "contradicted",
+   "page": "pages/sheets/deal-sheet.csv",
+   "entity": "Northgate Athletics Matchday Live",
+   "attr": "end",
+   "quote": "2028-05-16",
+   "line_has": "Northgate Athletics Matchday Live",
+   "correct": "2028-02-14"
+  },
+  {
+   "class": "unsupported",
+   "page": "pages/confidential/dispute.md",
+   "entity": "Ostrava Hoops Matchday Live",
+   "attr": "penalty",
+   "quote": "€9,900",
+   "correct": ""
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/fjordline.md",
+   "entity": "Fjordline",
+   "attr": "owner",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/fjordline.md",
+   "entity": "Fjordline",
+   "attr": "contact",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/fjordline.md",
+   "entity": "Fjordline",
+   "related": "pages/clients/fjordline-sailing.md"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/ostraa-hoops.md",
+   "entity": "Ostraa Hoops",
+   "attr": "owner",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/ostraa-hoops.md",
+   "entity": "Ostraa Hoops",
+   "attr": "contact",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/ostraa-hoops.md",
+   "entity": "Ostraa Hoops",
+   "related": "pages/clients/ostrava-hoops.md"
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/kestrel-footwer.md",
+   "entity": "Kestrel Footwer",
+   "attr": "owner",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "missing_field",
+   "page": "pages/clients/kestrel-footwer.md",
+   "entity": "Kestrel Footwer",
+   "attr": "contact",
+   "correct": "",
+   "soft": true
+  },
+  {
+   "class": "duplicate_entity",
+   "page": "pages/clients/kestrel-footwer.md",
+   "entity": "Kestrel Footwer",
+   "related": "pages/clients/kestrel-footwear.md"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/handbook/camera-checklist.md",
+   "entity": "Camera checklist"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/handbook/brand-voice.md",
+   "entity": "Brand voice"
+  },
+  {
+   "class": "orphan",
+   "page": "pages/handbook/freelancer-onboarding.md",
+   "entity": "Freelancer onboarding"
+  }
+ ]
+}
