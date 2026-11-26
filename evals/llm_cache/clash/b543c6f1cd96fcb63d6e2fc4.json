@@ -1,0 +1,43 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/velmora.md",
+  "pages/deals/race-weekend-film.md",
+  "pages/index.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u2",
+    "b": "u8",
+    "words_a": "lead",
+    "words_b": "active",
+    "kind": "status"
+   },
+   {
+    "a": "u3",
+    "b": "u6",
+    "words_a": "Anneke de Groot",
+    "words_b": "Velmora Bikes",
+    "kind": "other"
+   },
+   {
+    "a": "u5",
+    "b": "u9",
+    "words_a": "around 40k",
+    "words_b": "EUR 41,500",
+    "kind": "budget"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1438,
+  "output_tokens": 141,
+  "usd": 0.000214,
+  "ms": 1591,
+  "cached": false
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/brackwater-rowing.md",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Ines Duarte",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S24",
+      "line": 10,
+      "text": "We would inform you that Ines Duarte has been appointed account manager for Brackwater Rowing Newsletter."
+     }
+    ],
+    "why": "Later mail appoints Ines Duarte account manager, replacing Samir Okafor."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8344,
+  "output_tokens": 147,
+  "usd": 0.018158,
+  "ms": 2449,
+  "cached": false
+ }
+}

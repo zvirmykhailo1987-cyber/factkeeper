@@ -1,0 +1,29 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ponte-futsal.md",
+  "pages/index.html",
+  "pages/sheets/pipeline.csv"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u4",
+    "b": "u9",
+    "words_a": "1,250 EUR/mo",
+    "words_b": "15000",
+    "kind": "value"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1156,
+  "output_tokens": 56,
+  "usd": 0.000144,
+  "ms": 1592,
+  "cached": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/accounts/blackthorn.html",
+  "pages/index.html"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1070,
+  "output_tokens": 11,
+  "usd": 0.000112,
+  "ms": 919,
+  "cached": false
+ }
+}

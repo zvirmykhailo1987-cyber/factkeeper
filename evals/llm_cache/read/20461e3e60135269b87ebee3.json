@@ -1,0 +1,130 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/aldermoor-racing.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive company label, no checkable fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "aldermoorrac.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "aldermoorrac.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Account: Aldermoor Racing Ltd; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Priya Raman; Account owner: Leila Haddad; Last modified: 2026-08-11"
+     }
+    ],
+    "why": "CRM account record lists the same domain."
+   },
+   {
+    "id": "s3",
+    "words": "Leila Haddad",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Deal ID: TM-2026-015; Deal: Aldermoor Racing Social Retainer; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 5500; Owner: Leila Haddad; Close date: 2025-05-09; Last modified: 2026-08-26"
+     }
+    ],
+    "why": "Deal and account records name Leila Haddad as owner."
+   },
+   {
+    "id": "s4",
+    "words": "Karim Benali",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Karim Benali",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "Karim Benali is now the contact at Aldermoor Racing (instead of Priya Raman)"
+     },
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Account: Aldermoor Racing Ltd; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Priya Raman; Account owner: Leila Haddad; Last modified: 2026-08-11"
+     }
+    ],
+    "why": "Karim Benali replaced Priya Raman as contact in later 2026 update."
+   },
+   {
+    "id": "s5",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "| Signed | May 9, 2025 |"
+     },
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "| Term | 15 May 2025 - 14 May 27 |"
+     }
+    ],
+    "why": "Signed 2025 and term runs to 2027, but 'at the moment' is undated."
+   },
+   {
+    "id": "s6",
+    "words": "Aldermoor Racing Social Retainer",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link label, no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6858,
+  "output_tokens": 881,
+  "usd": 0.001126,
+  "ms": 3882,
+  "cached": false
+ }
+}

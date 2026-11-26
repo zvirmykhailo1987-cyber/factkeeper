@@ -1,0 +1,105 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-brand-film.html",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "running",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "ended",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "Stage: Closed won; Amount (EUR): 22000"
+     },
+     {
+      "source": "S18",
+      "line": 10,
+      "text": "the Veltrino Cycling Brand Film is now 26k - they said yes this morning"
+     }
+    ],
+    "why": "No source states the film is running; the status is not given in the latest passages."
+   },
+   {
+    "id": "s11",
+    "words": "1st August 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1st August 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "running from 2025-08-01 to 31 January 2027"
+     }
+    ],
+    "why": "Offer in S3 gives start 2025-08-01, accepted in S5."
+   },
+   {
+    "id": "s12",
+    "words": "1 film",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "3 films",
+    "quotes": [
+     {
+      "source": "S14",
+      "line": 7,
+      "text": "The services shall comprise 3 films instead of 1 film."
+     }
+    ],
+    "why": "Amendment S14 changes the Wexcombe deal, not Veltrino; the Veltrino 1 film is supported by S3 and S5."
+   },
+   {
+    "id": "s13",
+    "words": "Jonas Keller",
+    "kind": "producer",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Jonas Keller as producer of the Veltrino Cycling Brand Film."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8588,
+  "output_tokens": 487,
+  "usd": 0.001102,
+  "ms": 2341,
+  "cached": false
+ }
+}

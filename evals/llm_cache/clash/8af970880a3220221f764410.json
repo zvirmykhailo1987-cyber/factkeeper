@@ -1,0 +1,22 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/lowland-rowing.html",
+  "pages/deals.csv",
+  "pages/projects/regatta-live.html",
+  "pages/team.html"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 997,
+  "output_tokens": 11,
+  "usd": 0.000105,
+  "ms": 1378,
+  "cached": false
+ }
+}

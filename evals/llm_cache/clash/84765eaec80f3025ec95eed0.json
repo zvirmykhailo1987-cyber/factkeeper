@@ -1,0 +1,44 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "pages/sheets/sponsors.csv",
+  "pages/shows/extra-time.md",
+  "pages/sponsors/aurora.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u3",
+    "b": "u15",
+    "words_a": "Who: Lena Ostrowska",
+    "words_b": "Contact: Jan Krol.",
+    "kind": "contact"
+   },
+   {
+    "a": "u18",
+    "b": "u3",
+    "words_a": "one month's notice",
+    "words_b": "Notice (days): 30",
+    "kind": "notice"
+   },
+   {
+    "a": "u8",
+    "b": "u13",
+    "words_a": "Producer: Lena Ostrowska.",
+    "words_b": "Lena owns the sponsor relationship",
+    "kind": "owner"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1605,
+  "output_tokens": 176,
+  "usd": 0.000249,
+  "ms": 1838,
+  "cached": false
+ }
+}

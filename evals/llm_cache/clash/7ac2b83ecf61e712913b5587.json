@@ -1,0 +1,37 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor-rfc.md",
+  "pages/clients/bexmoor.md",
+  "pages/index.md",
+  "pages/rates.csv"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u4",
+    "b": "u8",
+    "words_a": "active",
+    "words_b": "Live",
+    "kind": "status"
+   },
+   {
+    "a": "u3",
+    "b": "u7",
+    "words_a": "Siobhan Daly",
+    "words_b": "Siobhan Daly",
+    "kind": "contact"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1439,
+  "output_tokens": 97,
+  "usd": 0.000192,
+  "ms": 1118,
+  "cached": false
+ }
+}

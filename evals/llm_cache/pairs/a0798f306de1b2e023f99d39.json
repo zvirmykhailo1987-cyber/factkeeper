@@ -1,0 +1,38 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ferro-city.html",
+  "pages/accounts/ponte-futsal.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "no",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 2,
+      "text": "Ferro City"
+     },
+     {
+      "page": "B",
+      "line": 8,
+      "text": "# Ponte Futsal"
+     }
+    ],
+    "why": "Different clients: Ferro City is a football club, Ponte Futsal is a futsal client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1007,
+  "output_tokens": 112,
+  "usd": 0.000157,
+  "ms": 1181,
+  "cached": false
+ }
+}

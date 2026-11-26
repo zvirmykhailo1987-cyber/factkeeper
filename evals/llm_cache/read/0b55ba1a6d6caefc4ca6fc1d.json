@@ -1,0 +1,137 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/deep-end.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Aoife Brennan",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Aoife Brennan",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Owner: Aoife Brennan"
+     }
+    ],
+    "why": "Harbour Half account owner in CRM is Aoife Brennan, one of our people."
+   },
+   {
+    "id": "s2",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Sources give no status for the show; only a CRM stage for accounts."
+   },
+   {
+    "id": "s3",
+    "words": "Harbour Half",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Harbour Half Events Ltd",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Salt Lane Audio Ltd produces the podcast Deep End for Harbour Half Events Ltd."
+     }
+    ],
+    "why": "Deep End is produced for Harbour Half; the made-for relationship is stated."
+   },
+   {
+    "id": "s4",
+    "words": "24 episodes",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "22 episodes",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "- 22 episodes, the first on 2 February 2026 and the last on 13 December 2026"
+     }
+    ],
+    "why": "Production agreement sets 22 episodes; the 24 request was never agreed."
+   },
+   {
+    "id": "s5",
+    "words": "GBP 1,150",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "GBP 1,150",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "- GBP 1,150 per episode plus VAT"
+     }
+    ],
+    "why": "Agreement states GBP 1,150 per episode; the statement omits plus VAT."
+   },
+   {
+    "id": "s6",
+    "words": "Dev Kapoor",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Marnie Cole",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "- host: Dev Kapoor"
+     },
+     {
+      "source": "S9",
+      "line": 6,
+      "text": "Dev is done with Deep End after ep 11, Marnie Cole hosts from episode 12."
+     }
+    ],
+    "why": "Dev Kapoor hosted originally; Marnie Cole took over from episode 12."
+   },
+   {
+    "id": "s7",
+    "words": "Tomas Riha",
+    "kind": "owner",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Tomas Riha as producer of Deep End."
+   },
+   {
+    "id": "s8",
+    "words": "12,000 listens",
+    "kind": "count",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is about trailer listens; no source mentions listens."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3435,
+  "output_tokens": 881,
+  "usd": 0.000784,
+  "ms": 4063,
+  "cached": false
+ }
+}

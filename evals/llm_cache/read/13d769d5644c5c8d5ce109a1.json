@@ -1,0 +1,82 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/northgate-athletics-highlights-package.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Northgate Athletics",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Northgate Athletics",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Deal ID: TM-2026-015; Deal: Northgate Athletics Highlights Package; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 101000; Owner: Piotr Zielak; Close date: 2025-04-29; Last modified: 2026-09-18"
+     }
+    ],
+    "why": "The deal's account is Northgate Athletics."
+   },
+   {
+    "id": "s7",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on 15 May 2025 and continues until May 14, 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     },
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Deal ID: TM-2026-015; Deal: Northgate Athletics Highlights Package; Account: Northgate Athletics; Stage: Closed won; Amount (EUR): 101000; Owner: Piotr Zielak; Close date: 2025-04-29; Last modified: 2026-09-18"
+     }
+    ],
+    "why": "Contract executed, runs until May 2027, deal closed won; still in term."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8290,
+  "output_tokens": 472,
+  "usd": 0.0213,
+  "ms": 4036,
+  "cached": false
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "pages/deals/curling-news.md",
+  "pages/team.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 884,
+  "output_tokens": 11,
+  "usd": 9.4e-05,
+  "ms": 1073,
+  "cached": false
+ }
+}

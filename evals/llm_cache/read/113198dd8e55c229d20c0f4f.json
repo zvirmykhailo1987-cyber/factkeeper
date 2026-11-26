@@ -1,0 +1,165 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/hartmann.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "official timing partner",
+    "kind": "role",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source names Hartmann Optics as official timing partner; only timing category exclusivity appears."
+   },
+   {
+    "id": "s2",
+    "words": "75k/yr",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 75.000,- per year",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "- Sponsoring fee: EUR 75.000,- per year, net 45 days, plus VAT"
+     }
+    ],
+    "why": "Contract states sponsoring fee of EUR 75.000 per year."
+   },
+   {
+    "id": "s3",
+    "words": "3 yrs",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "1 July 2025 to 30 June 2028",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "- Duration: 1 July 2025 to 30 June 2028"
+     }
+    ],
+    "why": "Contract duration runs three years, to 30 June 2028."
+   },
+   {
+    "id": "s4",
+    "words": "thru 30.06.2028",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2028",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "- Duration: 1 July 2025 to 30 June 2028"
+     }
+    ],
+    "why": "Contract ends 30 June 2028."
+   },
+   {
+    "id": "s5",
+    "words": "Lena Fuchs",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Fuchs",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Hartmann Optics; Owner: Lena Fuchs; Stage: won; Yearly value (kEUR): 75; Last update: 2025-07-02"
+     }
+    ],
+    "why": "CRM lists Lena Fuchs as owner; S7 says she keeps Hartmann until year end."
+   },
+   {
+    "id": "s6",
+    "words": "Georg Hartmann",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Georg Hartmann",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "- Responsible: Georg Hartmann (Hartmann), Lena Fuchs (League)"
+     }
+    ],
+    "why": "Contract names Georg Hartmann as responsible on Hartmann side."
+   },
+   {
+    "id": "s7",
+    "words": "12 per venue",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "14 per venue",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "- Perimeter boards: 14 per venue"
+     }
+    ],
+    "why": "Contract states 14 perimeter boards per venue, not 12."
+   },
+   {
+    "id": "s8",
+    "words": "N45",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "net 45 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "- Sponsoring fee: EUR 75.000,- per year, net 45 days, plus VAT"
+     }
+    ],
+    "why": "Contract sets payment net 45 days; exclusivity in optics category is supported."
+   },
+   {
+    "id": "s9",
+    "words": "excl. in optics cat.",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "Exclusive in this category (timing, optics)",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "- Category: timing, optics. Exclusive in this category."
+     }
+    ],
+    "why": "Contract grants exclusivity in the timing and optics category."
+   },
+   {
+    "id": "s10",
+    "words": "invoice split 60/40",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "The 60/40 split in sources concerns StreamCorner highlights revenue, not invoicing of this sponsorship."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3090,
+  "output_tokens": 1195,
+  "usd": 0.000906,
+  "ms": 4826,
+  "cached": false
+ }
+}

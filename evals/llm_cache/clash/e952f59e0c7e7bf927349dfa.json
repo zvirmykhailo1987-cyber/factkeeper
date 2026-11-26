@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/orchard-tennis-week.md",
+  "pages/decisions.md",
+  "pages/people.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 949,
+  "output_tokens": 11,
+  "usd": 0.0001,
+  "ms": 1356,
+  "cached": false
+ }
+}

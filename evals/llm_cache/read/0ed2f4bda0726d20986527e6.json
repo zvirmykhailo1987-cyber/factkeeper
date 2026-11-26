@@ -1,0 +1,95 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions/decision-log.md",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Hire two freelance camera operators for the spring fixtures",
+    "kind": "other",
+    "verdict": "stale",
+    "value": "dropped",
+    "quotes": [
+     {
+      "source": "S18",
+      "line": 8,
+      "text": "| Decisions | Resolved: two freelance camera operators are hired for the spring fixtures, approved by Samir Okafor. |"
+     },
+     {
+      "source": "S24",
+      "line": 8,
+      "text": "| Decisions | The decision that two freelance camera operators are hired for the spring fixtures is dropped. |"
+     }
+    ],
+    "why": "Decision made 1 June, later dropped on 14 September."
+   },
+   {
+    "id": "s6",
+    "words": "Stop producing printed match programmes after the winter season",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Stop producing printed match programmes after the winter season",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 6,
+      "text": "We agreed that we stop producing printed match programmes after the winter season. Ines Duarte approved."
+     }
+    ],
+    "why": "Agreed 13 July 2026, approved by Ines Duarte; no reversal found."
+   },
+   {
+    "id": "s7",
+    "words": "Archive raw footage for three years and then delete it",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Archive raw footage for three years and then delete it",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 6,
+      "text": "- We agreed that raw footage is archived for three years and then deleted. Ines Duarte approved."
+     }
+    ],
+    "why": "Agreed 31 August 2026, approved by Ines Duarte."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8467,
+  "output_tokens": 499,
+  "usd": 0.021924,
+  "ms": 3864,
+  "cached": false
+ }
+}

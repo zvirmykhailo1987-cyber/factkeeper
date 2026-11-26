@@ -1,0 +1,29 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "pages/shows/backline.md",
+  "pages/sponsors/pellegrin.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u11",
+    "b": "u16",
+    "words_a": "Crew of 9.",
+    "words_b": "crew is 11 people",
+    "kind": "count"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1439,
+  "output_tokens": 58,
+  "usd": 0.000173,
+  "ms": 1038,
+  "cached": false
+ }
+}

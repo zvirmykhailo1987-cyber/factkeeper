@@ -1,0 +1,22 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/ferrin-water.html",
+  "pages/deals.csv",
+  "pages/projects/ferrin-athletes.html",
+  "pages/team.html"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 982,
+  "output_tokens": 11,
+  "usd": 0.000104,
+  "ms": 1491,
+  "cached": false
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-docuseries.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-18-023-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Kestrel Footwear",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client name label, no fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-029",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-029",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "| Agreement no. | TM-2026-029 |"
+     }
+    ],
+    "why": "Agreement number matches the order form."
+   },
+   {
+    "id": "s3",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear BV",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "| Parties | Tallowmere Sport & Media and Kestrel Footwear BV |"
+     }
+    ],
+    "why": "Order form names the client as Kestrel Footwear BV."
+   },
+   {
+    "id": "s4",
+    "words": "12.12.2024",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 12th day of December 2024",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "| Signed | the 12th day of December 2024 |"
+     }
+    ],
+    "why": "Signature date matches the order form."
+   },
+   {
+    "id": "s5",
+    "words": "60 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 15,
+      "text": "| Notice period | 60 days |"
+     }
+    ],
+    "why": "Order form states 60 days notice."
+   },
+   {
+    "id": "s6",
+    "words": "144,000 EUR",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 144,000.00 all in",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 12,
+      "text": "| Fee | EUR 144,000.00 all in |"
+     }
+    ],
+    "why": "Fee matches the order form."
+   },
+   {
+    "id": "s7",
+    "words": "two weeks",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "30 days from receipt of invoice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 13,
+      "text": "| Payment terms | 14 days net |"
+     },
+     {
+      "source": "S20",
+      "line": 8,
+      "text": "We confirm the amended payment terms for Kestrel Footwear Docuseries: 30 days from receipt of invoice."
+     }
+    ],
+    "why": "Two weeks was later amended to 30 days from invoice receipt."
+   },
+   {
+    "id": "s8",
+    "words": "ten episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "10 episodes",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 14,
+      "text": "| Deliverables | 10 episodes |"
+     }
+    ],
+    "why": "Episode count matches the order form."
+   },
+   {
+    "id": "s9",
+    "words": "2026-12-18",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "18 December 2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 19,
+      "text": "| Launch date | 18 December 2026 |"
+     }
+    ],
+    "why": "Launch date matches the order form."
+   },
+   {
+    "id": "s10",
+    "words": "10%",
+    "kind": "commission",
+    "verdict": "supported",
+    "value": "10%",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 18,
+      "text": "| Revenue share | 10% |"
+     }
+    ],
+    "why": "Revenue share matches the order form."
+   },
+   {
+    "id": "s11",
+    "words": "Benelux",
+    "kind": "territory",
+    "verdict": "contradicted",
+    "value": "UK and Ireland",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 21,
+      "text": "| Territory | UK and Ireland |"
+     }
+    ],
+    "why": "Order form gives UK and Ireland as the territory, never Benelux."
+   },
+   {
+    "id": "s12",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 17,
+      "text": "| Account manager | Jonas Keller |"
+     }
+    ],
+    "why": "Order form names Jonas Keller as account manager."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8686,
+  "output_tokens": 1259,
+  "usd": 0.001498,
+  "ms": 4834,
+  "cached": false
+ }
+}

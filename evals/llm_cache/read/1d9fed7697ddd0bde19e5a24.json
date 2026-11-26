@@ -1,0 +1,63 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s14",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a section heading with no fact."
+   },
+   {
+    "id": "s15",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a section heading with no fact."
+   },
+   {
+    "id": "s16",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a section heading with no fact."
+   },
+   {
+    "id": "s17",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a section heading with no fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3168,
+  "output_tokens": 245,
+  "usd": 0.000439,
+  "ms": 1956,
+  "cached": false
+ }
+}

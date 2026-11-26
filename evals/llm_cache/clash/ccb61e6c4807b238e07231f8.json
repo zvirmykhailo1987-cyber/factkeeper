@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ferro-city.html",
+  "pages/index.html",
+  "pages/sheets/pipeline.csv"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1240,
+  "output_tokens": 11,
+  "usd": 0.00013,
+  "ms": 916,
+  "cached": false
+ }
+}

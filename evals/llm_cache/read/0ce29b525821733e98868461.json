@@ -1,0 +1,163 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/decisions/decision-log.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "cancelled",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Decision log shows cancelled status; no source states a cancellation of D-11 directly."
+   },
+   {
+    "id": "s2",
+    "words": "Thursday evening",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "Thursday evening slot",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 4,
+      "text": "Attendees: Samir Okafor, Mara Bellini, Owen Brightwell, Ines Duarte"
+     },
+     {
+      "source": "S12",
+      "line": 6,
+      "text": "- Decided: the Friday highlights show moves to a Thursday evening slot. Samir Okafor signed off."
+     }
+    ],
+    "why": "Meeting minutes confirm the Thursday evening slot decision."
+   },
+   {
+    "id": "s2b",
+    "words": "Samir Okafor",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 6,
+      "text": "- Decided: the Friday highlights show moves to a Thursday evening slot. Samir Okafor signed off."
+     }
+    ],
+    "why": "Samir Okafor signed off the decision."
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 4,
+      "text": "- We agreed that the old podcast studio microphones get replaced before summer. Jonas Keller approved."
+     }
+    ],
+    "why": "Monday production meeting records Jonas Keller approving the replacement."
+   },
+   {
+    "id": "s4",
+    "words": "Nadia Verhoeven",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Nadia Verhoeven",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 8,
+      "text": "| Decisions | Resolved: open a second edit suite in the north office, approved by Nadia Verhoeven. |"
+     }
+    ],
+    "why": "Weekly meeting 27 April 2026 records Nadia Verhoeven approving the edit suite."
+   },
+   {
+    "id": "s5",
+    "words": "2025-12-08",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "8 December 2025",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 3,
+      "text": "Date: 8 December 2025"
+     }
+    ],
+    "why": "Minutes dated 8 December 2025 record the newsletter pilot decision."
+   },
+   {
+    "id": "s6",
+    "words": "Ostrava Hoops Social Retainer",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a heading, not a fact."
+   },
+   {
+    "id": "s7",
+    "words": "Ana Kovar",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S16",
+      "line": 8,
+      "text": "Ostrava Hoops Social Retainer: Ana Kovar replaces Jonas Keller as account manager."
+     }
+    ],
+    "why": "Ana Kovar replaces Jonas Keller as account manager for Ostrava Hoops."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8751,
+  "output_tokens": 1011,
+  "usd": 0.001381,
+  "ms": 3678,
+  "cached": false
+ }
+}

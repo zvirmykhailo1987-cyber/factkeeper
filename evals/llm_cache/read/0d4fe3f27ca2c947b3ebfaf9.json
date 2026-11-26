@@ -1,0 +1,72 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   },
+   {
+    "id": "s14",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   },
+   {
+    "id": "s15",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   },
+   {
+    "id": "s16",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   },
+   {
+    "id": "s17",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading only, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3631,
+  "output_tokens": 289,
+  "usd": 0.000508,
+  "ms": 1887,
+  "cached": false
+ }
+}

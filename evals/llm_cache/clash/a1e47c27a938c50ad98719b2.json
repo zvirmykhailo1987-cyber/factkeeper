@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/broadcast.md",
+  "pages/office.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 866,
+  "output_tokens": 11,
+  "usd": 9.2e-05,
+  "ms": 1384,
+  "cached": false
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/projects/keepers-log.md",
+  "pages/projects/ring-side.md",
+  "pages/who.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 902,
+  "output_tokens": 11,
+  "usd": 9.6e-05,
+  "ms": 1563,
+  "cached": false
+ }
+}

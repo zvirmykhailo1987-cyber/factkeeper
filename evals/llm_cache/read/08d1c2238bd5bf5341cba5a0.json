@@ -1,0 +1,95 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-matchday-live.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-07-03-037-halvorsen-cup-brand-film.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label with no fact to check."
+   },
+   {
+    "id": "s2",
+    "words": "Matchday Live",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Project naming only; no fact asserted."
+   },
+   {
+    "id": "s3",
+    "words": "€ 61,000/year",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "66k/year",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 10,
+      "text": "Lumen Energy Drinks: 66k/year now, was 61k EUR per annum. Amendment is in the folder."
+     }
+    ],
+    "why": "Later amendment raised the fee to 66k; 61k was superseded."
+   },
+   {
+    "id": "s4",
+    "words": "14th July 2027",
+    "kind": "end",
+    "verdict": "contradicted",
+    "value": "terminated",
+    "quotes": [
+     {
+      "source": "S27",
+      "line": 10,
+      "text": "unfortunately Lumen Energy Drinks gave notice today and the contract for Lumen Energy Drinks Matchday Live is terminated."
+     }
+    ],
+    "why": "Contract was terminated on notice in September 2026, ending it early."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8572,
+  "output_tokens": 401,
+  "usd": 0.001058,
+  "ms": 2538,
+  "cached": false
+ }
+}

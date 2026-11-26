@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/deals/summer-routes.md",
+  "pages/people.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 843,
+  "output_tokens": 11,
+  "usd": 9e-05,
+  "ms": 1390,
+  "cached": false
+ }
+}

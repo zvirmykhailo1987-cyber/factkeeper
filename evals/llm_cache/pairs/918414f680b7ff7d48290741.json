@@ -1,0 +1,58 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor-rfc.md",
+  "pages/clients/bexmoor.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "yes",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 6,
+      "text": "# Bexmoor RFC"
+     },
+     {
+      "page": "A",
+      "line": 8,
+      "text": "Callum Drew is looking after them. Contact: Siobhan Daly. Status: active."
+     },
+     {
+      "page": "B",
+      "line": 5,
+      "text": "# Bexmoor Rugby"
+     },
+     {
+      "page": "B",
+      "line": 11,
+      "text": "| Who runs it | Callum Drew |"
+     },
+     {
+      "page": "B",
+      "line": 12,
+      "text": "| Their person | Siobhan Daly |"
+     },
+     {
+      "page": "B",
+      "line": 18,
+      "text": "Back to [the index]. See also [Bexmoor RFC]."
+     }
+    ],
+    "why": "Same client under two names; shared contacts and page cross-references it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 960,
+  "output_tokens": 256,
+  "usd": 0.000224,
+  "ms": 1826,
+  "cached": false
+ }
+}

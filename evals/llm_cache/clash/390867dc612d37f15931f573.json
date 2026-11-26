@@ -1,0 +1,22 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley-tourist-board.md",
+  "pages/clients/tarn-valley.md",
+  "pages/deals/summer-routes.md",
+  "pages/index.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1540,
+  "output_tokens": 11,
+  "usd": 0.00016,
+  "ms": 1379,
+  "cached": false
+ }
+}

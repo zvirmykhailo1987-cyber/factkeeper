@@ -1,0 +1,212 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/ring-side.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml",
+  "sources/notes/2026-05-18.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ironvale Boxing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label only, no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "Book about the Ironvale gym.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Sources name the book 'Ring Side' but never say it is about the gym."
+   },
+   {
+    "id": "s3",
+    "words": "12,000 EUR",
+    "kind": "deposit",
+    "verdict": "supported",
+    "value": "EUR 12,000",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Paperlane pays an advance of EUR 12,000 and royalties of 8% on net sales."
+     }
+    ],
+    "why": "Advance matches contract."
+   },
+   {
+    "id": "s3",
+    "words": "8 % of net sales",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "8%",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Paperlane pays an advance of EUR 12,000 and royalties of 8% on net sales."
+     }
+    ],
+    "why": "Royalty rate matches."
+   },
+   {
+    "id": "s3",
+    "words": "240 pages",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "240 pages",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Work: \"Ring Side\", a book of 240 pages."
+     }
+    ],
+    "why": "Page count matches."
+   },
+   {
+    "id": "s3",
+    "words": "5,000 copies",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "5,000 copies",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "First print run: 5,000 copies."
+     }
+    ],
+    "why": "First print run matches."
+   },
+   {
+    "id": "s4",
+    "words": "1 March 2027",
+    "kind": "delivery",
+    "verdict": "contradicted",
+    "value": "1 February 2027",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "The manuscript is to be handed in by 1 February 2027."
+     }
+    ],
+    "why": "Contract gives 1 February 2027, not 1 March."
+   },
+   {
+    "id": "s5",
+    "words": "Vikram",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Vikram Shah",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Project: Ring Side; Client: Ironvale Boxing; Status: running; Responsible: Vikram Shah; Modified: 2026-07-02"
+     }
+    ],
+    "why": "Vikram Shah is responsible for Ring Side."
+   },
+   {
+    "id": "s5",
+    "words": "Dolores Quint",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Dolores Quint",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "Contacts: Dolores Quint (Ironvale), Vikram Shah (Paperlane)."
+     }
+    ],
+    "why": "Named as Ironvale contact."
+   },
+   {
+    "id": "s6",
+    "words": "30 June 2026",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "30 June 2026",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Dated 30 June 2026. Between Paperlane Publishing and Ironvale Boxing."
+     }
+    ],
+    "why": "Contract is dated 30 June 2026."
+   },
+   {
+    "id": "s6",
+    "words": "1 July 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 July 2026",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "The contract starts on 1 July 2026 and is valid for three years until 30 June 2029."
+     }
+    ],
+    "why": "Start date matches."
+   },
+   {
+    "id": "s6",
+    "words": "30 June 2029",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2029",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "The contract starts on 1 July 2026 and is valid for three years until 30 June 2029."
+     }
+    ],
+    "why": "End date matches."
+   },
+   {
+    "id": "s7",
+    "words": "under way",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "running",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Project: Ring Side; Client: Ironvale Boxing; Status: running; Responsible: Vikram Shah; Modified: 2026-07-02"
+     }
+    ],
+    "why": "Status running, so under way."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3389,
+  "output_tokens": 1379,
+  "usd": 0.020568,
+  "ms": 7891,
+  "cached": false
+ }
+}

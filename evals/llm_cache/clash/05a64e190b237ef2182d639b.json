@@ -1,0 +1,28 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/home.md",
+  "pages/projects/gravel-diaries.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u6",
+    "b": "u9",
+    "words_a": "February 2027",
+    "words_b": "28 February 2027",
+    "kind": "end"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1248,
+  "output_tokens": 54,
+  "usd": 0.000152,
+  "ms": 1155,
+  "cached": false
+ }
+}

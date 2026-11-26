@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "pages/partners/skeld-hk.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1060,
+  "output_tokens": 11,
+  "usd": 0.000111,
+  "ms": 1294,
+  "cached": false
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "pages/money.csv",
+  "pages/partners/harbour-half.md",
+  "pages/shows/deep-end.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u2",
+    "b": "u7",
+    "words_a": "Payment days: 30",
+    "words_b": "pay within 14 days",
+    "kind": "payment_terms"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1430,
+  "output_tokens": 62,
+  "usd": 0.000174,
+  "ms": 1117,
+  "cached": false
+ }
+}

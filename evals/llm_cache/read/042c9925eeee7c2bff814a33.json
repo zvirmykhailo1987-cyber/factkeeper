@@ -1,0 +1,47 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/home.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lowland Rowing Association",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare name, no fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "Ferrin Water",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare name, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3332,
+  "output_tokens": 138,
+  "usd": 0.008044,
+  "ms": 2065,
+  "cached": false
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-docuseries.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Aldermoor Racing",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Aldermoor Racing",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 3,
+      "text": "Account: Aldermoor Racing; Domain: aldermoorrac.example; Industry: motorsport team; Primary contact: Emma Lindqvist; Account owner: Owen Brightwell; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "Client account named in CRM account table."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-016",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-016",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Deal ID: TM-2026-016; Deal: Aldermoor Racing Docuseries; Account: Aldermoor Racing; Stage: Closed won; Amount (EUR): 125000; Owner: Ines Duarte; Close date: 2024-12-16; Last modified: 2026-05-13"
+     }
+    ],
+    "why": "Deal ID matches the Docuseries deal in the CRM."
+   },
+   {
+    "id": "s3",
+    "words": "1st January 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 January 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Offer accepted by S5 with this start date."
+   },
+   {
+    "id": "s4",
+    "words": "125 000 €",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "125,000 euros",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Accepted fee of 125,000 euros all in; S15 raise only a proposal."
+   },
+   {
+    "id": "s5",
+    "words": "Emma Lindqvist",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Emma Lindqvist",
+    "quotes": [
+     {
+      "source": "S18",
+      "line": 8,
+      "text": "heads up, Sofia Marchetti left Aldermoor Racing. talk to Emma Lindqvist from now on"
+     }
+    ],
+    "why": "Emma Lindqvist named as client contact from May 2026."
+   },
+   {
+    "id": "s6",
+    "words": "31 Dec 26",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31.12.2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Accepted offer ends 31.12.2026, which is 31 Dec 2026."
+   },
+   {
+    "id": "s7",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current stage of the project."
+   },
+   {
+    "id": "s8",
+    "words": "Docuseries for Aldermoor Racing.",
+    "kind": "notice_by",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive statement without a checkable fact."
+   },
+   {
+    "id": "s9",
+    "words": "9 episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "9 episodes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Accepted offer states 9 episodes."
+   },
+   {
+    "id": "s10",
+    "words": "17/07/2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "17/07/2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 14,
+      "text": "> as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Accepted offer gives launch date 17/07/2026."
+   },
+   {
+    "id": "s11",
+    "words": "9%",
+    "kind": "commission",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a commission rate for this deal."
+   },
+   {
+    "id": "s12",
+    "words": "EUR 7,750",
+    "kind": "payment_terms",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage records an upfront payment amount."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8684,
+  "output_tokens": 1662,
+  "usd": 0.001699,
+  "ms": 6243,
+  "cached": false
+ }
+}

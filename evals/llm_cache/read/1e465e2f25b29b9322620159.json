@@ -1,0 +1,179 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/curling-news.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Copperhill Curling",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Copperhill Curling",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "between Northern Relay AS and Copperhill Curling"
+     }
+    ],
+    "why": "Agreement names Copperhill Curling as the client."
+   },
+   {
+    "id": "s2",
+    "words": "won",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Won",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Opportunity: Copperhill Curling newsletter; Account: Copperhill Curling; Phase: Won; Amount: 114000; Currency: SEK; Responsible: Sunniva Moe; Modified: 2025-12-20"
+     }
+    ],
+    "why": "CRM lists the phase as Won."
+   },
+   {
+    "id": "s3",
+    "words": "Sunniva Moe",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Sunniva Moe",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Responsible: Sunniva Moe"
+     }
+    ],
+    "why": "CRM makes Sunniva Moe responsible; she is one of our people."
+   },
+   {
+    "id": "s4",
+    "words": "2026-01-01",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 January 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "(3) Start: 1 January 2026. End: 31 December 2026. The agreement renews for a year at a time unless one side gives notice by 30 September."
+     }
+    ],
+    "why": "Agreement gives start 1 January 2026."
+   },
+   {
+    "id": "s5",
+    "words": "2026-12-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "(3) Start: 1 January 2026. End: 31 December 2026. The agreement renews for a year at a time unless one side gives notice by 30 September."
+     }
+    ],
+    "why": "Agreement gives end 31 December 2026."
+   },
+   {
+    "id": "s6",
+    "words": "twelve issues",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "twelve",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "(1) Northern Relay writes and sends twelve newsletters a year, at SEK 9,500 per issue."
+     }
+    ],
+    "why": "Agreement says twelve newsletters a year."
+   },
+   {
+    "id": "s7",
+    "words": "SEK 9,500",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "SEK 9,500",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "(1) Northern Relay writes and sends twelve newsletters a year, at SEK 9,500 per issue."
+     }
+    ],
+    "why": "Agreement sets SEK 9,500 per issue."
+   },
+   {
+    "id": "s8",
+    "words": "30 per cent",
+    "kind": "commission",
+    "verdict": "supported",
+    "value": "30 per cent",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "(2) Northern Relay sells sponsor logos in the newsletter and keeps 30 per cent of the sales."
+     }
+    ],
+    "why": "Agreement gives Northern Relay 30 per cent of logo sales."
+   },
+   {
+    "id": "s9",
+    "words": "three months",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "three months",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "(4) The notice period is three months."
+     }
+    ],
+    "why": "Agreement states a three-month notice period."
+   },
+   {
+    "id": "s10",
+    "words": "renews by itself every January unless somebody writes before 30 September",
+    "kind": "renewal",
+    "verdict": "supported",
+    "value": "renews for a year at a time unless one side gives notice by 30 September",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "(3) Start: 1 January 2026. End: 31 December 2026. The agreement renews for a year at a time unless one side gives notice by 30 September."
+     }
+    ],
+    "why": "Agreement renews yearly unless notice by 30 September; the client has since given notice, so the renewal no longer applies."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4010,
+  "output_tokens": 1308,
+  "usd": 0.001055,
+  "ms": 4609,
+  "cached": false
+ }
+}

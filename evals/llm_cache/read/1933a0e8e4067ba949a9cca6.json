@@ -1,0 +1,101 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Owen Brightwell",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Piotr Zielak",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "Deal ID: TM-2026-026; Deal: Veltrino Cycling Newsletter; Account: Veltrino Cycling; Stage: Closed won; Amount (EUR): 12000; Owner: Piotr Zielak; Close date: 2025-02-06; Last modified: 2026-09-30"
+     }
+    ],
+    "why": "Owner of Brand Film deal is Owen, but statement names no deal; ambiguous, contradicted by newsletter owner."
+   },
+   {
+    "id": "s2",
+    "words": "client",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states a status field for this account."
+   },
+   {
+    "id": "s3",
+    "words": "cycling team",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "cycling team",
+    "quotes": [
+     {
+      "source": "S11",
+      "line": 7,
+      "text": "Account: Veltrino Cycling S.r.l.; Domain: veltrinocyc.example; Industry: cycling team; Primary contact: Julia Petrov; Account owner: Owen Brightwell; Last modified: 2026-05-17"
+     }
+    ],
+    "why": "Industry of Veltrino Cycling is cycling team."
+   },
+   {
+    "id": "s4",
+    "words": "veltrinocyc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "veltrinocyc.example",
+    "quotes": [
+     {
+      "source": "S11",
+      "line": 7,
+      "text": "Account: Veltrino Cycling S.r.l.; Domain: veltrinocyc.example; Industry: cycling team; Primary contact: Julia Petrov; Account owner: Owen Brightwell; Last modified: 2026-05-17"
+     }
+    ],
+    "why": "Domain of Veltrino Cycling is veltrinocyc.example."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8631,
+  "output_tokens": 638,
+  "usd": 0.001182,
+  "ms": 3266,
+  "cached": false
+ }
+}

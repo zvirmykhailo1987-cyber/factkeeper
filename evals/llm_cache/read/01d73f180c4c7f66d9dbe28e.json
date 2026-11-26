@@ -1,0 +1,86 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-brand-film.html",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-21-026-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "Kestrel Footwear",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Project: Kestrel Footwear Brand Film"
+     },
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Kestrel Footwear S.r.l."
+     }
+    ],
+    "why": "Contract TM-2026-030 for Kestrel Footwear Brand Film is with Kestrel Footwear."
+   },
+   {
+    "id": "s4",
+    "words": "August 3, 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "31.8.2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "5. Delivery. The final masters shall be delivered no later than 3 August 2026."
+     },
+     {
+      "source": "S12",
+      "line": 8,
+      "text": "We confirm the revised delivery deadline of 31.8.2026 for Kestrel Footwear Brand Film, previously 3rd August 2026."
+     }
+    ],
+    "why": "Deadline 3 August 2026 was revised to 31.8.2026 in April 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8269,
+  "output_tokens": 384,
+  "usd": 0.020378,
+  "ms": 3419,
+  "cached": false
+ }
+}

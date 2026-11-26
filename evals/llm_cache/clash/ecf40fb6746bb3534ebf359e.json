@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/deals/skerry-film.md",
+  "pages/index.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1318,
+  "output_tokens": 11,
+  "usd": 0.000137,
+  "ms": 872,
+  "cached": false
+ }
+}

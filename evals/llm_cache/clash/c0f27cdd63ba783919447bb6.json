@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "pages/clients/vaulters-union.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1145,
+  "output_tokens": 11,
+  "usd": 0.00012,
+  "ms": 1349,
+  "cached": false
+ }
+}

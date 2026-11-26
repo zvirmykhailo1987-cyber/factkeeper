@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "pages/shows/dugout-diaries.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 974,
+  "output_tokens": 11,
+  "usd": 0.000103,
+  "ms": 1352,
+  "cached": false
+ }
+}

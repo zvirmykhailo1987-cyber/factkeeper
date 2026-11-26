@@ -1,0 +1,58 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/aurora.md",
+  "sources/agreements/aurora.txt",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "live",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "Won",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Aurora Mobile; Show: Extra Time; Owner: Lena Ostrowska; Phase: Won; Last change: 2026-03-01"
+     }
+    ],
+    "why": "Only source gives phase Won, not live; no passage says live."
+   },
+   {
+    "id": "s5",
+    "words": "category exclusivity",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "mobile operators",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "Exclusivity: mobile operators"
+     }
+    ],
+    "why": "Agreement grants Aurora Mobile exclusivity in the mobile operators category."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2992,
+  "output_tokens": 257,
+  "usd": 0.008554,
+  "ms": 2275,
+  "cached": false
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/kestrel-footwear.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S27",
+      "line": 6,
+      "text": "Ana Kovar hands Kestrel Footwear Podcast over to Jonas Keller."
+     }
+    ],
+    "why": "Aug 2026 meeting hands the Kestrel podcast to Jonas Keller, replacing Ana."
+   },
+   {
+    "id": "s5",
+    "words": "under contract at the moment",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "running from January 1, 2025 to December 31, 2026"
+     },
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "Confirmed from our side, let's do it."
+     }
+    ],
+    "why": "Accepted offer runs to Dec 2026, so contract is active as of Sept 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8311,
+  "output_tokens": 299,
+  "usd": 0.019612,
+  "ms": 2902,
+  "cached": false
+ }
+}

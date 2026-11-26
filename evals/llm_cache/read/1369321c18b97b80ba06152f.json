@@ -1,0 +1,35 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/how-we-work.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/meetings/2026-04-20-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Every client has one account manager.",
+    "kind": "count",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Sources show account managers for some clients but never state a rule for every client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3398,
+  "output_tokens": 82,
+  "usd": 0.007616,
+  "ms": 1457,
+  "cached": false
+ }
+}

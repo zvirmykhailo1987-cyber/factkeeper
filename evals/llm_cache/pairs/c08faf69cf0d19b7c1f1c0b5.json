@@ -1,0 +1,38 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "pages/deals/curling-news.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "no",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 3,
+      "text": "client: Arctic Biathlon"
+     },
+     {
+      "page": "B",
+      "line": 3,
+      "text": "client: Copperhill Curling"
+     }
+    ],
+    "why": "Different clients, different products: biathlon streaming versus curling newsletter."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1125,
+  "output_tokens": 113,
+  "usd": 0.000169,
+  "ms": 1749,
+  "cached": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Arctic Biathlon stream, Skerry Regatta film, Copperhill Curling newsletter, Tarn Triathlon podcast",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare list of deal names with no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "team",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A heading-like label with no checkable fact."
+   },
+   {
+    "id": "s4",
+    "words": "quote template",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A label naming a template, no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3819,
+  "output_tokens": 239,
+  "usd": 0.010028,
+  "ms": 2618,
+  "cached": false
+ }
+}

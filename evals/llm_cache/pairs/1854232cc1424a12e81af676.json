@@ -1,0 +1,38 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/clients/marlow-and-finch.md",
+  "pages/clients/marlow-finch.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "yes",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 3,
+      "text": "title: Marlow and Finch"
+     },
+     {
+      "page": "B",
+      "line": 3,
+      "text": "title: Marlow & Finch Outfitters"
+     }
+    ],
+    "why": "Same contact Adaeze Obi, same owner Teo Marin, same lead status; name variant."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 935,
+  "output_tokens": 126,
+  "usd": 0.000157,
+  "ms": 1708,
+  "cached": false
+ }
+}

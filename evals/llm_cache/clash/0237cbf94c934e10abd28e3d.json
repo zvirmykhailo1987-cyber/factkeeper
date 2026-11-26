@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/projects/gravel-diaries.md",
+  "pages/who.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 856,
+  "output_tokens": 11,
+  "usd": 9.1e-05,
+  "ms": 1154,
+  "cached": false
+ }
+}

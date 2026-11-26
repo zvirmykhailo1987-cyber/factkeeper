@@ -1,0 +1,176 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-podcast.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "November 30, 2027",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "2027-11-30",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 7,
+      "text": "1. Payment terms are changed from 30 days to sixty (60) days from invoice date."
+     },
+     {
+      "source": "S9",
+      "line": 7,
+      "text": "1. The term is extended until 30 November 2027."
+     }
+    ],
+    "why": "Amendment dated 1 December 2025 extended term to 30 November 2027; statement matches the newer value, but older S6 said August 31, 2027."
+   },
+   {
+    "id": "s6",
+    "words": "€8,000 per month",
+    "kind": "rate",
+    "verdict": "contradicted",
+    "value": "€8,000 per month",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 12,
+      "text": "The Client shall pay a fee of EUR 8,000 per month, excluding VAT. Invoices are payable within thirty (30) days of receipt of the invoice."
+     },
+     {
+      "source": "S21",
+      "line": 10,
+      "text": "If we add two more shoots, Brackwater Rowing Podcast could go up to 9,000 euros/month."
+     }
+    ],
+    "why": "Agreed fee is €8,000/month; the €9,000 figure is only a proposal, so statement is supported."
+   },
+   {
+    "id": "s7",
+    "words": "20 %",
+    "kind": "commission",
+    "verdict": "supported",
+    "value": "20 %",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 13,
+      "text": "Tallowmere is entitled to a commission of 20 % on net sponsorship revenue."
+     }
+    ],
+    "why": "Agreement states 20 % commission on net sponsorship revenue."
+   },
+   {
+    "id": "s8",
+    "words": "Benelux",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "Benelux",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 20,
+      "text": "The territory is Benelux."
+     }
+    ],
+    "why": "Agreement states the territory is Benelux."
+   },
+   {
+    "id": "s9",
+    "words": "twenty-nine episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "29 episodes",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Tallowmere will produce the Brackwater Rowing Podcast for the Client. The services comprise 29 episodes."
+     }
+    ],
+    "why": "Agreement states the services comprise 29 episodes."
+   },
+   {
+    "id": "s10",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "sixty (60) days from invoice date",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 5,
+      "text": "1. Payment terms are changed from 30 days to sixty (60) days from invoice date."
+     },
+     {
+      "source": "S6",
+      "line": 12,
+      "text": "Invoices are payable within thirty (30) days of receipt of the invoice."
+     }
+    ],
+    "why": "June 2026 amendment set 60 days; statement matches the newer term, older 30 days superseded."
+   },
+   {
+    "id": "s11",
+    "words": "2025-09-01",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 September 2025",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 9,
+      "text": "The agreement takes effect on 1 September 2025 and expires on August 31, 2027."
+     }
+    ],
+    "why": "Agreement says the term takes effect 1 September 2025."
+   },
+   {
+    "id": "s12",
+    "words": "Brackwater Rowing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link with no factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8524,
+  "output_tokens": 1109,
+  "usd": 0.001407,
+  "ms": 4591,
+  "cached": false
+ }
+}

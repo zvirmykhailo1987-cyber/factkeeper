@@ -1,0 +1,60 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/brackwater-rowing.html",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-02-11-044-a-promotion.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4",
+    "words": "rowing federation",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "rowing federation",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 2,
+      "text": "Account: Brackwater Rowing; Domain: brackwaterrow.example; Industry: rowing federation; Primary contact: Anouk Visser; Account owner: Ines Duarte; Last modified: 2025-09-13"
+     }
+    ],
+    "why": "Account record lists Brackwater Rowing's industry as rowing federation."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8153,
+  "output_tokens": 178,
+  "usd": 0.018086,
+  "ms": 2272,
+  "cached": false
+ }
+}

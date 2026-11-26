@@ -1,0 +1,94 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/pellegrin.md",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Sandrine Cole, Brand Director",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Sandrine Cole, Brand Director",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Brand Director Sandrine Cole represents Pellegrin Motors; Marcus Heyl represents Ninety Two."
+     }
+    ],
+    "why": "Contract names Sandrine Cole as Brand Director for Pellegrin Motors."
+   },
+   {
+    "id": "s2",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "45 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Invoices are paid within 45 days."
+     }
+    ],
+    "why": "Contract says 45 days; the statement's 60 days is not in any source."
+   },
+   {
+    "id": "s3",
+    "words": "Marcus Heyl",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Yara Nassar",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "I'm handing Pellegrin Motors to Yara as of 1 October, she already knows Sandrine."
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+     }
+    ],
+    "why": "Marcus handed the account to Yara Nassar from 1 October 2026."
+   },
+   {
+    "id": "s4",
+    "words": "Active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives the current status of the Pellegrin Motors account."
+   },
+   {
+    "id": "s5",
+    "words": "11 people",
+    "kind": "count",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives the size of the documentary crew."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2751,
+  "output_tokens": 598,
+  "usd": 0.000574,
+  "ms": 2506,
+  "cached": false
+ }
+}

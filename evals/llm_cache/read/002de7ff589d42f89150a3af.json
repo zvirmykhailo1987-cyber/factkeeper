@@ -1,0 +1,34 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/old-kit-list.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "Ask Dele before touching anything.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "An instruction, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2386,
+  "output_tokens": 79,
+  "usd": 0.005562,
+  "ms": 1861,
+  "cached": false
+ }
+}

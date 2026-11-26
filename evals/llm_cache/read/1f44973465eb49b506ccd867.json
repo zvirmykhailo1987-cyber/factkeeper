@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/blackthorn.html",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Type label, not a fact about a value, date, or person."
+   },
+   {
+    "id": "s2",
+    "words": "Hana Cerna",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Full name: Hana Cerna; Email: hana@touchline.example; Job title: Account Director; Last update: 2025-01-01"
+     },
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hana - go. Signed copy attached. We are doing all four at 11,500 each, first one has to be with us on 6 November."
+     }
+    ],
+    "why": "Hana Cerna is our person; S7 says Hana brought Blackthorn Arena home."
+   },
+   {
+    "id": "s3",
+    "words": "Gwen Pryce",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Gwen Pryce",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 1,
+      "text": "From: Gwen Pryce <gwen.pryce@blackthornarena.example>"
+     }
+    ],
+    "why": "Gwen Pryce is the client sender of the signed-deal email."
+   },
+   {
+    "id": "s4",
+    "words": "We are still negotiating",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "Signed",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hana - go. Signed copy attached. We are doing all four at 11,500 each, first one has to be with us on 6 November."
+     },
+     {
+      "source": "S7",
+      "line": 4,
+      "text": "* Blackthorn Arena is ours. Hana brought it home."
+     }
+    ],
+    "why": "Deal was agreed and signed on 24 Sep 2026, after negotiation."
+   },
+   {
+    "id": "s5",
+    "words": "four",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "four",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hana - go. Signed copy attached. We are doing all four at 11,500 each, first one has to be with us on 6 November."
+     }
+    ],
+    "why": "Gwen's email confirms all four films are being done."
+   },
+   {
+    "id": "s6",
+    "words": "GBP 11,500 per film",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "GBP 11,500 per film",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hana - go. Signed copy attached. We are doing all four at 11,500 each, first one has to be with us on 6 November."
+     }
+    ],
+    "why": "Accepted price in Gwen's reply is 11,500 per film, though the offer was described as on the table."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3203,
+  "output_tokens": 850,
+  "usd": 0.000745,
+  "ms": 3977,
+  "cached": false
+ }
+}

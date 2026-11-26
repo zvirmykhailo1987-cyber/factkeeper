@@ -1,0 +1,28 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/nordlys.html",
+  "pages/people.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u1",
+    "b": "u2",
+    "words_a": "Account lead",
+    "words_b": "Senior Producer",
+    "kind": "role"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 871,
+  "output_tokens": 54,
+  "usd": 0.000114,
+  "ms": 1467,
+  "cached": false
+ }
+}

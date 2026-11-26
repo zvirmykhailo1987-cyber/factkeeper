@@ -1,0 +1,29 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "pages/partners/mira-sportswear.md",
+  "pages/partners/mira.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u2",
+    "b": "u7",
+    "words_a": "active",
+    "words_b": "lead",
+    "kind": "status"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1214,
+  "output_tokens": 47,
+  "usd": 0.000145,
+  "ms": 905,
+  "cached": false
+ }
+}

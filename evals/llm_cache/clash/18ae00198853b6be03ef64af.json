@@ -1,0 +1,23 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/grand-canal-swim.md",
+  "pages/clients/marlow-and-finch.md",
+  "pages/clients/marlow-finch.md",
+  "pages/roles.md",
+  "pages/what-we-decided.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 970,
+  "output_tokens": 11,
+  "usd": 0.000102,
+  "ms": 964,
+  "cached": false
+ }
+}

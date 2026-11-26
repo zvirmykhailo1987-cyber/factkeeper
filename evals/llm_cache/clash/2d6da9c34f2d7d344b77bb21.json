@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/office.md",
+  "pages/sponsors/hartmann.md",
+  "pages/sponsors/kolibri-air.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 890,
+  "output_tokens": 11,
+  "usd": 9.5e-05,
+  "ms": 1343,
+  "cached": false
+ }
+}

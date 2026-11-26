@@ -1,0 +1,37 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/lowland-rowing.html",
+  "pages/deals.csv",
+  "pages/home.html",
+  "pages/projects/regatta-live.html"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u4",
+    "b": "u8",
+    "words_a": "9800",
+    "words_b": "€9,800 per regatta day",
+    "kind": "rate"
+   },
+   {
+    "a": "u4",
+    "b": "u10",
+    "words_a": "Runs until: 31.03.2027",
+    "words_b": "until 31 March 2027",
+    "kind": "end"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1459,
+  "output_tokens": 110,
+  "usd": 0.000201,
+  "ms": 1628,
+  "cached": false
+ }
+}

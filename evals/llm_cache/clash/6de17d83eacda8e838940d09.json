@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/home.md",
+  "pages/printing.md",
+  "pages/projects/keepers-log.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1133,
+  "output_tokens": 11,
+  "usd": 0.000119,
+  "ms": 1067,
+  "cached": false
+ }
+}

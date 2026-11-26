@@ -1,0 +1,148 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/skeld-hk.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the client account or the company."
+   },
+   {
+    "id": "s2",
+    "words": "Nils Aronsen",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Dario Fink",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "starting tomorrow Dario will be in charge of your account. I stay available for anything contractual."
+     },
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "- Contacts: Nils Aronsen (Hallside), Katja Holm (Skeld)."
+     }
+    ],
+    "why": "Newer mail hands the account to Dario; older contract named Nils."
+   },
+   {
+    "id": "s3",
+    "words": "Katja Holm",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Katja Holm",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "- Contacts: Nils Aronsen (Hallside), Katja Holm (Skeld)."
+     }
+    ],
+    "why": "Contract names Katja Holm as Skeld contact; role as press officer not stated."
+   },
+   {
+    "id": "s4",
+    "words": "4.300 euro a month",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "4,300 euros",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The agreement is extended by one year to 30 June 2027. From 1 July 2026 the monthly fee is 4,300 euros and the notice period is three months. All else stays."
+     }
+    ],
+    "why": "Extension sets monthly fee at 4,300 euros from 1 July 2026."
+   },
+   {
+    "id": "s5",
+    "words": "22 posts a week",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "20 posts per week",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "- Hallside runs the club's channels with 20 posts per week."
+     }
+    ],
+    "why": "Contract says 20 posts per week; 22 was only a client request, not agreed."
+   },
+   {
+    "id": "s6",
+    "words": "30 June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The agreement is extended by one year to 30 June 2027. From 1 July 2026 the monthly fee is 4,300 euros and the notice period is three months. All else stays."
+     }
+    ],
+    "why": "Extension runs the term to 30 June 2027."
+   },
+   {
+    "id": "s7",
+    "words": "60 days' notice",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "three months",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "The agreement is extended by one year to 30 June 2027. From 1 July 2026 the monthly fee is 4,300 euros and the notice period is three months. All else stays."
+     }
+    ],
+    "why": "Extension sets notice period at three months, not 60 days."
+   },
+   {
+    "id": "s8",
+    "words": "30 days after invoice date",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "- Invoices are due after 30 days."
+     }
+    ],
+    "why": "Original contract states invoices are due after 30 days; extension keeps all else."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3147,
+  "output_tokens": 1042,
+  "usd": 0.000836,
+  "ms": 3912,
+  "cached": false
+ }
+}

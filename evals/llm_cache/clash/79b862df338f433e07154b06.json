@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/deals/skerry-film.md",
+  "pages/deals/tarn-podcast.md",
+  "pages/team.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 907,
+  "output_tokens": 11,
+  "usd": 9.6e-05,
+  "ms": 1076,
+  "cached": false
+ }
+}

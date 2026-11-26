@@ -1,0 +1,23 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor-rfc.md",
+  "pages/clients/bexmoor.md",
+  "pages/decisions.md",
+  "pages/people.md",
+  "pages/rates.csv"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1053,
+  "output_tokens": 11,
+  "usd": 0.000111,
+  "ms": 1393,
+  "cached": false
+ }
+}

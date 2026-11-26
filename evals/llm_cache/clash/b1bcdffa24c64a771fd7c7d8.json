@@ -1,0 +1,51 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "pages/money.csv",
+  "pages/partners/nordlys.md",
+  "pages/shows/physio-room.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u2",
+    "b": "u7",
+    "words_a": "36000",
+    "words_b": "39,000",
+    "kind": "value"
+   },
+   {
+    "a": "u2",
+    "b": "u9",
+    "words_a": "36000",
+    "words_b": "36,000",
+    "kind": "value"
+   },
+   {
+    "a": "u7",
+    "b": "u9",
+    "words_a": "39,000",
+    "words_b": "36,000",
+    "kind": "value"
+   },
+   {
+    "a": "u2",
+    "b": "u10",
+    "words_a": "30/06/2027",
+    "words_b": "30 June 2026",
+    "kind": "end"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1409,
+  "output_tokens": 171,
+  "usd": 0.000226,
+  "ms": 1868,
+  "cached": false
+ }
+}

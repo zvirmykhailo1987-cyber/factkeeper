@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "pages/index.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1468,
+  "output_tokens": 11,
+  "usd": 0.000152,
+  "ms": 1355,
+  "cached": false
+ }
+}

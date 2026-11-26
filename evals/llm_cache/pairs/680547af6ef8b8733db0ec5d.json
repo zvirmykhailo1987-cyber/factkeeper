@@ -1,0 +1,38 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley-tourist-board.md",
+  "pages/clients/tarn-valley.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "yes",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 9,
+      "text": "# Tarn Valley Tourist Board"
+     },
+     {
+      "page": "B",
+      "line": 8,
+      "text": "# Tarn Valley Tourism"
+     }
+    ],
+    "why": "Same owner, contact, and domain; Tourist Board and Tourism titles name the same regional client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 901,
+  "output_tokens": 127,
+  "usd": 0.000154,
+  "ms": 1764,
+  "cached": false
+ }
+}

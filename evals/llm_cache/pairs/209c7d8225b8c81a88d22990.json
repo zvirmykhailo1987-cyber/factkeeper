@@ -1,0 +1,48 @@
+{
+ "purpose": "pairs",
+ "version": "v3",
+ "files": [
+  "pages/partners/mira-sportswear.md",
+  "pages/partners/mira.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "pair": "p1",
+    "same": "yes",
+    "quotes": [
+     {
+      "page": "A",
+      "line": 5,
+      "text": "# Mira Sportswear"
+     },
+     {
+      "page": "B",
+      "line": 6,
+      "text": "# Mira Sports Wear"
+     },
+     {
+      "page": "A",
+      "line": 7,
+      "text": "Status: active. Nils Aronsen is the lead and Elena Ruiz is our contact."
+     },
+     {
+      "page": "B",
+      "line": 8,
+      "text": "Met them at ISPO. Contact: Elena Ruiz. Lead: Nils Aronsen."
+     }
+    ],
+    "why": "Same client name variant with identical contacts and lead; B is an earlier lead entry."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 905,
+  "output_tokens": 213,
+  "usd": 0.000197,
+  "ms": 1813,
+  "cached": false
+ }
+}

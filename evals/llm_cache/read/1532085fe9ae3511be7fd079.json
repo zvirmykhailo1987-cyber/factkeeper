@@ -1,0 +1,147 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ponte-futsal.md",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Yusuf Demirel",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| For the studio | Yusuf Demirel |"
+     }
+    ],
+    "why": "Yusuf Demirel signed for the studio on the Ponte Futsal contract."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the Ponte Futsal account."
+   },
+   {
+    "id": "s3",
+    "words": "Rui Teles",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Rui Teles",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "| For the club | Rui Teles |"
+     }
+    ],
+    "why": "Rui Teles is the club signatory on the Ponte Futsal contract."
+   },
+   {
+    "id": "s4",
+    "words": "1,250 EUR/mo",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "1,400 EUR/mo",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it."
+     },
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "| Monthly retainer | EUR 1,250 |"
+     }
+    ],
+    "why": "Retainer rose to 1,400 from January 2026 per later mail."
+   },
+   {
+    "id": "s4",
+    "words": "15 posts monthly",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "20 posts",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it."
+     },
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "| Posts per month | 15 |"
+     }
+    ],
+    "why": "Post count changed to 20 from January 2026 per later mail."
+   },
+   {
+    "id": "s5",
+    "words": "30 days' notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "| Notice | 30 days |"
+     }
+    ],
+    "why": "The contract states 30 days notice."
+   },
+   {
+    "id": "s6",
+    "words": "1 February 2025",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Passage gives contract start 1 February 2025, not the first invoice date."
+   },
+   {
+    "id": "s7",
+    "words": "January 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 January 2027",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "| End | 31 January 2027 |"
+     }
+    ],
+    "why": "Contract end date is 31 January 2027."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3659,
+  "output_tokens": 891,
+  "usd": 0.000811,
+  "ms": 3955,
+  "cached": false
+ }
+}

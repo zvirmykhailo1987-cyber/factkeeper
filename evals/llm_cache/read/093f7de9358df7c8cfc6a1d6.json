@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/old-studio-floor-plan.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "green wall and two desks",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes studio walls or desks; only microphones and edit suite appear."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1919,
+  "output_tokens": 84,
+  "usd": 0.000234,
+  "ms": 1517,
+  "cached": false
+ }
+}

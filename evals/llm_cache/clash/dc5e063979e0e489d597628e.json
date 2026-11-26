@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/README.md",
+  "pages/sponsors/hartmann.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1091,
+  "output_tokens": 11,
+  "usd": 0.000115,
+  "ms": 1543,
+  "cached": false
+ }
+}

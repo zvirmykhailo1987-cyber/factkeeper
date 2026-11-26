@@ -1,0 +1,22 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ferro-city.html",
+  "pages/accounts/ponte-futsal.md",
+  "pages/sheets/pipeline.csv",
+  "pages/staff.html"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1057,
+  "output_tokens": 11,
+  "usd": 0.000111,
+  "ms": 1463,
+  "cached": false
+ }
+}

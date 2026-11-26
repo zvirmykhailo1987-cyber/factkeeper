@@ -1,0 +1,21 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/accounts/blackthorn.html",
+  "pages/accounts/sierra-trail.md",
+  "pages/staff.html"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 925,
+  "output_tokens": 11,
+  "usd": 9.8e-05,
+  "ms": 1369,
+  "cached": false
+ }
+}

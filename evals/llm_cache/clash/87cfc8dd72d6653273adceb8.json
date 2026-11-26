@@ -1,0 +1,29 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/isarco.html",
+  "pages/clients/vaulters-union.md",
+  "pages/roles.md"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u1",
+    "b": "u2",
+    "words_a": "Noor",
+    "words_b": "Noor Haidari",
+    "kind": "contact"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 900,
+  "output_tokens": 55,
+  "usd": 0.000117,
+  "ms": 1098,
+  "cached": false
+ }
+}

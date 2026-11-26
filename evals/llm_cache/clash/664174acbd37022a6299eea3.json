@@ -1,0 +1,30 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/ferrin-water.html",
+  "pages/deals.csv",
+  "pages/home.html",
+  "pages/projects/ferrin-athletes.html"
+ ],
+ "answer": {
+  "conflicts": [
+   {
+    "a": "u3",
+    "b": "u12",
+    "words_a": "On hold",
+    "words_b": "in production",
+    "kind": "status"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1386,
+  "output_tokens": 49,
+  "usd": 0.000163,
+  "ms": 1709,
+  "cached": false
+ }
+}

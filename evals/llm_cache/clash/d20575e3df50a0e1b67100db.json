@@ -1,0 +1,20 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/shows/deep-end.md",
+  "pages/team.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 839,
+  "output_tokens": 11,
+  "usd": 8.9e-05,
+  "ms": 1324,
+  "cached": false
+ }
+}

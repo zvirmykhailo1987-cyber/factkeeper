@@ -1,0 +1,22 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/clients/ardennes-wheelers.md",
+  "pages/clients/velmora.md",
+  "pages/deals/race-weekend-film.md",
+  "pages/people.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 899,
+  "output_tokens": 11,
+  "usd": 9.5e-05,
+  "ms": 1588,
+  "cached": false
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/halvorsen-cup.html",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-18-043-a-promotion.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-09-16-018-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client type label, not a factual claim about a value or date."
+   },
+   {
+    "id": "s2",
+    "words": "ski tournament",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "ski tournament",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Bastian Roth; Account owner: Samir Okafor; Last modified: 2025-10-01"
+     }
+    ],
+    "why": "Industry of the account is stated as ski tournament."
+   },
+   {
+    "id": "s3",
+    "words": "halvorsencup.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "halvorsencup.example",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Bastian Roth; Account owner: Samir Okafor; Last modified: 2025-10-01"
+     }
+    ],
+    "why": "Domain of the account matches the statement."
+   },
+   {
+    "id": "s4",
+    "words": "Piotr Zielak",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 4,
+      "text": "Account: Halvorsen Cup; Domain: halvorsencup.example; Industry: ski tournament; Primary contact: Bastian Roth; Account owner: Samir Okafor; Last modified: 2025-10-01"
+     },
+     {
+      "source": "S22",
+      "line": 10,
+      "text": "I am handing Halvorsen Cup Social Retainer over to Piotr Zielak - please give them a warm welcome."
+     }
+    ],
+    "why": "Account owner was Samir Okafor, handed to Piotr Zielak on 2026-09-29, so the statement is now current."
+   },
+   {
+    "id": "s5",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the current stage of the Halvorsen Cup account."
+   },
+   {
+    "id": "s6",
+    "words": "Halvorsen Cup Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup Social Retainer",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 6,
+      "text": "Deal ID: TM-2026-019; Deal: Halvorsen Cup Social Retainer; Account: Halvorsen Cup; Stage: Closed won; Amount (EUR): 11500; Owner: Piotr Zielak; Close date: 2025-06-29; Last modified: 2026-10-06"
+     }
+    ],
+    "why": "Deal name Halvorsen Cup Social Retainer appears in the deal table."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7619,
+  "output_tokens": 932,
+  "usd": 0.001228,
+  "ms": 4000,
+  "cached": false
+ }
+}

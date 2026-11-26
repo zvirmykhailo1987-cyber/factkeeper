@@ -1,0 +1,23 @@
+{
+ "purpose": "clash",
+ "version": "v3",
+ "files": [
+  "pages/partners/mira-sportswear.md",
+  "pages/partners/mira.md",
+  "pages/partners/skeld-hk.md",
+  "pages/people.md",
+  "pages/rules.md"
+ ],
+ "answer": {
+  "conflicts": []
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1039,
+  "output_tokens": 11,
+  "usd": 0.000109,
+  "ms": 643,
+  "cached": false
+ }
+}

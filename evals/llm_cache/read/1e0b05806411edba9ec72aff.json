@@ -1,0 +1,133 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/mira-sportswear.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-01-12.md",
+  "sources/minutes/2026-02-16.md",
+  "sources/minutes/2026-05-04.md",
+  "sources/minutes/2026-08-17.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states Mira Sportswear's status."
+   },
+   {
+    "id": "s2",
+    "words": "Nils Aronsen is the lead",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Nils Aronsen",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "Contacts are Elena Ruiz for Mira and Nils Aronsen for Hallside."
+     }
+    ],
+    "why": "Nils Aronsen is Hallside's contact on the Mira agreement."
+   },
+   {
+    "id": "s2b",
+    "words": "Elena Ruiz is our contact",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Elena Ruiz",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "Contacts are Elena Ruiz for Mira and Nils Aronsen for Hallside."
+     }
+    ],
+    "why": "Elena Ruiz is Mira's contact."
+   },
+   {
+    "id": "s3a",
+    "words": "85,000 euros including production",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 85,000 including all production costs",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "Fee: EUR 85,000 including all production costs."
+     }
+    ],
+    "why": "Fee and production inclusion match."
+   },
+   {
+    "id": "s3b",
+    "words": "14 September 2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "14 September",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 6,
+      "text": "The campaign goes live on 7 September 2026."
+     },
+     {
+      "source": "S5",
+      "line": 5,
+      "text": "go-live of Grip slips by a week to 14 September, Elena OK with it."
+     }
+    ],
+    "why": "Later notes moved go-live from 7 to 14 September."
+   },
+   {
+    "id": "s3c",
+    "words": "exclusive for ball sports until the end of 2026",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "Until 31 December 2026 Hallside works for no other ball sports clothing brand.",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "Until 31 December 2026 Hallside works for no other ball sports clothing brand."
+     }
+    ],
+    "why": "Ball sports exclusivity until 31 December 2026 matches."
+   },
+   {
+    "id": "s4",
+    "words": "40%",
+    "kind": "deposit",
+    "verdict": "supported",
+    "value": "40%",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "40% of the fee is due on signature, 60% after the campaign."
+     }
+    ],
+    "why": "40% due on signature matches."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2917,
+  "output_tokens": 839,
+  "usd": 0.014224,
+  "ms": 5904,
+  "cached": false
+ }
+}

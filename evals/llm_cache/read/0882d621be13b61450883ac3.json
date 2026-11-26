@@ -1,0 +1,82 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/marlow-finch.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Teo Marin",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Gaspard Petit",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "two pieces of news. Wren Ellison takes on the role of Operations Manager as of tomorrow. And from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series."
+     }
+    ],
+    "why": "Teo owned Grand Canal Swim; from 1 September Gaspard Petit takes over. Page context unclear, assuming Grand Canal Swim."
+   },
+   {
+    "id": "s3",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "went with another agency",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze."
+     }
+    ],
+    "why": "Lead status was true in January, but Marlow & Finch later chose another agency."
+   },
+   {
+    "id": "s6",
+    "words": "Nothing signed.",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "Nothing signed.",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze."
+     }
+    ],
+    "why": "They went with another agency, so nothing was signed with us."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3093,
+  "output_tokens": 617,
+  "usd": 0.012356,
+  "ms": 4295,
+  "cached": false
+ }
+}

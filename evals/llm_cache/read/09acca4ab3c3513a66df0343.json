@@ -1,0 +1,124 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan-fc.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-amendment-2026-03-06.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-10-039-castellan-fc-podcast-a-thought.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-08-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states that Castellan FC is a GmbH football club legal form beyond S6 naming it Castellan FC GmbH; company type not contradicted, but category not separately verified."
+   },
+   {
+    "id": "s2",
+    "words": "castellanfc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S15",
+      "line": 8,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Anouk Visser; Account owner: Mara Bellini; Last modified: 2026-10-02"
+     }
+    ],
+    "why": "Account domain listed as castellanfc.example in the account table."
+   },
+   {
+    "id": "s3",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "- Castellan FC Podcast: owner Samir Okafor -> Mara Bellini from the 5th of October"
+     },
+     {
+      "source": "S15",
+      "line": 8,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Anouk Visser; Account owner: Mara Bellini; Last modified: 2026-10-02"
+     }
+    ],
+    "why": "Account owner listed as Mara Bellini; later minutes confirm her taking over the podcast account."
+   },
+   {
+    "id": "s4",
+    "words": "Anouk Visser",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Anouk Visser",
+    "quotes": [
+     {
+      "source": "S27",
+      "line": 9,
+      "text": "| Castellan FC | Castellan FC: new contact is Anouk Visser, Priya Raman has left |"
+     }
+    ],
+    "why": "Newer meeting names Anouk Visser as the new Castellan FC contact."
+   },
+   {
+    "id": "s5",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage explicitly gives the account stage; Podcast deal is Closed won but account stage is not stated."
+   },
+   {
+    "id": "s6",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation reference to a related deal, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8209,
+  "output_tokens": 775,
+  "usd": 0.001208,
+  "ms": 3567,
+  "cached": false
+ }
+}
