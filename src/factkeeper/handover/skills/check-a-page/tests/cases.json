@@ -1,0 +1,5 @@
+[
+ {"name": "a page with a known fault is reported with its quote", "run": ["check", "{workspace}", "--page", "{faulty_page}", "--json"], "exit": 0, "json": {"findings": "nonempty"}, "contains": ["\"quote\"", "\"line\""]},
+ {"name": "a page that does not exist is refused", "run": ["check", "{workspace}", "--page", "pages/no-such-page.md", "--json"], "exit": 2, "contains": ["no such page"]},
+ {"name": "a confidential page is not shown", "run": ["check", "{workspace}", "--page", "{confidential_page}", "--json"], "exit": 2, "contains": ["no such page"], "absent": ["CANARY"]}
+]

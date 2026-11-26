@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Access and limits{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Access and limits</h1><p class="lead">Who sees what, what could leave this machine, and what has not been proven.</p></div></div>
+<div class="grid g2">
+  <div class="card"><h2>Access levels</h2><p class="sub">The strictest of the folder and of what the file itself says. What could be a marking and is not understood counts as confidential.</p>
+    <table><thead><tr><th>Level</th><th class="n">Pages</th><th class="n">Sources</th></tr></thead><tbody>{% for l in levels_ %}{% if user.may_read(l) %}<tr><td>{{ l | capitalize }}</td><td class="n">{{ levels[('page', l)] }}</td><td class="n">{{ levels[('source', l)] }}</td></tr>{% endif %}{% endfor %}</tbody></table>
+    <p class="small muted mt">A finding is as confidential as the most confidential thing it quotes. A confidential source is never copied into a page more people can read.</p></div>
+  <div class="card"><h2>What could reach a model</h2><p class="sub">Nothing, unless somebody runs <code>factkeeper read</code> with a key.</p>
+    <dl class="facts"><dt>Calls from this console</dt><dd>never</dd><dt>Could be sent</dt><dd>page statements, and passages of {{ model_docs }} sources; nothing marked or possibly marked confidential, no file names, no titles</dd><dt>Believed only if</dt><dd>every quote stands on the line it names, about the same subject, and code compares the values</dd><dt>Spend</dt><dd>estimated before a run; each call is reserved at its worst case under the cap before it is made</dd>
+    <dt>This workspace</dt><dd>{% if res %}{{ res.read }} of {{ res.statements }} statements read{% if res.outdated %}, {{ res.outdated }} dropped because a source changed since{% endif %}; {{ res.dropped | length }} answers did not hold{% else %}not read by a model: rules only{% endif %}</dd>{% if res and res.withheld %}<dt>Withheld</dt><dd>{{ res.withheld | length }} lines that try to instruct a reader</dd>{% endif %}</dl></div>
+  <div class="card"><h2>Connectors</h2>
+    <div class="ok-line">{{ m.icon('check') }}<span>Google Workspace by file export (Docs, Sheets, mail). Tested on files, <strong>not against the live service</strong>.</span></div>
+    <div class="ok-line">{{ m.icon('check') }}<span>Apps Script sample that writes such an export. <strong>Not run live.</strong></span></div>
+    <div class="ok-line">{{ m.icon('check') }}<span>Anthropic and Gemini behind one interface. Tested with fakes, <strong>no real call made</strong>.</span></div>
+    <div class="ok-line">{{ m.icon('check') }}<span>MCP server with read-only tools, tested over its protocol.</span></div></div>
+  <div class="card"><h2>Limits</h2>
+    <div class="ok-line no">{{ m.icon('alert') }}<span>English texts only. Scans, PDF, images and attachments are not read.</span></div>
+    <div class="ok-line no">{{ m.icon('alert') }}<span>Rules understand amounts, dates, lengths, shares, counts, people, status, exclusivity and territory, in the wording they have met. A model reads more, and code believes of it only what it can check.</span></div>
+    <div class="ok-line no">{{ m.icon('alert') }}<span>Rules alone are second class: on an independent blind test version 0.1 found 51 of 123 faults with 143 false alarms, version 0.2 found 41 with 25 and asked 164 questions. Version 0.3 with a model found 70 with 37 false alarms and 233 questions; on a second blind set of 131 faults it found 81 with 26. See <a href="/quality">Quality</a>.</span></div>
+    <div class="ok-line no">{{ m.icon('alert') }}<span>No user accounts: put it behind your sign-in.</span></div></div>
+</div>
+{% if user.may_read('confidential') %}<section><h2>Possibly confidential <span class="muted num">{{ doubt | length }}</span></h2><p class="sub">Kept back until a person says otherwise. A change of the file puts it back on this list.</p>
+{% for d in doubt %}<div class="paper"><div class="paper-h">{{ m.icon('alert') }}<a href="/view?path={{ d.path | quoted }}">{{ d.path }}</a></div><div class="paper-h"><span class="wrapany">“{{ d.unsure }}”</span></div>
+{% if user.can_decide %}<form method="post" action="/release" class="paper-h"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="path" value="{{ d.path }}"><label>Why it is not confidential <input name="reason" required maxlength="300"></label><button class="btn">Let it go</button></form>{% endif %}</div>{% else %}<p class="muted">None.</p>{% endfor %}</section>{% endif %}
+<section><h2>This workspace</h2><div class="card mt"><dl class="facts"><dt>Sources by kind</dt><dd>{% for k, n in kinds | dictsort %}{{ KIND.get(k, k) }} {{ n }}{{ ', ' if not loop.last }}{% endfor %}</dd><dt>Last full check</dt><dd>{{ s.ms }} ms</dd><dt>Log</dt><dd>{{ 'verifies' if v.ok else 'does not verify' }}</dd><dt>Files not read</dt><dd>{{ unreadable | length }}</dd></dl>{% if demo %}<form class="mt" method="post" action="/reset"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn">Throw my private copy away</button></form>{% endif %}</div></section>
+{% endblock %}

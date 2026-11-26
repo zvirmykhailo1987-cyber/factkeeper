@@ -1,0 +1,41 @@
+{# Shared pieces of the design system (docs/DESIGN.md). #}
+{% macro icon(name, cls='') -%}
+<svg class="i {{ cls }}" aria-hidden="true" focusable="false"><use href="/static/icons.svg#{{ name }}"></use></svg>
+{%- endmacro %}
+
+{% macro cls(c) -%}
+<span class="chip {{ c }}">{{ icon(CLASS_ICON[c]) }}{{ CLASS_NAME[c].split(':')[0] }}</span>
+{%- endmacro %}
+
+{% macro access(level) -%}
+{%- if level == 'confidential' -%}<span class="tag lock">{{ icon('lock') }}confidential</span>{%- elif level == 'public' -%}<span class="tag">public</span>{%- endif -%}
+{%- endmacro %}
+
+{% macro segs(list) -%}
+{%- for s in list -%}{%- if s.cls == 'lab' -%}<span class="lab">{{ s.text }}</span>{%- elif s.cls -%}<mark class="{{ s.cls }}"{% if s.tip %} title="{{ s.tip }}"{% endif %}>{% if s.href %}<a href="{{ s.href }}">{{ s.text }}</a>{% else %}{{ s.text }}{% endif %}</mark>{%- else -%}{{ s.text }}{%- endif -%}{%- endfor -%}
+{%- endmacro %}
+
+{% macro lines(rows) -%}
+<div class="lines">{% for l in rows %}<div class="ln{{ ' hit' if l.hit }}"><span class="no">{{ l.n }}</span><span class="tx">{{ segs(l.segs) }}</span></div>{% endfor %}</div>
+{%- endmacro %}
+
+{% macro diff(rows) -%}
+<div class="diff" role="group" aria-label="Change">{% for k, t in rows %}<div class="{{ {'-': 'd', '+': 'a', '@': 'h'}.get(k, '') }}"><i>{{ '' if k in ' @' else ('−' if k == '-' else '+') }}</i><span>{{ '⋯' if k == '@' else t }}</span></div>{% endfor %}</div>
+{%- endmacro %}
+
+{% macro meter(value, total) -%}
+{%- set w = (100 * value / total) if total else 0 -%}
+<span class="meter"><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect class="bg" x="0" y="0" width="100" height="8" rx="4"/><rect class="fg" x="0" y="0" width="{{ '%.2f' % w }}" height="8" rx="4"/></svg></span>
+{%- endmacro %}
+
+{% macro empty(text, ic='check', href='/', action='Back to the overview') -%}
+<div class="empty" data-state="empty">{{ icon(ic) }}<p>{{ text }}</p><p class="more"><a class="btn" href="{{ href }}">{{ action }}</a></p></div>
+{%- endmacro %}
+
+{% macro at(path, line) -%}
+<a href="/view?path={{ path | quoted }}&amp;line={{ line }}#L{{ line }}">{{ path }}:{{ line }}</a>
+{%- endmacro %}
+
+{% macro pager(qs, page_n, pages, total, what) -%}
+<div class="table-foot"><span>{{ total | num }} {{ what }}</span>{% if pages > 1 %}<span class="pager">{% if page_n > 1 %}<a href="{{ qs(page_n=page_n - 1) }}">Previous</a>{% else %}<span>Previous</span>{% endif %}<span>{{ page_n }} of {{ pages }}</span>{% if page_n < pages %}<a href="{{ qs(page_n=page_n + 1) }}">Next</a>{% else %}<span>Next</span>{% endif %}</span>{% endif %}</div>
+{%- endmacro %}

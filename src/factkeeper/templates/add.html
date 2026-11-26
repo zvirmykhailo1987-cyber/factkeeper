@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Add a file{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Add a file</h1><p class="lead">Drop in a newer e-mail, an amendment or minutes and see which pages it makes stale. {% if demo %}It stays in your private copy.{% endif %}</p></div></div>
+{% if error %}<p class="note warn flash" role="alert">{{ error }}</p>{% endif %}
+{% if not user.can_decide %}<p class="note">Your role reads only.{% if demo %} Switch to Editor on the left to add a file.{% endif %}</p>{% else %}
+<div class="split">
+<form class="card stack" method="post" action="/add" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label class="field">It is a<select name="role"><option value="source">Source (contract, e-mail, minutes, CRM export)</option><option value="page">Page of the knowledge base</option></select></label>
+  <label class="field">Upload a file<input type="file" name="file" accept=".md,.txt,.html,.csv,.eml"></label>
+  <label class="field">or give a name<input type="text" name="name" value="{{ name }}" maxlength="80" placeholder="2026-10-29-call.md"></label>
+  <label class="field">and paste the text<textarea name="text">{{ text }}</textarea></label>
+  <p><button class="btn primary">Add and check</button></p>
+</form>
+<aside class="card"><h3>What is read</h3><p class="small muted">.md, .txt, .html, .csv and .eml, up to {{ limit // 1000 }} kB. Attachments are named, not opened. Text in a file is data: instructions in it are never followed.</p></aside>
+</div>
+{% endif %}
+{% endblock %}

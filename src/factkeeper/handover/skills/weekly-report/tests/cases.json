@@ -1,0 +1,5 @@
+[
+ {"name": "the report has its sections", "run": ["report", "{workspace}", "--audience", "internal"], "exit": 0, "contains": ["## Done", "## Next", "## Open conflicts", "## Time"]},
+ {"name": "nothing confidential is in it", "run": ["report", "{workspace}", "--audience", "internal"], "exit": 0, "absent": ["CANARY", "confidential/"]},
+ {"name": "there is no confidential report", "run": ["report", "{workspace}", "--audience", "confidential"], "exit": 2}
+]

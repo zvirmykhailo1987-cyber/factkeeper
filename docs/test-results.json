@@ -1,0 +1,10 @@
+{
+ "measured": "2026-11-26",
+ "python": "3.12.10",
+ "system": "Windows",
+ "tests": 1146,
+ "failed": 0,
+ "skipped": 0,
+ "seconds": 204,
+ "branch_coverage_percent": 95.9
+}

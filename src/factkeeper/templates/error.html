@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}{{ code }}{% endblock %}
+{% block content %}
+<div class="empty-page card raised"><div class="empty" data-state="error">{{ m.icon('lock' if code == 403 else 'clock' if code == 429 else 'alert') }}<h1>{{ {403: 'Not allowed', 404: 'Not here', 409: 'Not written', 413: 'Too large', 429: 'Slow down'}.get(code, 'That did not work') }}</h1><p class="more">{{ message }}</p><p class="more"><a class="btn" href="/">Back to the overview</a></p></div></div>
+{% endblock %}

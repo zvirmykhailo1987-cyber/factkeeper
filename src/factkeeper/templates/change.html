@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Change {{ j.id }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow"><a href="/log">Log</a><span class="chip {{ 'ok' if j.state == 'done' }}">{{ {'done': 'In the page', 'reverted': 'Taken back', 'aborted': 'Never written', 'conflict': 'Needs a person', 'pending': 'Being written'}[j.state] }}</span></div><h1>{{ j.data.finding.title if j.data.finding else 'A change taken back' }}</h1><p class="lead">{{ j.actor }}, {{ j['at'] | when }} UTC · <a href="/view?path={{ j.path | quoted }}">{{ j.path }}</a></p></div></div>
+<div class="split"><div class="card"><h2>Exactly what changed</h2><div class="mt">{{ m.diff(diff) }}</div>{% if j.data.quotes %}<p class="small muted mt">From {{ j.data.quotes | join(', ') }}</p>{% endif %}</div>
+<aside><div class="card"><h3>Take it back</h3>
+{% if j.state == 'done' and j.data.kind == 'accept' and user.can_decide %}<p class="small muted">The passage goes back to what it was. If somebody edited it since, the tool refuses.</p><form class="mt stack" method="post" action="/changes/{{ j.id }}/revert"><input type="hidden" name="csrf" value="{{ csrf }}"><label class="field">Why<input type="text" name="reason" maxlength="500" required></label><button class="btn">Take it back</button></form>
+{% elif j.data.kind == 'revert' or j.state == 'reverted' %}<p class="small muted">This change is no longer in the page.</p>{% elif not user.can_decide %}<p class="small muted">Your role reads only.</p>{% else %}<p class="small muted">It was never written to the page.</p>{% endif %}</div></aside></div>
+{% endblock %}

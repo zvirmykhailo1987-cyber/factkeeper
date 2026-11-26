@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Questions{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Questions</h1><p class="lead">Where rules, or a model and the code that checks it, are not sure, they ask instead of accusing. A person answers by correcting the page or adding a source.</p></div></div>
+{% set NAME = {'disputed': 'The sources do not settle it', 'reading': 'A model read it, code could not confirm it', 'unclear': 'The text is not clear', 'no_source': 'No source found'} %}
+{% macro group(x) %}<div class="paper">
+  <div class="paper-h">{{ m.icon('ask') }}<strong class="wrapany">{{ x.g.title }}</strong><span class="r">{{ NAME.get(x.g.topic, x.g.topic) }}</span></div>
+  {% if x.g.why %}<div class="paper-h small muted"><span>{{ x.g.why | join(', ') }}</span></div>{% endif %}
+  {% for r in x.rows %}
+  <div class="paper-h"><a href="/view?path={{ r.q.page | quoted }}&amp;line={{ r.q.line }}#L{{ r.q.line }}">{{ r.q.page }}:{{ r.q.line }}</a><span class="r">{{ name_of(r.q.attr) if r.q.attr else '' }}</span></div>
+  {{ m.lines(r.lines) }}
+  <div class="paper-h"><span>{{ r.q.why[:1] | upper }}{{ r.q.why[1:] }}.</span></div>
+  {% for e in r.ev %}<div class="paper-h"><span class="tag">{{ e.relation }}</span>{{ m.at(e.doc, e.line) }}<span class="wrapany">“{{ e.quote | truncate(160) }}”</span></div>{% endfor %}
+  {% endfor %}
+  {% if x.more %}<div class="paper-h"><span>And {{ x.more | length }} more: {% for q in x.more %}<a href="/view?path={{ q.page | quoted }}&amp;line={{ q.line }}#L{{ q.line }}">{{ q.page }}:{{ q.line }}</a>{{ ', ' if not loop.last }}{% endfor %}</span></div>{% endif %}
+</div>{% endmacro %}
+{% if first %}
+<section><h2>Look at these first <span class="muted num">{{ first | length }}</span></h2><p class="sub">{{ total }} questions in {{ first | length + rest | length }} groups. A group is one fact, or one page whose statements have no source. Those that quote a source, that cost money or a deadline, or that stand on several pages come first. Nothing is left out.</p>
+{% for x in first %}{{ group(x) }}{% endfor %}</section>
+{% if rest %}<details class="mt"><summary>The other {{ rest | length }} groups</summary>{% for x in rest %}{{ group(x) }}{% endfor %}</details>{% endif %}
+{% else %}{{ m.empty('No open question. Everything that could be read is settled.', 'check', '/findings', 'Open findings') }}{% endif %}
+{% endblock %}

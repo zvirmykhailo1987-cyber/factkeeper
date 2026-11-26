@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Weekly report{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Weekly report</h1><p class="lead">One page, ready to print or send. Nothing confidential is ever in it.</p></div><div class="actions"><a class="btn" href="/report.md?audience={{ audience }}">{{ m.icon('doc') }}Download as text</a></div></div>
+<nav class="tabs" aria-label="Reader">{% for k, label in (('internal', 'For the team'), ('public', 'For anyone')) %}<a href="/report?audience={{ k }}" {% if audience == k %}aria-current="true"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+<article class="card raised report">
+  <h1>{{ r.title }}</h1>
+  <p class="muted">{{ r['from'] | day }} to {{ r.to | day }}</p>
+  <div class="top-line"><span><b>{{ r.numbers.supported }}</b> of {{ r.numbers.claims }} checked statements hold</span><span><b>{{ r.numbers.open }}</b> open findings</span><span><b>{{ r.numbers.questions }}</b> questions</span></div>
+  <h2>Done</h2>
+  {% if r.done or r.reverted or r.added %}<ul>{% for d in r.done %}<li>{{ 'Corrected' if d.status == 'accepted' else 'Rejected' }}: {{ d.title }} <code>{{ d.page }}</code>, {{ d.by }}{% if d.reason %}: {{ d.reason }}{% endif %}</li>{% endfor %}{% for x in r.reverted %}<li>Taken back: <code>{{ x.page }}</code>, {{ x.by }}: {{ x.title }}</li>{% endfor %}{% for x in r.added %}<li>New file: <code>{{ x }}</code></li>{% endfor %}</ul>{% else %}<p class="muted">Nothing was decided this week.</p>{% endif %}
+  <h2>Next</h2>
+  {% if r.next %}<ul>{% for f in r.next %}<li>{{ CLASS_NAME[f.class].split(':')[0] }}: <a href="/findings/{{ f.key }}">{{ f.title }}</a></li>{% endfor %}{% if r.next_more %}<li>and {{ r.next_more }} more</li>{% endif %}</ul>{% else %}<p class="muted">Nothing is open{% if audience == 'public' %} on public pages{% endif %}.</p>{% endif %}
+  <h2>Open conflicts</h2>
+  {% if r.conflicts %}<ul>{% for c in r.conflicts %}<li>{{ c.title }}. <span class="muted">{{ c.why }}</span></li>{% endfor %}{% if r.conflicts_more %}<li>and {{ r.conflicts_more }} more</li>{% endif %}</ul>{% else %}<p class="muted">None.</p>{% endif %}
+  <h2>Dates in the next 45 days</h2>
+  {% if r.due %}<ul>{% for d in r.due %}<li>{{ d.date | day }}: {{ d.what }}, {{ d.entity }}</li>{% endfor %}</ul>{% else %}<p class="muted">None in the sources.</p>{% endif %}
+  <h2>Time</h2>
+  <p>{% if r.time.logged %}{{ '%g' % r.time.saved }} minutes saved, from {{ r.time.logged }} entries people logged themselves ({{ '%g' % r.time.by_hand }} by hand, {{ '%g' % r.time.spent }} with the tool).{% else %}<span class="muted">Nobody logged minutes this week, so no time saved is claimed.</span>{% endif %}</p>
+  <p class="small faint mt-l">Last hash of the log: <code>{{ r.log_head }}</code></p>
+</article>
+{% endblock %}

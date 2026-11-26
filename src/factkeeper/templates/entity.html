@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ e.name }}{% endblock %}
+{% block content %}
+<div class="head"><div><div class="eyebrow"><a href="/entities?kind={{ e.kind }}">{{ {'org': 'Clients', 'deal': 'Deals', 'person': 'People'}[e.kind] }}</a>{% for i in e.ids | sort %}<span>{{ i }}</span>{% endfor %}</div><h1>{{ e.name }}</h1>
+<p class="lead">{% set al = e.aliases | reject('equalto', e.name) | sort %}{% if al %}Also written {{ al | join(', ') }}. {% endif %}{% if e.parent in reg.entities %}For <a href="/entity?id={{ e.parent | quoted }}">{{ reg.entities[e.parent].name }}</a>. {% endif %}{% if e.org in reg.entities %}Works at {{ reg.entities[e.org].name }}. {% endif %}</p></div></div>
+{% if facts %}
+<div class="table-wrap"><table><thead><tr><th>Fact</th><th>Now</th><th>Before</th><th>Where it says so</th></tr></thead><tbody>
+{% for x in facts %}<tr><td class="nowrap">{{ name_of(x.attr) | capitalize }}</td><td><strong>{{ x.now }}</strong>{% if x.f.disputed %}<span class="sub2">the sources disagree</span>{% endif %}</td><td class="muted">{{ x.past | map(attribute='v') | join(', ') or '—' }}</td><td class="main"><span class="quote">“{{ x.f.current.quote | truncate(120) }}”</span><span class="sub2">{{ m.at(x.f.current.doc, x.f.current.line) }}{% if x.f.current.when %}, {{ x.f.current.when | day }}{% endif %}</span></td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}{{ m.empty('No source you may read states a fact about this.', 'db', '/entities', 'Back to the list') }}{% endif %}
+<div class="grid g2 mt-l">
+  <div class="card"><h3>Open findings</h3>{% if open %}<ul class="rows">{% for f in open %}<li><span class="t"><a href="/findings/{{ f.key }}">{{ f.title }}</a></span><span class="side">{{ m.cls(f.cls) }}</span></li>{% endfor %}</ul>{% else %}<p class="small muted">None.</p>{% endif %}</div>
+  <div class="card"><h3>Pages</h3>{% if pages %}<ul class="rows">{% for p in pages %}<li><span class="t"><a href="/view?path={{ p | quoted }}">{{ p }}</a></span></li>{% endfor %}</ul>{% else %}<p class="small muted">No page of its own.</p>{% endif %}</div>
+</div>
+{% endblock %}

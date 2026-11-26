@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Log{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Log</h1><p class="lead">Every decision and every write, in order. Each entry carries the hash of the one before, so a changed or missing entry shows.</p></div></div>
+{% if v.ok %}<p class="note good flash">{{ m.icon('check') }} The chain{% if all_ %} of {{ v.rows }} entries{% endif %} verifies, and the decisions and writes are those it names. Last hash <code>{{ v.head[:16] }}</code>.</p>{% else %}<p class="note warn flash" role="alert">The log does not verify: {{ v.why }}{% if v.bad_row %} (entry {{ v.bad_row }}){% endif %}. Stop accepting changes and compare with a backup.</p>{% endif %}
+{% if rows %}
+<div class="table-wrap"><table><thead><tr><th class="n">No.</th><th>When (UTC)</th><th>Who</th><th>What</th><th></th></tr></thead><tbody>
+{% for r in rows %}<tr><td class="n">{{ r.seq if all_ else total - loop.index0 - (page_n - 1) * 40 }}</td><td class="nowrap">{{ r['at'] | when }}</td><td class="nowrap">{{ r.actor }}</td><td class="main">{{ {'accept': 'Accepted', 'reject': 'Rejected', 'revert': 'Taken back', 'reopen': 'Opened again', 'minutes': 'Minutes logged', 'add': 'File added', 'import': 'File imported', 'release': 'Let go: not confidential', 'recover': 'Recovered'}.get(r.action, r.action) }}: {{ r.data.title or r.data.page or r.subject }}<span class="sub2">{{ r.data.change or r.data.reason or r.data.note or '' }} {{ r.data.sources | join(', ') if r.data.sources }}</span></td><td class="nowrap">{% if r.action in ('accept', 'import') and r.data.journal %}<a href="/changes/{{ r.data.journal }}">{{ 'Change' if live.get(r.data.journal) == 'done' else 'Change (taken back)' }}</a>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+{% macro qs(page_n) %}?page_n={{ page_n }}{% endmacro %}{{ m.pager(qs, page_n, pages, total, 'entries') }}
+{% else %}{{ m.empty('Nothing has been decided yet. The first decision starts the chain.', 'timeline', '/findings', 'Review findings') }}{% endif %}
+{% endblock %}

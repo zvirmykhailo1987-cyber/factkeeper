@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Findings{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Findings</h1><p class="lead">{{ CLASS_HELP[cls] if cls else 'Where a page and its sources part ways. Open one to read both side by side.' }}</p></div></div>
+<nav class="tabs" aria-label="Status">
+  {% for k, label in (('open', 'Open'), ('accepted', 'Accepted'), ('rejected', 'Rejected')) %}<a href="/findings?status={{ k }}" {% if which == k %}aria-current="true"{% endif %}>{{ label }}<b>{{ tally[k] }}</b></a>{% endfor %}
+</nav>
+<form class="filters" method="get" action="/findings">
+  {% if which != 'open' %}<input type="hidden" name="status" value="{{ which }}">{% endif %}
+  <label class="field grow">Search in title, page and sentence<input type="search" name="q" value="{{ q }}" maxlength="100"></label>
+  <label class="field">Class<select name="cls"><option value="">All classes</option>{% for c, n in CLASS_NAME.items() %}<option value="{{ c }}" {% if c == cls %}selected{% endif %}>{{ n.split(':')[0] }}{% if which == 'open' %} ({{ counts[c] }}){% endif %}</option>{% endfor %}</select></label>
+  <button class="btn">Show</button>
+</form>
+{% if rows or decided %}
+<div class="card">
+<ul class="rows">
+  {% for f in rows %}
+  <li><span class="t"><a href="/findings/{{ f.key }}">{{ f.title }}</a></span><span class="d">{{ m.at(f.page, f.line) }}{% if f.quote and f.cls not in ('missing_field', 'orphan', 'duplicate_entity') %} · “{{ f.quote | truncate(110) }}”{% endif %} {{ m.access(f.access) }}</span><span class="side">{{ m.cls(f.cls) }}</span></li>
+  {% endfor %}
+  {% for x in decided %}
+  <li><span class="t"><a href="/findings/{{ x.key }}">{{ x.finding.title }}</a></span><span class="d">{{ x.actor }}, {{ x['at'] | when }}{% if x.reason %} · {{ x.reason }}{% endif %} · <code>{{ x.finding.page }}</code></span><span class="side">{{ m.cls(x.finding.class) }}</span></li>
+  {% endfor %}
+</ul>
+</div>
+{{ m.pager(qs, page_n, pages, total, 'findings') }}
+{% elif q or cls %}{{ m.empty('No finding matches this filter.', 'search', '/findings?status=' ~ which, 'Clear the filter') }}
+{% elif which == 'open' %}{{ m.empty('No open finding. Every checked statement holds.', 'check', '/add', 'Add a newer source') }}
+{% else %}{{ m.empty('Nothing has been ' ~ which ~ ' yet.', 'tasks', '/findings', 'Open findings') }}{% endif %}
+{% endblock %}

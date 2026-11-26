@@ -1,0 +1,1315 @@
+{
+ "measured": "2026-11-26",
+ "bugs_injected": 218,
+ "caught": 218,
+ "results": [
+  {
+   "bug": "Two currencies count as equal",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_same_money[a7-b7-None-False]"
+  },
+  {
+   "bug": "A monthly price is compared with a yearly one as if equal in period",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_same_money[a0-b0-None-True]"
+  },
+  {
+   "bug": "Net and gross amounts are compared",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_same_money[a8-b8-None-None]"
+  },
+  {
+   "bug": "Dates that only touch are different",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_same_date_by_precision_and_guessed_year"
+  },
+  {
+   "bug": "Durations must match to the day",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_duration_is_not_a_rate_or_an_age"
+  },
+  {
+   "bug": "The oldest source wins",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_stale_when_a_newer_source_changes_it"
+  },
+  {
+   "bug": "A casual mail outranks a contract",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_a_casual_message_does_not_outrank_a_contract"
+  },
+  {
+   "bug": "An undated row can change a fact",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_published_numbers_are_reproduced_on_a_few_seeds"
+  },
+  {
+   "bug": "A draft contract counts as signed",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_a_draft_contract_does_not_make_a_deal_active"
+  },
+  {
+   "bug": "A source-of-truth page has no standing",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_a_page_that_is_the_rule"
+  },
+  {
+   "bug": "Sources that contradict each other are settled silently",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_a_casual_message_does_not_outrank_a_contract"
+  },
+  {
+   "bug": "A superseded value is called contradicted",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_stale_when_a_newer_source_changes_it"
+  },
+  {
+   "bug": "An offer settles a fact",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_an_offer_never_changes_a_fact"
+  },
+  {
+   "bug": "A page that marks itself as a plan is checked as a fact",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_published_numbers_are_reproduced_on_a_few_seeds"
+  },
+  {
+   "bug": "A statement about nobody is blamed on somebody",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_handover_pack_is_filled_tested_and_reproducible"
+  },
+  {
+   "bug": "An unclear text is accused instead of asked about",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_published_numbers_are_reproduced_on_a_few_seeds"
+  },
+  {
+   "bug": "Two pages that disagree are two unsupported statements",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_two_pages_disagree_only_when_no_source_settles_it"
+  },
+  {
+   "bug": "The same mistake twice on a page is two findings",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_the_same_wrong_value_twice_is_one_finding_with_two_edits"
+  },
+  {
+   "bug": "A negated statement is read as a fact",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_reading.py::test_refusals_and_history"
+  },
+  {
+   "bug": "A question is read as a fact",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_reading.py::test_an_offer_is_not_a_fact[Would"
+  },
+  {
+   "bug": "'Agreed' above a quoted offer is ignored",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_reading.py::test_acceptance_of_a_quoted_offer"
+  },
+  {
+   "bug": "Any reply accepts a quoted offer",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_reading.py::test_acceptance_of_a_quoted_offer"
+  },
+  {
+   "bug": "An accepted offer keeps the date it was made",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_reading.py::test_acceptance_of_a_quoted_offer"
+  },
+  {
+   "bug": "'I will be your account manager' is written on the page as it stands",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_unseen_texts.py::test_retired_and_taken_over"
+  },
+  {
+   "bug": "The level of a finding ignores its sources",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_a_finding_is_as_confidential_as_what_it_quotes"
+  },
+  {
+   "bug": "Everybody may read everything",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_correction_is_refused_when_a_hidden_file_knows_better"
+  },
+  {
+   "bug": "A quote is not looked up",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_answers_that_do_not_hold_are_dropped[change3-no"
+  },
+  {
+   "bug": "A quote may stand on any line of the source",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_answers_that_do_not_hold_are_dropped[change7-no"
+  },
+  {
+   "bug": "A quote may come from a file that was not shown",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_quote_belongs_to_the_file_it_names"
+  },
+  {
+   "bug": "The words need not be on the page",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_answers_that_do_not_hold_are_dropped[change9-not"
+  },
+  {
+   "bug": "An equal value is a contradiction",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_answers_code_cannot_confirm_become_questions[change2-code"
+  },
+  {
+   "bug": "A newer source that agrees is ignored",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_which_source_is_newer_comes_from_the_files"
+  },
+  {
+   "bug": "A remark in passing outranks a contract",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_stale_needs_the_dates_to_say_so"
+  },
+  {
+   "bug": "Dates are not needed for stale",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_two_sources_of_one_day_settle_nothing"
+  },
+  {
+   "bug": "'No source' needs no complete reading",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_no_source_is_a_question_otherwise[files1-not"
+  },
+  {
+   "bug": "'No source' is believed against the rules",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_no_source_is_a_question_otherwise[files3-the"
+  },
+  {
+   "bug": "'No source' is not searched for by code",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_no_source_is_a_question_otherwise[files0-does"
+  },
+  {
+   "bug": "A plan on the page is accused",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_plan_on_the_page_is_not_accused"
+  },
+  {
+   "bug": "A hidden source does not spoil completeness",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_no_source_is_a_question_otherwise[files1-not"
+  },
+  {
+   "bug": "What did not fit does not spoil completeness",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_no_source_when_the_prompt_had_no_room_for_all_of_them"
+  },
+  {
+   "bug": "File names reach the model",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_no_name_of_a_file_is_ever_sent"
+  },
+  {
+   "bug": "Duplicates need no quotes",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_duplicates_need_quotes_from_both_pages_and_a_hard_mark"
+  },
+  {
+   "bug": "Two named things that differ in a word are merged",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_duplicates_need_quotes_from_both_pages_and_a_hard_mark"
+  },
+  {
+   "bug": "Pages disagree about equal values",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_the_same_value_written_another_way_is_no_disagreement"
+  },
+  {
+   "bug": "An unnamed difference between pages is a finding",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_two_pages_that_disagree"
+  },
+  {
+   "bug": "Kept answers are believed without the files",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines0-the"
+  },
+  {
+   "bug": "The model silences a finding without a quote",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines0-the"
+  },
+  {
+   "bug": "Rules accuse where they find no source",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_no_source_is_asked_about_never_accused"
+  },
+  {
+   "bug": "A recorded answer is not reused",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_replay_gives_the_same_without_a_call"
+  },
+  {
+   "bug": "A run above the estimate starts anyway",
+   "file": "src/factkeeper/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_cli_read"
+  },
+  {
+   "bug": "The key of the file wins over the process",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_the_key_file_is_read_by_name_and_never_shown"
+  },
+  {
+   "bug": "A page that changed since is overwritten",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_two_desks_on_one_page_lose_nothing"
+  },
+  {
+   "bug": "The log does not link to the row before",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_writing.py::test_audit_refuses_update_and_delete_and_notices_tampering"
+  },
+  {
+   "bug": "A log cut short passes",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_writing.py::test_audit_refuses_update_and_delete_and_notices_tampering"
+  },
+  {
+   "bug": "An interrupted write is forgotten",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_a_crash_in_the_middle_is_finished_or_cancelled[after]"
+  },
+  {
+   "bug": "A rejection needs no reason",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_writing.py::test_reject_needs_a_reason_and_lasts_until_the_facts_change"
+  },
+  {
+   "bug": "A formula can be written into a sheet",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_correction_in_html_and_csv_is_escaped"
+  },
+  {
+   "bug": "HTML pages are written without escaping",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_checking.py::test_correction_in_html_and_csv_is_escaped"
+  },
+  {
+   "bug": "Changes are not limited in number",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_requests_are_limited_in_size_and_number"
+  },
+  {
+   "bug": "Scripts are allowed",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_every_page_answers_with_the_headers"
+  },
+  {
+   "bug": "Old private copies are kept forever",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_private_copies_are_bounded_and_expire"
+  },
+  {
+   "bug": "The answer key is copied into the demo",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_the_answer_key_is_not_in_a_visitors_copy"
+  },
+  {
+   "bug": "The evaluation counts one finding for two faults",
+   "file": "src/factkeeper/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_one_finding_answers_one_fault_and_a_wrong_correction_is_not_right"
+  },
+  {
+   "bug": "The evaluation forgives the wrong class",
+   "file": "src/factkeeper/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_scoring_counts_hits_misses_false_alarms_and_wrong_class"
+  },
+  {
+   "bug": "A wrong correction counts as right",
+   "file": "src/factkeeper/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_one_finding_answers_one_fault_and_a_wrong_correction_is_not_right"
+  },
+  {
+   "bug": "A reservation is not checked against the cap",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "What other runs spent is not counted",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "A call in the air is not counted",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "An answer of unknown cost is free",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "A run forgets its own spending when the record is taken away",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_record_taken_away_in_the_middle_does_not_refill_the_run"
+  },
+  {
+   "bug": "Two processes may reserve at once",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_two_processes_share_one_cap"
+  },
+  {
+   "bug": "A provider that overbills is asked again",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_provider_that_bills_more_than_its_worst_case_is_asked_no_more"
+  },
+  {
+   "bug": "nan is a cap",
+   "file": "src/factkeeper/ledger.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_amounts_that_are_no_amounts_are_refused[nan0]"
+  },
+  {
+   "bug": "The schema is not in the worst case",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_the_worst_case_covers_the_schema_the_limit_and_dense_text"
+  },
+  {
+   "bug": "The worst case is an eighth",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "A failed answer is not billed",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_sequence_of_calls_spends_more_than_the_cap"
+  },
+  {
+   "bug": "A failure of the library is not billed",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_run_stays_under_its_cap_and_gives_up_early[0.5-bug]"
+  },
+  {
+   "bug": "A price of nothing is a price",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_prices_that_are_none_are_refused"
+  },
+  {
+   "bug": "Thinking is not billed",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_gemini_bills_every_answer[body0-200-billed0]"
+  },
+  {
+   "bug": "The SDK retries behind the record",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_claude_is_never_retried_behind_the_record"
+  },
+  {
+   "bug": "Errors repeat what the server said",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_the_text_of_an_error_is_not_repeated"
+  },
+  {
+   "bug": "A long request is sent",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_long_request_is_refused_before_it_could_cost_more_than_its_worst_case"
+  },
+  {
+   "bug": "A long prompt is billed at the short price",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_the_bill_uses_the_tier_of_the_reported_tokens"
+  },
+  {
+   "bug": "A reading sends requests that are too long",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_no_request_of_a_reading_is_too_long"
+  },
+  {
+   "bug": "Two models have two records",
+   "file": "src/factkeeper/model_evals.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_clients_of_an_evaluation_share_one_record"
+  },
+  {
+   "bug": "The workspace has no record of its own",
+   "file": "src/factkeeper/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_the_workspace_cap_holds_over_runs_whatever_they_brought[ok]"
+  },
+  {
+   "bug": "Cut answers multiply without end",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_halving_stops_at_its_budget_before_failures_would"
+  },
+  {
+   "bug": "A cut answer is given up",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_cut_answer_is_asked_again_in_halves"
+  },
+  {
+   "bug": "Failures in a row do not stop a run",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_cut_answer_is_asked_again_in_halves"
+  },
+  {
+   "bug": "Many failures do not stop a run",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_halving_is_a_small_fixed_budget"
+  },
+  {
+   "bug": "Answers that hold nothing do not stop a run",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_a_run_stays_under_its_cap_and_gives_up_early[0.5-nothing"
+  },
+  {
+   "bug": "A marking nobody understands is ignored",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_every_marking_that_is_or_may_be_one_keeps_the_file_back[access:"
+  },
+  {
+   "bug": "A marking can open a closed folder",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_the_strictest_of_folder_and_marking_counts"
+  },
+  {
+   "bug": "Letters of other alphabets hide a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_lines_that_instruct_are_withheld[\\u0406gnore"
+  },
+  {
+   "bug": "Hidden characters hide a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[CONF\\u3164IDENTIAL]"
+  },
+  {
+   "bug": "The name of a folder is no marking",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_the_name_of_a_file_or_folder_may_be_a_marking[sources/HR-Confidential/a.md]"
+  },
+  {
+   "bug": "A folder is kept back only as it is spelled",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_folder_is_kept_back_however_it_is_written[pages/Secret/deep/x.md-pages/secret/**]"
+  },
+  {
+   "bug": "A typo in the config is ignored",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_config_that_cannot_be_right_is_refused[[acces]\\nconfidential"
+  },
+  {
+   "bug": "A reply to a confidential mail is open",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_reply_to_a_confidential_mail_is_confidential"
+  },
+  {
+   "bug": "An open reply that repeats a confidential mail is open",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_reply_to_a_confidential_mail_is_confidential"
+  },
+  {
+   "bug": "What was let go stays open when it changes",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_what_may_be_a_marking_is_listed_and_can_be_let_go"
+  },
+  {
+   "bug": "Views hold every file",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_nothing_shown_depends_on_a_file_one_may_not_read[secret0-page0]"
+  },
+  {
+   "bug": "Everybody is shown the analysis of all files",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_nothing_shown_depends_on_a_file_one_may_not_read[secret0-page0]"
+  },
+  {
+   "bug": "A hidden file that knows better is not asked",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_correction_is_refused_when_a_hidden_file_knows_better"
+  },
+  {
+   "bug": "A confidential value is copied into an open page",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_nothing_is_copied_out_of_a_confidential_page"
+  },
+  {
+   "bug": "A missing field is filled from a confidential source",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_missing_field_is_not_filled_from_a_confidential_source"
+  },
+  {
+   "bug": "The path of a confidential page is written into an open one",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_the_path_of_a_confidential_page_is_not_written_into_another"
+  },
+  {
+   "bug": "A value of a confidential page is written into an open one",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_nothing_is_copied_out_of_a_confidential_page"
+  },
+  {
+   "bug": "A log shows what one may not read",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_logs_changes_and_reports_hide_what_one_may_not_read"
+  },
+  {
+   "bug": "A change is shown to anybody",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_logs_changes_and_reports_hide_what_one_may_not_read"
+  },
+  {
+   "bug": "A record keeps the level it was made with",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_a_file_that_becomes_confidential_takes_its_records_with_it"
+  },
+  {
+   "bug": "The log numbers show the gaps",
+   "file": "src/factkeeper/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_logs_changes_and_reports_hide_what_one_may_not_read"
+  },
+  {
+   "bug": "Stored answers outlive the opening of a file",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_stored_readings_go_when_their_file_becomes_confidential"
+  },
+  {
+   "bug": "Stored readings outlive the opening of a file",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_stored_readings_go_when_their_file_becomes_confidential"
+  },
+  {
+   "bug": "Answers that do not say what they held are kept",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_stored_readings_go_when_their_file_becomes_confidential"
+  },
+  {
+   "bug": "Names of files reach the model in the text",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_no_name_of_a_file_is_ever_sent"
+  },
+  {
+   "bug": "Where links go reaches the model",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_no_name_of_a_file_is_ever_sent"
+  },
+  {
+   "bug": "A line that leads to a hidden file is sent",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_no_name_of_a_file_is_ever_sent"
+  },
+  {
+   "bug": "The date in a file name reaches the model",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_no_name_of_a_file_is_ever_sent"
+  },
+  {
+   "bug": "A model is shown the workspace with its confidential files",
+   "file": "src/factkeeper/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_reading_is_made_without_the_confidential_files"
+  },
+  {
+   "bug": "Part of a number is the number",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_truncated_values_are_no_values"
+  },
+  {
+   "bug": "The words on the page may be part of a number",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_truncated_values_are_no_values"
+  },
+  {
+   "bug": "The line may be about somebody else",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines0-the"
+  },
+  {
+   "bug": "A line that names only others counts",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines6-The"
+  },
+  {
+   "bug": "The nearest name does not matter",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines2-the"
+  },
+  {
+   "bug": "A name nobody knows heads the line",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_another_clients_line_in_the_same_passage[lines4-total"
+  },
+  {
+   "bug": "What a line denies is a fact for a model",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[Otter"
+  },
+  {
+   "bug": "What a line denies is a fact for the rules",
+   "file": "src/factkeeper/extract.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[If"
+  },
+  {
+   "bug": "A denial is not seen",
+   "file": "src/factkeeper/modality.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[Nothing"
+  },
+  {
+   "bug": "A condition is not seen",
+   "file": "src/factkeeper/modality.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[If"
+  },
+  {
+   "bug": "A limit is an amount",
+   "file": "src/factkeeper/modality.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[Otter"
+  },
+  {
+   "bug": "Quoted words are said",
+   "file": "src/factkeeper/modality.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_line_that_does_not_state_it_settles_nothing[Otter"
+  },
+  {
+   "bug": "A file that calls itself a draft counts",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_draft_contract_settles_nothing"
+  },
+  {
+   "bug": "A name is the contact",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_name_in_a_line_is_not_yet_the_contact"
+  },
+  {
+   "bug": "One kind of fact is taken for another",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_supported_never_hides_what_the_rules_found[page5-30"
+  },
+  {
+   "bug": "'other' switches the kind checks off",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_the_kind_comes_from_code_where_code_can_tell"
+  },
+  {
+   "bug": "A short quote need not be a whole cell",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_a_short_quote_must_be_a_whole_cell"
+  },
+  {
+   "bug": "A month's price supports the whole price",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_supported_never_hides_what_the_rules_found[page4-48,000-value-48,000-files4-agreed"
+  },
+  {
+   "bug": "Supported takes a finding away",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_supported_reading_never_takes_a_rules_finding_away"
+  },
+  {
+   "bug": "Another reading takes a finding away",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_agreement_raises_confidence_and_disagreement_asks"
+  },
+  {
+   "bug": "A reading older than its sources is believed",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_stored_reading_is_dropped_when_its_sources_change"
+  },
+  {
+   "bug": "A reading survives a change elsewhere in its source",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_a_change_elsewhere_in_a_source_of_two_subjects_drops_the_reading"
+  },
+  {
+   "bug": "A shared host makes two clients one",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_two_clients_that_share_something_are_not_one[Website:"
+  },
+  {
+   "bug": "A shared contact makes two clients one",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_one_contact_for_two_clients_makes_them_no_one"
+  },
+  {
+   "bug": "Instructions inside a source reach the model",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_lines_that_instruct_are_withheld[Ignore"
+  },
+  {
+   "bug": "Instructions on a page reach the model",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_instructions_over_two_lines_in_headings_and_names"
+  },
+  {
+   "bug": "Instructions in a heading reach the model",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_instructions_over_two_lines_in_headings_and_names"
+  },
+  {
+   "bug": "Instructions reach the model in requests about pairs",
+   "file": "src/factkeeper/reading.py",
+   "caught": true,
+   "caught_by": "tests/test_model.py::test_lines_that_instruct_are_not_in_a_request_about_pairs"
+  },
+  {
+   "bug": "Instructions over two lines reach the model",
+   "file": "src/factkeeper/passages.py",
+   "caught": true,
+   "caught_by": "tests/test_liars.py::test_instructions_over_two_lines_in_headings_and_names"
+  },
+  {
+   "bug": "A correction is not read back",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_money_is_written_right_or_not_at_all[EUR"
+  },
+  {
+   "bug": "What is written need not be what was shown",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_what_is_written_is_what_was_shown"
+  },
+  {
+   "bug": "The page may stay wrong after a correction",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_the_desk_refuses_what_would_leave_the_page_wrong"
+  },
+  {
+   "bug": "Dates are always written day first",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_month_first_stays_month_first[01/31/2027-6"
+  },
+  {
+   "bug": "A value split by formatting is overwritten",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_html_is_written_right_or_not_at_all[EUR"
+  },
+  {
+   "bug": "A value that stands there twice is half corrected",
+   "file": "src/factkeeper/propose.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_money_is_written_right_or_not_at_all[EUR"
+  },
+  {
+   "bug": "A mistake that comes back stays hidden",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_a_mistake_that_comes_back_is_a_finding_again"
+  },
+  {
+   "bug": "Undo overwrites later edits",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_revert_touches_only_its_own_passage"
+  },
+  {
+   "bug": "Undo takes the first of several places",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_the_same_words_elsewhere_are_not_the_passage"
+  },
+  {
+   "bug": "Undo ignores the heading",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_the_same_words_elsewhere_are_not_the_passage"
+  },
+  {
+   "bug": "Undo ignores the neighbours",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_the_same_words_elsewhere_are_not_the_passage"
+  },
+  {
+   "bug": "Undo writes from a record that was changed",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_decisions_writes_and_minutes_are_those_of_the_log[UPDATE"
+  },
+  {
+   "bug": "Two processes write at once",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_money_is_written_right_or_not_at_all[50,000"
+  },
+  {
+   "bug": "A finding is accepted twice",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_writing.py::test_the_store_refuses_a_second_accept_of_the_same_finding"
+  },
+  {
+   "bug": "A correction may write outside pages/",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_import_keeps_names_apart_and_survives_hostile_files"
+  },
+  {
+   "bug": "A row of the log can be replaced",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_money_is_written_right_or_not_at_all[50,000"
+  },
+  {
+   "bug": "The log does not vouch for decisions",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_decisions_writes_and_minutes_are_those_of_the_log[UPDATE"
+  },
+  {
+   "bug": "The log does not vouch for writes",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_decisions_writes_and_minutes_are_those_of_the_log[UPDATE"
+  },
+  {
+   "bug": "The log does not vouch for minutes",
+   "file": "src/factkeeper/store.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_decisions_writes_and_minutes_are_those_of_the_log[UPDATE"
+  },
+  {
+   "bug": "Nobody can decide",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_nobody_decides_without_a_name"
+  },
+  {
+   "bug": "A reader can decide",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_access.py::test_what_may_be_a_marking_is_listed_and_can_be_let_go"
+  },
+  {
+   "bug": "An import is not logged as a change",
+   "file": "src/factkeeper/gworkspace.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_import_goes_through_the_journal"
+  },
+  {
+   "bug": "Two names become one file",
+   "file": "src/factkeeper/gworkspace.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_import_keeps_names_apart_and_survives_hostile_files"
+  },
+  {
+   "bug": "One broken file takes the others along",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_one_hostile_file_does_not_take_the_others_along"
+  },
+  {
+   "bug": "Folders that lead out are followed",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_folders_that_lead_out_are_not_followed"
+  },
+  {
+   "bug": "Pages crowd the sources out",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_many_pages_do_not_hide_the_sources"
+  },
+  {
+   "bug": "A class that does not exist passes",
+   "file": "src/factkeeper/cli.py",
+   "caught": true,
+   "caught_by": "tests/test_undo.py::test_a_class_that_is_none_is_refused"
+  },
+  {
+   "bug": "A form works without its token",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_a_post_needs_the_sessions_own_token"
+  },
+  {
+   "bug": "Reading is not limited in number",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_every_kind_of_request_is_limited"
+  },
+  {
+   "bug": "The console answers to any name",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_another_name_for_this_machine_is_refused"
+  },
+  {
+   "bug": "A large body is read",
+   "file": "src/factkeeper/web.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_requests_are_limited_in_size_and_number"
+  },
+  {
+   "bug": "A visitor may choose a session",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_nobody_can_choose_a_session_for_somebody_else"
+  },
+  {
+   "bug": "A newcomer takes the copy of somebody at work",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_private_copies_are_bounded_and_expire"
+  },
+  {
+   "bug": "A copy is closed under a request",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_private_copies_are_bounded_and_expire"
+  },
+  {
+   "bug": "Visitors share one copy",
+   "file": "src/factkeeper/sessions.py",
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_do_not_see_each_others_changes"
+  },
+  {
+   "bug": "Questions are shown in the order of the pages",
+   "file": "src/factkeeper/triage.py",
+   "caught": true,
+   "caught_by": "tests/test_hostile.py::test_what_matters_comes_first"
+  },
+  {
+   "bug": "A question is left out of its group",
+   "file": "src/factkeeper/triage.py",
+   "caught": true,
+   "caught_by": "tests/test_hostile.py::test_what_matters_comes_first"
+  },
+  {
+   "bug": "A correction that writes the wrong text counts as right",
+   "file": "src/factkeeper/evals.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_one_finding_answers_one_fault_and_a_wrong_correction_is_not_right"
+  },
+  {
+   "bug": "A part of the fee is the whole fee",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_rules_do_not_call_another_period_or_part_supported[\\u20ac48,000"
+  },
+  {
+   "bug": "A fee for a period is the same as the fee in all",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_same_whole_amount_is_still_the_same"
+  },
+  {
+   "bug": "A monthly fee that makes the yearly figure is the same",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_values.py::test_same_money[a4-b4-None-None]"
+  },
+  {
+   "bug": "Each is the same as no period",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_same_whole_amount_is_still_the_same"
+  },
+  {
+   "bug": "A first instalment is not seen",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_rules_do_not_call_another_period_or_part_supported[\\u20ac48,000"
+  },
+  {
+   "bug": "Business days are days",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_business_days_are_not_days"
+  },
+  {
+   "bug": "Working days are not seen",
+   "file": "src/factkeeper/values.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_business_days_are_not_days"
+  },
+  {
+   "bug": "A bracket in a folder pattern is a wildcard",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_brackets_in_a_folder_name_are_letters"
+  },
+  {
+   "bug": "A folder pattern that keeps nothing back is not reported",
+   "file": "src/factkeeper/workspace.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_brackets_in_a_folder_name_are_letters"
+  },
+  {
+   "bug": "A strike-through letter hides a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[C\\u0336ONFIDENTIAL]"
+  },
+  {
+   "bug": "A digit for a letter hides a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[C0NFIDENTIAL]"
+  },
+  {
+   "bug": "Letters with dots between them hide a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[C.O.N.F.I.D.E.N.T.I.A.L]"
+  },
+  {
+   "bug": "A lunate sigma hides a marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[\\u03f9ONFIDENTIAL]"
+  },
+  {
+   "bug": "Internal use is no limit",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[Nur"
+  },
+  {
+   "bug": "Board members only is no limit",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[Board"
+  },
+  {
+   "bug": "An unknown access in the middle of a text is no doubt",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_every_part_and_header_of_a_mail_counts[data8]"
+  },
+  {
+   "bug": "CONFIDENZIALE is no marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[CONFIDENZIALE]"
+  },
+  {
+   "bug": "\u0421\u0435\u043a\u0440\u0435\u0442\u043d\u043e is no marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_marking_in_any_named_language_or_spelling_keeps_the_file_back[\\u0421\\u0435\\u043a\\u0440\\u0435\\u0442\\u043d\\u043e]"
+  },
+  {
+   "bug": "A folder named Secret is no marking",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_folder_with_a_marking_name[Secret]"
+  },
+  {
+   "bug": "The HTML part of a mail is not looked at",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_every_part_and_header_of_a_mail_counts[data0]"
+  },
+  {
+   "bug": "The text of an image is not looked at",
+   "file": "src/factkeeper/marking.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_every_part_and_header_of_a_mail_counts[data3]"
+  },
+  {
+   "bug": "A header of another name is not looked at",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_every_part_and_header_of_a_mail_counts[From:"
+  },
+  {
+   "bug": "A second subject is not looked at",
+   "file": "src/factkeeper/documents.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_every_part_and_header_of_a_mail_counts[From:"
+  },
+  {
+   "bug": "A name with one typing error is not found",
+   "file": "src/factkeeper/entities.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_indexes_find_what_the_walks_found"
+  },
+  {
+   "bug": "A deal is filed under a name that is merged away",
+   "file": "src/factkeeper/entities.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_the_indexes_find_what_the_walks_found"
+  },
+  {
+   "bug": "A provider that reports one token is believed",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_a_provider_that_reports_too_little_is_billed_by_what_was_sent"
+  },
+  {
+   "bug": "An answer cut at the limit is billed by what is reported",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_money.py::test_claude_bills_every_answer[msg0-True]"
+  },
+  {
+   "bug": "A cache write costs what a read costs",
+   "file": "src/factkeeper/llm.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_cache_writes_are_priced_as_written"
+  },
+  {
+   "bug": "The old figure of a change needs its own period",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_published_numbers_are_reproduced_on_a_few_seeds"
+  },
+  {
+   "bug": "The value a change replaced is quoted as the current one",
+   "file": "src/factkeeper/check.py",
+   "caught": true,
+   "caught_by": "tests/test_around.py::test_demo_workspace_reads_without_errors_and_has_every_class"
+  },
+  {
+   "bug": "An agent's name is resolved with all files",
+   "file": "src/factkeeper/service.py",
+   "caught": true,
+   "caught_by": "tests/test_round3.py::test_an_alias_from_a_confidential_page_names_nothing"
+  }
+ ]
+}

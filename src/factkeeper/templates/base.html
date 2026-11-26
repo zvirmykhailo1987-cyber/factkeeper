@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}Overview{% endblock %} · factkeeper</title>
+<meta name="description" content="A knowledge base checked against its sources, with the quote behind every finding.">
+<link rel="preload" href="/static/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css?v={{ version }}">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+{% import "_macros.html" as m with context %}
+<a class="sr" href="#content">Skip to content</a>
+<div class="frame">
+<header class="rail">
+  <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="28" height="28"><span>factkeeper<small>{{ title_ }}</small></span></a>
+  <nav aria-label="Main">
+    {% macro item(href, ic, label, n=None, also='') %}<a href="{{ href }}" {% if path == href or (href != '/' and path.startswith(href + '/')) or (also and path.startswith(also)) %}aria-current="page"{% endif %}>{{ m.icon(ic) }}<span>{{ label }}</span>{% if n is not none %}<span class="n">{{ n }}</span>{% endif %}</a>{% endmacro %}
+    {{ item('/', 'gauge', 'Overview') }}
+    {{ item('/findings', 'alert', 'Findings', nav.open) }}
+    {{ item('/questions', 'ask', 'Questions', nav.questions) }}
+    <span class="sec">Look up</span>
+    {{ item('/pages', 'doc', 'Pages') }}
+    {{ item('/sources', 'db', 'Sources') }}
+    {{ item('/entities', 'people', 'Facts', also='/entity') }}
+    <span class="sec">Share</span>
+    {{ item('/report', 'calendar', 'Weekly report') }}
+    {{ item('/handover', 'book', 'Handover pack') }}
+    {{ item('/log', 'timeline', 'Log', also='/changes') }}
+    <span class="sec">About</span>
+    {{ item('/quality', 'flask', 'Quality') }}
+    {{ item('/status', 'lock', 'Access and limits') }}
+  </nav>
+  <div class="who">
+    {% if demo %}
+    <form method="post" action="/role"><input type="hidden" name="csrf" value="{{ csrf }}">
+      <label class="sr" for="role">Your role</label>
+      <select id="role" name="role">{% for k, r in ROLES.items() %}<option value="{{ k }}" {% if k == role %}selected{% endif %}>{{ r[0] }}</option>{% endfor %}</select>
+      <button class="btn">Switch</button></form>
+    <p class="hint">{{ ROLES[role][3] | capitalize }}.</p>
+    {% else %}{{ user.name }} · reads {{ user.clearance }}{% endif %}
+  </div>
+</header>
+<div class="sheet">
+<main id="content" data-state="{{ state | default('ready') }}">
+{% if flash in ('accepted', 'rejected', 'reopened', 'minutes', 'reverted', 'added', 'role', 'reset', 'released') %}
+<p class="note good flash" role="status">{{ {'accepted': 'Written to the page and logged. You can take it back from the log.', 'rejected': 'Rejected. It stays away until the facts behind it change.', 'reopened': 'Open again.', 'minutes': 'Minutes logged.', 'reverted': 'Taken back. The page is as it was.', 'added': 'Added. Everything was checked again.', 'role': 'Role switched.', 'released': 'Let go, as the file is now. The log says why.', 'reset': 'Your private copy is gone. This is the original again.'}[flash] }}</p>
+{% endif %}
+{% block content %}{% endblock %}
+</main>
+<footer class="foot">
+  {% if demo %}<span>Synthetic data: the company, its clients and people are invented. {% if own %}You are on your private copy.{% else %}Your first change gives you a private copy.{% endif %}</span>{% endif %}
+  <span>Nothing is sent anywhere. No script runs on this page.</span>
+  <span>© 2026 Mykhailo Zvir · MIT · v{{ version }}</span>
+</footer>
+</div>
+</div>
+</body>
+</html>

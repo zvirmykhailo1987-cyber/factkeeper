@@ -1,0 +1,4 @@
+[
+ {"name": "a known fact comes with its source", "run": ["fact", "{workspace}", "--entity", "{entity}", "--attr", "end"], "exit": 0, "json": {"facts": "nonempty"}, "contains": ["\"quote\"", "\"file\""]},
+ {"name": "an unknown fact is said to be unknown", "run": ["fact", "{workspace}", "--entity", "Nobody We Know", "--attr", "end"], "exit": 0, "json": {"facts": "empty"}, "contains": ["no source"]}
+]

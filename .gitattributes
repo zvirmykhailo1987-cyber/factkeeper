@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.zip binary
+# the demo world is compared byte for byte with what the generator writes
+data/** -text
+evals/handwritten/** -text

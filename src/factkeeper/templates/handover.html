@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Handover pack{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Handover pack</h1><p class="lead">What the next person gets: three skills for an AI assistant, each with tests that ran on this workspace, and four one-page guides.</p></div><div class="actions"><a class="btn primary" href="/handover.zip">{{ m.icon('book') }}Download the pack</a></div></div>
+<div class="card">
+  <h2>Skill tests</h2><p class="sub">{{ res.passed }} of {{ res.total }} passed when this pack was built.</p>
+  {% for t in res.tests %}<div class="ok-line{{ ' no' if not t.ok }}">{{ m.icon('check' if t.ok else 'x') }}<span><strong>{{ t.skill }}</strong> · {{ t.test }}{% if t.info %} <span class="muted">({{ t.info }})</span>{% endif %}</span></div>{% endfor %}
+</div>
+<section><h2>Skills</h2><div class="stack mt">{% for s in skills %}<details class="card"><summary>{{ s }}</summary><pre class="file">{{ files['skills/' ~ s ~ '/SKILL.md'] }}</pre></details>{% endfor %}</div></section>
+<section><h2>Guides</h2><div class="stack mt">{% for p, t in files | dictsort if p.startswith('guides/') %}<details class="card"><summary>{{ t.split('\n')[0].lstrip('# ') }}</summary><pre class="file">{{ t }}</pre></details>{% endfor %}</div></section>
+{% endblock %}

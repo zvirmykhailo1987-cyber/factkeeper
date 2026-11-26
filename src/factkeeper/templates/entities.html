@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Facts{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Facts</h1><p class="lead">Who and what the documents are about. Open one to see each fact as the sources give it now, with what it was before.</p></div></div>
+<nav class="tabs" aria-label="Kind">{% for k, label in (('deal', 'Deals'), ('org', 'Clients'), ('person', 'People')) %}<a href="/entities?kind={{ k }}" {% if kind == k %}aria-current="true"{% endif %}>{{ label }}<b>{{ counts[k] }}</b></a>{% endfor %}</nav>
+{% if rows %}
+<div class="table-wrap"><table><thead><tr><th>Name</th>{% if kind == 'deal' %}<th>Client</th>{% elif kind == 'person' %}<th>Where</th>{% endif %}<th class="n">Facts with a source</th><th class="n">Open findings</th></tr></thead><tbody>
+{% for r in rows %}<tr><td class="main"><a href="/entity?id={{ r.e.id | quoted }}">{{ r.e.name }}</a>{% if r.e.ids %}<span class="sub2">{{ r.e.ids | sort | join(', ') }}</span>{% endif %}</td>{% if kind == 'deal' %}<td>{{ reg.entities[r.e.parent].name if r.e.parent in reg.entities else '—' }}</td>{% elif kind == 'person' %}<td>{{ 'our team' if r.e.staff else (reg.entities[r.e.org].name if r.e.org in reg.entities else '—') }}</td>{% endif %}<td class="n">{{ r.facts }}</td><td class="n">{{ r.open or '' }}{% if not r.open %}<span class="faint">0</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}{{ m.empty('Nothing of this kind is named in the documents.', 'people', '/entities', 'Deals') }}{% endif %}
+{% endblock %}

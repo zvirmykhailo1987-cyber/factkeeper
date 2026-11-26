@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.egg-info/
+.env*
+.coverage
+.claude/
+build/
+.factkeeper/
+.hypothesis/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.sqlite

@@ -1,0 +1,49 @@
+{
+ "what": "Planted faults a person sees in the first entries of the list of questions, summed over the 11 hand-written companies. Rules only; no model.",
+ "all_sources": {
+  "questions": 29,
+  "groups": 22,
+  "faults_asked_about": 18,
+  "ranked_top_5": 18,
+  "by_page_top_5": 17,
+  "random_top_5": 16.6,
+  "ranked_top_10": 18,
+  "by_page_top_10": 18,
+  "random_top_10": 18.0
+ },
+ "a_third_of_the_sources_taken_away": [
+  {
+   "questions": 105,
+   "groups": 63,
+   "faults_asked_about": 28,
+   "ranked_top_5": 21,
+   "by_page_top_5": 7,
+   "random_top_5": 10.8,
+   "ranked_top_10": 25,
+   "by_page_top_10": 22,
+   "random_top_10": 20.8
+  },
+  {
+   "questions": 128,
+   "groups": 85,
+   "faults_asked_about": 41,
+   "ranked_top_5": 25,
+   "by_page_top_5": 13,
+   "random_top_5": 18.1,
+   "ranked_top_10": 39,
+   "by_page_top_10": 35,
+   "random_top_10": 32.9
+  },
+  {
+   "questions": 93,
+   "groups": 65,
+   "faults_asked_about": 27,
+   "ranked_top_5": 18,
+   "by_page_top_5": 13,
+   "random_top_5": 16.6,
+   "ranked_top_10": 27,
+   "by_page_top_10": 25,
+   "random_top_10": 24.9
+  }
+ ]
+}

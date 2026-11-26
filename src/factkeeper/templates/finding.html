@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ f.title }}{% endblock %}
+{% block content %}
+<div class="head"><div>
+  <div class="eyebrow">{{ m.cls(f.cls) }}{{ m.access(f.access) }}<span>{{ CLASS_HELP[f.cls] }}</span></div>
+  <h1>{{ f.title }}</h1>
+  <p class="lead">{{ f.detail }}</p>
+</div></div>
+{% if error %}<p class="note warn flash" role="alert">{{ error }}</p>{% endif %}
+
+<div class="thread">
+  <div>
+    <div class="paper">
+      <div class="paper-h">{{ m.icon('doc') }}<a href="/view?path={{ f.page | quoted }}&amp;line={{ f.line }}#L{{ f.line }}">{{ f.page }}</a><span class="r">{% if doc.when %}updated {{ doc.when | day }}{% endif %}</span></div>
+      {{ m.lines(mine) }}
+    </div>
+  </div>
+  <div class="join" aria-hidden="true"><svg viewBox="0 0 44 64"><path class="rope{{ ' no' if not views }}" d="M0 10 C 20 10, 10 34, 22 34 S 26 22, 44 22"/><circle class="knot{{ ' no' if not views }}" cx="22" cy="34" r="5"/></svg></div>
+  <div>
+    {% for v in views %}
+    <div class="paper">
+      <div class="paper-h">{{ m.icon('db' if v.doc.role == 'source' else 'doc') }}<a href="/view?path={{ v.e.doc | quoted }}&amp;line={{ v.e.line }}#L{{ v.e.line }}">{{ v.e.doc }}</a><span class="r">{{ {'current': 'now', 'earlier': 'earlier', 'proposed': 'only an offer', 'other page': 'other page', 'same thing': 'the other page', 'also here': 'same page', 'related': 'related'}.get(v.e.relation, v.e.relation) }}{% if v.e.when %} · {{ v.e.when | day }}{% endif %}</span></div>
+      {{ m.lines(v.lines) }}
+    </div>
+    {% else %}
+    <div class="paper"><div class="paper-h">{{ m.icon('db') }}<span>Sources</span></div><div class="empty-src">{{ m.icon('search') }}<p>{% if f.cls == 'orphan' %}This is about the page itself: there is nothing to quote.{% elif f.cls == 'missing_field' %}No source gives this field either.{% else %}No contract, e-mail, CRM row or minutes about this subject gives this value.{% endif %}</p></div></div>
+    {% endfor %}
+  </div>
+</div>
+
+{% if tl %}
+<section><h2>What the sources said, over time</h2>
+<div class="card mt"><div class="scroll">{{ tl }}</div><div class="legend"><span><i class="now"></i>holds now</span><span><i></i>earlier</span><span><i class="offer"></i>an offer or a question, never a fact</span></div></div></section>
+{% endif %}
+
+<section>
+<h2>Decide</h2>
+<div class="split mt">
+  <div class="card">
+    {% if back %}<p class="note warn">{{ m.icon('alert') }} It came back: {{ decision.actor }} accepted a correction on {{ decision['at'] | when }}, and the page says it again.</p>{% endif %}
+    {% if decision and decision.status == 'rejected' %}
+    <p>Rejected by {{ decision.actor }}, {{ decision['at'] | when }}: “{{ decision.reason }}”</p>
+    <form class="mt" method="post" action="/findings/{{ f.key }}/reopen"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn">Open it again</button></form>
+    {% elif not user.can_decide %}
+    <p class="note">Your role reads only. {% if demo %}Switch to Editor on the left to decide.{% endif %}</p>
+    {% for o in diffs %}<div class="opt"><h3>{{ o.p.label }}</h3><p class="small muted">{{ o.p.path }}</p>{{ m.diff(o.diff) }}</div>{% endfor %}
+    {% else %}
+    {% for o in diffs %}
+    <div class="opt">
+      <h3>{{ o.p.label }}</h3>
+      <p class="small muted">{{ o.p.path }}{% if o.p.note %} · {{ o.p.note }}{% endif %}{% if o.p.quotes %} · from {{ o.p.quotes | join(', ') }}{% endif %}</p>
+      {{ m.diff(o.diff) }}
+      <form method="post" action="/findings/{{ f.key }}/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="proposal" value="{{ o.p.id }}"><input type="hidden" name="sha" value="{{ o.sha }}"><input type="hidden" name="digest" value="{{ o.digest }}"><button class="btn {{ 'primary' if diffs | length == 1 }}">{{ m.icon('check') }}Accept and write</button></form>
+    </div>
+    {% endfor %}
+    {% if why %}<p class="note">No correction is offered: {{ why }}</p>{% endif %}
+    {% endif %}
+  </div>
+  <aside class="stack">
+    {% if user.can_decide and (not decision or back) %}
+    <div class="card"><h3>Not right?</h3>
+      <form method="post" action="/findings/{{ f.key }}/reject"><input type="hidden" name="csrf" value="{{ csrf }}">
+      <label class="field">Why (kept in the log)<input type="text" name="reason" maxlength="500" required></label>
+      <p class="mt"><button class="btn">Reject</button></p></form></div>
+    {% endif %}
+    <div class="card"><h3>How it was read</h3>
+      <dl class="facts"><dt>Fact</dt><dd>{{ name_of(f.attr) if f.attr else '—' }}</dd><dt>On the page</dt><dd>{{ f.shown or '—' }}</dd>{% if f.correct_shown %}<dt>In the source</dt><dd>{{ f.correct_shown }}</dd>{% endif %}<dt>Read by</dt><dd>{{ {'rules': 'rules', 'model, checked': 'a model; quotes found and values compared by code', 'rules and model': 'rules and a model, in agreement'}[f.basis] }}</dd><dt>Confidence</dt><dd>{{ f.confidence | pct }}, set by rules</dd></dl>
+      <p class="small mt"><a href="/api/findings/{{ f.key }}">The same as JSON</a></p></div>
+    {% if others %}<div class="card"><h3>Also on this page</h3><ul class="rows">{% for x in others %}<li><span class="t"><a href="/findings/{{ x.key }}">{{ x.title | truncate(70) }}</a></span></li>{% endfor %}</ul></div>{% endif %}
+  </aside>
+</div>
+</section>
+{% endblock %}

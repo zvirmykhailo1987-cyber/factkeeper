@@ -1,0 +1,72 @@
+[project]
+name = "factkeeper"
+version = "0.3.0"
+description = "A company knowledge base that stays true to its sources: claims checked against contracts, e-mails, CRM and meeting notes, with the quote behind every finding and a person behind every change."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mykhailo Zvir" }]
+requires-python = ">=3.12"
+dependencies = [
+  "anthropic>=2.11",
+  "httpx>=0.28",
+  "fastapi>=0.165",
+  "uvicorn>=0.38",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.20",
+  "mcp>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=6", "hypothesis>=6.135", "ruff>=0.14", "mypy>=1.18", "pip-audit>=2.9", "bandit>=1.8"]
+
+[project.scripts]
+factkeeper = "factkeeper.cli:main"
+factkeeper-web = "factkeeper.web:main"
+factkeeper-mcp = "factkeeper.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+factkeeper = ["templates/*.html", "static/*", "static/fonts/*", "handover/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+markers = ["slow: hostile files, left out of the mutation runs"]
+
+[tool.coverage.run]
+branch = true
+source = ["factkeeper"]
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+exclude_also = ['if __name__ == .__main__.:', 'def main\(\)', '\.\.\.$']
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003", "S608", "E501"]  # E501: the formatter wraps code; patterns and sentences stay on one line
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "RUF012", "E501"]
+"scripts/*" = ["S", "E501", "E402"]
+"src/factkeeper/synth/*" = ["S311", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+mypy_path = "src"
+packages = ["factkeeper"]
+
+[tool.bandit]
+skips = ["B101"]  # every assert narrows a type for mypy; none guards an input

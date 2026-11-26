@@ -1,0 +1,1641 @@
+{
+ "what": "3 synthetic companies, 31 days from 2026-08-21, sources arriving on their own dates, pages not edited by anybody else. A reviewer who knows the truth handles up to 8 findings a working day. Rules only. Same author as the checker, so this shows the cycle works, not how a real company would fare.",
+ "statements": 784,
+ "wrong_start": 51,
+ "wrong_end_without": 72,
+ "wrong_end_with": 4,
+ "wrong_end_with_hasty_reviewer": 4,
+ "accepted": 68,
+ "rejected": 2,
+ "hasty_accepted_wrong": 2,
+ "longest_queue": 17,
+ "working_days_until_queue_empty": [
+  3,
+  2,
+  null
+ ],
+ "audit_chains_ok": true,
+ "model_calls": 0,
+ "runs": [
+  {
+   "seed": 101,
+   "reviewer": "careful",
+   "statements": 246,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 16,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 8,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 8,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 2,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 2,
+     "queue": 4,
+     "accepted": 3,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    }
+   ],
+   "accepted": 24,
+   "rejected": 0,
+   "accepted_wrong": 0,
+   "no_correction_offered": 9,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 1,
+   "other_findings_end": 22,
+   "files": 147,
+   "audit_rows": 26,
+   "audit_chain_ok": true,
+   "wrong_end_with": 1,
+   "wrong_end_without": 25,
+   "became_wrong": 8,
+   "daily_check_ms_median": 484
+  },
+  {
+   "seed": 102,
+   "reviewer": "careful",
+   "statements": 275,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 15,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 7,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 7,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 2,
+     "queue": 8,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    }
+   ],
+   "accepted": 23,
+   "rejected": 0,
+   "accepted_wrong": 0,
+   "no_correction_offered": 0,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 0,
+   "other_findings_end": 24,
+   "files": 157,
+   "audit_rows": 25,
+   "audit_chain_ok": true,
+   "wrong_end_with": 0,
+   "wrong_end_without": 23,
+   "became_wrong": 6,
+   "daily_check_ms_median": 556
+  },
+  {
+   "seed": 103,
+   "reviewer": "careful",
+   "statements": 263,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 17,
+     "accepted": 7,
+     "rejected": 1,
+     "wrong": 10
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 10
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 10
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 2,
+     "queue": 12,
+     "accepted": 7,
+     "rejected": 1,
+     "wrong": 5
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 1,
+     "queue": 6,
+     "accepted": 5,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 3,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 3,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    }
+   ],
+   "accepted": 21,
+   "rejected": 2,
+   "accepted_wrong": 0,
+   "no_correction_offered": 19,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 1,
+   "other_findings_end": 22,
+   "files": 152,
+   "audit_rows": 25,
+   "audit_chain_ok": true,
+   "wrong_end_with": 3,
+   "wrong_end_without": 24,
+   "became_wrong": 7,
+   "daily_check_ms_median": 511
+  },
+  {
+   "seed": 101,
+   "reviewer": "hasty",
+   "statements": 246,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 16,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 8,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 8,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 2,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 2,
+     "queue": 4,
+     "accepted": 3,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 1
+    }
+   ],
+   "accepted": 24,
+   "rejected": 0,
+   "accepted_wrong": 0,
+   "no_correction_offered": 9,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 1,
+   "other_findings_end": 22,
+   "files": 147,
+   "audit_rows": 26,
+   "audit_chain_ok": true,
+   "wrong_end_with": 1,
+   "wrong_end_without": 25,
+   "became_wrong": 8,
+   "daily_check_ms_median": 483
+  },
+  {
+   "seed": 102,
+   "reviewer": "hasty",
+   "statements": 275,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 15,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 7,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 7,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 9
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 2,
+     "queue": 8,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 1,
+     "queue": 2,
+     "accepted": 2,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 1,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 0,
+     "queue": 0,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 0
+    }
+   ],
+   "accepted": 23,
+   "rejected": 0,
+   "accepted_wrong": 0,
+   "no_correction_offered": 0,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 0,
+   "other_findings_end": 24,
+   "files": 157,
+   "audit_rows": 25,
+   "audit_chain_ok": true,
+   "wrong_end_with": 0,
+   "wrong_end_without": 23,
+   "became_wrong": 6,
+   "daily_check_ms_median": 551
+  },
+  {
+   "seed": 103,
+   "reviewer": "hasty",
+   "statements": 263,
+   "wrong_start": 17,
+   "days": [
+    {
+     "day": "2026-08-21",
+     "sources": 0,
+     "queue": 17,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 11
+    },
+    {
+     "day": "2026-08-22",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 11
+    },
+    {
+     "day": "2026-08-23",
+     "sources": 0,
+     "queue": 9,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 11
+    },
+    {
+     "day": "2026-08-24",
+     "sources": 2,
+     "queue": 13,
+     "accepted": 8,
+     "rejected": 0,
+     "wrong": 5
+    },
+    {
+     "day": "2026-08-25",
+     "sources": 1,
+     "queue": 7,
+     "accepted": 6,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-26",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-27",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-28",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-29",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-30",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-08-31",
+     "sources": 3,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-01",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-02",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-03",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-04",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-05",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-06",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 2
+    },
+    {
+     "day": "2026-09-07",
+     "sources": 3,
+     "queue": 2,
+     "accepted": 1,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-08",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-09",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-10",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-11",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-12",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-13",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-14",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-15",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-16",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-17",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-18",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-19",
+     "sources": 0,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    },
+    {
+     "day": "2026-09-20",
+     "sources": 1,
+     "queue": 1,
+     "accepted": 0,
+     "rejected": 0,
+     "wrong": 3
+    }
+   ],
+   "accepted": 24,
+   "rejected": 0,
+   "accepted_wrong": 2,
+   "no_correction_offered": 19,
+   "reverted_and_put_back": 1,
+   "open_wrong_value_findings_end": 1,
+   "other_findings_end": 22,
+   "files": 152,
+   "audit_rows": 26,
+   "audit_chain_ok": true,
+   "wrong_end_with": 3,
+   "wrong_end_without": 24,
+   "became_wrong": 7,
+   "daily_check_ms_median": 503
+  }
+ ]
+}

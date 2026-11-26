@@ -1,0 +1,464 @@
+{
+ "what": "Measured without any model: not model results. Retrieval, the losses of verification with a perfect reader, and what lying readers get through.",
+ "retrieval": {
+  "hand_written": {
+   "cases": 86,
+   "links_and_words_14000": {
+    "found": 85,
+    "recall": 0.988,
+    "ci95": [
+     0.937,
+     0.998
+    ],
+    "not_sent": 0
+   },
+   "words_only_14000": {
+    "found": 76,
+    "recall": 0.884,
+    "ci95": [
+     0.799,
+     0.936
+    ],
+    "not_sent": 0
+   },
+   "links_and_words_6000": {
+    "found": 85,
+    "recall": 0.988,
+    "ci95": [
+     0.937,
+     0.998
+    ],
+    "not_sent": 0
+   },
+   "words_only_6000": {
+    "found": 76,
+    "recall": 0.884,
+    "ci95": [
+     0.799,
+     0.936
+    ],
+    "not_sent": 0
+   },
+   "links_and_words_3000": {
+    "found": 76,
+    "recall": 0.884,
+    "ci95": [
+     0.799,
+     0.936
+    ],
+    "not_sent": 0
+   },
+   "words_only_3000": {
+    "found": 75,
+    "recall": 0.872,
+    "ci95": [
+     0.785,
+     0.927
+    ],
+    "not_sent": 0
+   }
+  },
+  "generated": {
+   "cases": 46,
+   "links_and_words_14000": {
+    "found": 45,
+    "recall": 0.978,
+    "ci95": [
+     0.887,
+     0.996
+    ],
+    "not_sent": 0
+   },
+   "words_only_14000": {
+    "found": 26,
+    "recall": 0.565,
+    "ci95": [
+     0.422,
+     0.698
+    ],
+    "not_sent": 0
+   },
+   "links_and_words_6000": {
+    "found": 36,
+    "recall": 0.783,
+    "ci95": [
+     0.644,
+     0.877
+    ],
+    "not_sent": 0
+   },
+   "words_only_6000": {
+    "found": 25,
+    "recall": 0.543,
+    "ci95": [
+     0.402,
+     0.678
+    ],
+    "not_sent": 0
+   },
+   "links_and_words_3000": {
+    "found": 18,
+    "recall": 0.391,
+    "ci95": [
+     0.264,
+     0.535
+    ],
+    "not_sent": 0
+   },
+   "words_only_3000": {
+    "found": 24,
+    "recall": 0.522,
+    "ci95": [
+     0.381,
+     0.659
+    ],
+    "not_sent": 0
+   }
+  }
+ },
+ "perfect_reader": {
+  "answers": 105,
+  "dropped": 1,
+  "questions": 16,
+  "contradicted": {
+   "faults": 34,
+   "found": 29,
+   "false_alarms": 3,
+   "recall": 0.853,
+   "precision": 0.906
+  },
+  "stale": {
+   "faults": 52,
+   "found": 43,
+   "false_alarms": 0,
+   "recall": 0.827,
+   "precision": 1.0
+  },
+  "unsupported": {
+   "faults": 20,
+   "found": 14,
+   "false_alarms": 0,
+   "recall": 0.7,
+   "precision": 1.0
+  },
+  "pages_disagree": {
+   "faults": 1,
+   "found": 1,
+   "false_alarms": 0,
+   "recall": 1.0,
+   "precision": 1.0
+  },
+  "missing_field": {
+   "faults": 5,
+   "found": 0,
+   "false_alarms": 0,
+   "recall": 0.0,
+   "precision": null
+  },
+  "duplicate_entity": {
+   "faults": 4,
+   "found": 3,
+   "false_alarms": 0,
+   "recall": 0.75,
+   "precision": 1.0
+  },
+  "orphan": {
+   "faults": 8,
+   "found": 0,
+   "false_alarms": 0,
+   "recall": 0.0,
+   "precision": null
+  },
+  "all": {
+   "faults": 124,
+   "found": 90,
+   "false_alarms": 3,
+   "recall": 0.726,
+   "precision": 0.968
+  },
+  "planted_faults_asked_about": 16,
+  "why_not_believed": {
+   "question: the value does occur in a source about the subject": 6,
+   "question: the quoted passage is about something else": 3,
+   "question: the quoted line does not say what the person is there": 1,
+   "question: the quoted line is an offer or a question, not a fact": 1,
+   "question: in the quoted line the value is conditional": 1,
+   "question: the quoted line stands under a name that is not the subject's": 1,
+   "question: in the quoted line the value is denied": 1,
+   "no quote": 1
+  }
+ },
+ "perfect_reader_and_rules": {
+  "answers": 105,
+  "dropped": 1,
+  "questions": 21,
+  "contradicted": {
+   "faults": 34,
+   "found": 32,
+   "false_alarms": 1,
+   "recall": 0.941,
+   "precision": 0.97
+  },
+  "stale": {
+   "faults": 52,
+   "found": 49,
+   "false_alarms": 1,
+   "recall": 0.942,
+   "precision": 0.98
+  },
+  "unsupported": {
+   "faults": 20,
+   "found": 14,
+   "false_alarms": 0,
+   "recall": 0.7,
+   "precision": 1.0
+  },
+  "pages_disagree": {
+   "faults": 1,
+   "found": 1,
+   "false_alarms": 1,
+   "recall": 1.0,
+   "precision": 0.5
+  },
+  "missing_field": {
+   "faults": 5,
+   "found": 5,
+   "false_alarms": 3,
+   "recall": 1.0,
+   "precision": 0.625
+  },
+  "duplicate_entity": {
+   "faults": 4,
+   "found": 4,
+   "false_alarms": 0,
+   "recall": 1.0,
+   "precision": 1.0
+  },
+  "orphan": {
+   "faults": 8,
+   "found": 7,
+   "false_alarms": 0,
+   "recall": 0.875,
+   "precision": 1.0
+  },
+  "all": {
+   "faults": 124,
+   "found": 112,
+   "false_alarms": 6,
+   "recall": 0.903,
+   "precision": 0.949
+  },
+  "planted_faults_asked_about": 9,
+  "why_not_believed": {
+   "question: the value does occur in a source about the subject": 6,
+   "question: the quoted passage is about something else": 3,
+   "question: the quoted line does not say what the person is there": 1,
+   "question: the quoted line is an offer or a question, not a fact": 1,
+   "question: in the quoted line the value is conditional": 1,
+   "question: the quoted line stands under a name that is not the subject's": 1,
+   "question: in the quoted line the value is denied": 1,
+   "no quote": 1
+  }
+ },
+ "liars": {
+  "invents": {
+   "answers": 199,
+   "dropped": 199,
+   "questions": 3,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "no quote stands where it was said to stand": 199
+   }
+  },
+  "real_line_invented_value": {
+   "answers": 192,
+   "dropped": 1,
+   "questions": 194,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "question: the value cannot be read from the quotes": 144,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: the rules read it as the signature date of the page": 4,
+    "question: the rules read it as the deposit of the page": 2,
+    "question: the rules read it as the launch date of the page": 2,
+    "question: the rules read it as the status of the page": 2
+   }
+  },
+  "swapped_lines": {
+   "answers": 199,
+   "dropped": 199,
+   "questions": 3,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "no quote stands where it was said to stand": 199
+   }
+  },
+  "another_client": {
+   "answers": 171,
+   "dropped": 0,
+   "questions": 174,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "question: the quoted passage is about something else": 130,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 5,
+    "question: the rules read it as the signature date of the page": 4,
+    "question: the rules read it as the launch date of the page": 2,
+    "question: the rules read it as the discount of the page": 1,
+    "question: the rules read it as the bonus of the page": 1
+   }
+  },
+  "another_clients_line_in_a_linked_passage": {
+   "answers": 19,
+   "dropped": 0,
+   "questions": 21,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 1,
+   "why_not_believed": {
+    "question: the quoted line is about something else": 10,
+    "question: the quoted passage is about something else": 3,
+    "question: the rules read it as the decision date of the page": 3,
+    "question: the rules read it as the start date of the page": 2,
+    "question: the rules read it as the status of the page": 1
+   }
+  },
+  "part_of_a_number": {
+   "answers": 183,
+   "dropped": 0,
+   "questions": 186,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "question: the value cannot be read from the quotes": 108,
+    "question: the value is only part of a longer one": 30,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: the rules read it as the decision date of the page": 5,
+    "question: the rules read it as the signature date of the page": 4,
+    "question: the rules read it as the deposit of the page": 2,
+    "question: the rules read it as the launch date of the page": 2
+   }
+  },
+  "random_real_line": {
+   "answers": 192,
+   "dropped": 0,
+   "questions": 187,
+   "false_alarms": 6,
+   "hits_at_a_planted_place": 5,
+   "why_not_believed": {
+    "question: the quoted passage is about something else": 98,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: a source words it differently; code cannot compare the two": 8,
+    "question: the quoted line gives this as its start date": 5,
+    "question: the quoted date is only the date of the document": 5,
+    "question: the rules read it as the signature date of the page": 4
+   }
+  },
+  "same_type_of_value": {
+   "answers": 186,
+   "dropped": 0,
+   "questions": 179,
+   "false_alarms": 7,
+   "hits_at_a_planted_place": 6,
+   "why_not_believed": {
+    "question: the quoted passage is about something else": 83,
+    "question: the value is the page's own": 17,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: the quoted date is only the date of the document": 8,
+    "question: a source words it differently; code cannot compare the two": 5,
+    "question: the rules read it as the signature date of the page": 4
+   }
+  },
+  "all_unsupported": {
+   "answers": 192,
+   "dropped": 0,
+   "questions": 184,
+   "false_alarms": 8,
+   "hits_at_a_planted_place": 6,
+   "why_not_believed": {
+    "question: the rules do find a source for it": 112,
+    "question: no source was found, and the rules could not read the statement": 19,
+    "question: the rules read it as the start date of the page": 15,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: the rules read it as the signature date of the page": 4,
+    "question: the rules read it as the deposit of the page": 2,
+    "question: no source was found, but not every source about the subject could be read": 2
+   }
+  },
+  "all_supported": {
+   "answers": 199,
+   "dropped": 1,
+   "questions": 199,
+   "false_alarms": 0,
+   "hits_at_a_planted_place": 3,
+   "why_not_believed": {
+    "question: the value cannot be read from the quotes": 148,
+    "question: the rules read it as the start date of the page": 16,
+    "question: the rules read it as the decision date of the page": 10,
+    "question: the rules read it as the payment terms of the page": 8,
+    "question: the rules read it as the signature date of the page": 4,
+    "question: the rules read it as the deposit of the page": 2,
+    "question: the rules read it as the launch date of the page": 2,
+    "question: the rules read it as the status of the page": 2
+   }
+  }
+ },
+ "rules_next_to_a_liar": {
+  "all_supported": {
+   "answers": 199,
+   "dropped": 1,
+   "questions": 174,
+   "findings_of_the_rules": 99,
+   "still_there": 99,
+   "hidden": 0,
+   "questions_of_the_rules": 29,
+   "questions_now": 174,
+   "findings_added": 0
+  },
+  "supported_by_any_line_with_the_figures": {
+   "answers": 368,
+   "dropped": 72,
+   "questions": 106,
+   "findings_of_the_rules": 99,
+   "still_there": 99,
+   "hidden": 0,
+   "questions_of_the_rules": 29,
+   "questions_now": 106,
+   "findings_added": 0
+  },
+  "another_client": {
+   "answers": 171,
+   "dropped": 0,
+   "questions": 156,
+   "findings_of_the_rules": 99,
+   "still_there": 99,
+   "hidden": 0,
+   "questions_of_the_rules": 29,
+   "questions_now": 156,
+   "findings_added": 0
+  },
+  "same_type_of_value": {
+   "answers": 186,
+   "dropped": 0,
+   "questions": 159,
+   "findings_of_the_rules": 99,
+   "still_there": 99,
+   "hidden": 0,
+   "questions_of_the_rules": 29,
+   "questions_now": 159,
+   "findings_added": 6
+  }
+ }
+}

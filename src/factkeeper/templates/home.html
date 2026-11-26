@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="head">
+  <div>
+    <div class="eyebrow">{{ s.pages }} pages · {{ s.sources }} sources · as of {{ today | day }}</div>
+    <h1>{% set wrong = s.by_class.contradicted + s.by_class.stale %}{% if wrong %}{{ wrong }} statement{{ 's are' if wrong != 1 else ' is' }} wrong today, {{ s.open }} findings in all{% elif s.open %}Nothing is wrong today, {{ s.open }} findings to look at{% else %}Everything checked matches its sources{% endif %}</h1>
+    <p class="lead">Every amount, date, owner and status on the pages is read and compared with contracts, e-mails, CRM rows and minutes. Nothing changes until a person accepts it.</p>
+  </div>
+  <div class="actions"><a class="btn" href="/add">{{ m.icon('pen') }}Add a file</a>{% if s.open %}<a class="btn primary" href="/findings">Review findings</a>{% endif %}</div>
+</div>
+
+<div class="grid g4">
+  <div class="card kpi raised">
+    <div class="v accent">{{ s.supported }}<small>of {{ s.claims }}</small></div>
+    <div class="l">checked statements hold</div>
+    <div class="m">{{ m.meter(s.supported, s.claims) }}</div>
+  </div>
+  <div class="card kpi"><div class="v">{{ s.by_class.contradicted + s.by_class.stale }}</div><div class="l">wrong today: <a href="/findings?cls=contradicted">{{ s.by_class.contradicted }} contradicted</a>, <a href="/findings?cls=stale">{{ s.by_class.stale }} stale</a></div></div>
+  <div class="card kpi"><div class="v">{{ s.accepted }}<small>{{ s.rejected }} rejected</small></div><div class="l">corrections accepted by a person</div></div>
+  <div class="card kpi"><div class="v">{{ s.questions }}</div><div class="l"><a href="/questions">questions</a> left to a person{% if s.statements %}; a model has read {{ s.read }} of {{ s.statements }} statements{% endif %}</div></div>
+</div>
+
+<div class="split mt-l">
+  <div class="card">
+    <h2>Look at these first</h2>
+    {% if top %}
+    <ul class="rows">
+      {% for f in top %}
+      <li><span class="t"><a href="/findings/{{ f.key }}">{{ f.title }}</a></span><span class="d">{{ m.at(f.page, f.line) }}{% for e in f.evidence[:1] %} · {{ KIND.get(e.kind, e.kind) | lower }}{% if e.when %} of {{ e.when | day }}{% endif %}{% endfor %}</span><span class="side">{{ m.cls(f.cls) }}</span></li>
+      {% endfor %}
+    </ul>
+    {% else %}{{ m.empty('Nothing to review. Add a newer source and it will be compared.', 'check', '/add', 'Add a file') }}{% endif %}
+  </div>
+  <aside class="stack">
+    <div class="card">
+      <h3>Coming up</h3>
+      {% if due %}
+      <ul class="rows">{% for d in due %}<li><span class="t">{{ d.date | day }}</span><span class="d">{{ d.what }}, {{ d.entity }}</span></li>{% endfor %}</ul>
+      {% else %}<p class="small muted">No end, notice, delivery or launch in the next 45 days, as the sources have it.</p>{% endif %}
+    </div>
+  </aside>
+</div>
+
+<section>
+  <div class="grid g2">
+    <div class="card"><h2>Open findings by class</h2><p class="sub">Red and amber are statements that are wrong now.</p>{{ by_class }}</div>
+    <div class="card"><h2>How fast the facts age</h2><p class="sub">Facts that a newer contract, e-mail, CRM row or minutes changed.</p>{{ by_month }}</div>
+  </div>
+</section>
+
+{% if worst %}
+<section>
+  <h2>Pages that need the most work</h2>
+  <div class="table-wrap mt"><table><thead><tr><th>Page</th><th class="n">Open findings</th></tr></thead><tbody>
+  {% for p, n in worst %}<tr><td class="main"><a href="/view?path={{ p | quoted }}">{{ p }}</a></td><td class="n">{{ n }}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% endif %}
+{% endblock %}
