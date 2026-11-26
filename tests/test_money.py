@@ -17,6 +17,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 import types
 from collections.abc import Callable
 from pathlib import Path
@@ -243,6 +244,7 @@ from pathlib import Path
 from factkeeper import llm
 from factkeeper.ledger import Ledger
 path, bill, cap, how = Path(sys.argv[1]), Path(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
+time.sleep(max(0.0, float(sys.argv[5]) - time.time()))  # all start together, so that they meet whatever the start-up takes
 class P:
     name, model, price = "fake", "m", (1.0, 5.0)
     def complete(self, system, text, schema, max_tokens):
@@ -267,7 +269,11 @@ def spend(tmp_path: Path, cap: float, how: str, procs: int) -> tuple[float, floa
     env = {**os.environ, "PYTHONPATH": str(ROOT / "src")}
     env.pop("FACTKEEPER_REPLAY_ONLY", None)
     path, bill = tmp_path / "spend.sqlite", tmp_path / "bill"
-    ps = [subprocess.Popen([sys.executable, "-c", SPENDER, str(path), str(bill), str(cap), how], env=env) for _ in range(procs)]
+    start = str(time.time() + 3)
+    ps = [
+        subprocess.Popen([sys.executable, "-c", SPENDER, str(path), str(bill), str(cap), how, start], env=env)
+        for _ in range(procs)
+    ]
     for p in ps:
         assert p.wait(120) in (0, 9)  # a reservation never fails because another process holds the record
     return sum(float(x) for x in bill.read_text().split()), Ledger(path, cap).total
