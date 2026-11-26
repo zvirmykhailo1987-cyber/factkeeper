@@ -1,0 +1,144 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/isarco.html",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "third and last year",
+    "kind": "term",
+    "verdict": "supported",
+    "value": "three years from 1.1.2024 to 31.12.2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "three years from 1.1.2024 to 31.12.2026"
+     }
+    ],
+    "why": "Three-year term 2024-2026 makes 2026 the third year; the extension is not confirmed."
+   },
+   {
+    "id": "s3",
+    "words": "Noor is the account lead",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Noor Haidari",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Client: Isarco Climbing; Contact person: Benno Thaler; Account lead: Noor Haidari; State: customer (active); Touched: 2026-06-23"
+     }
+    ],
+    "why": "Client table lists Noor Haidari as account lead for Isarco Climbing."
+   },
+   {
+    "id": "s3",
+    "words": "Benno Thaler",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Benno Thaler",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Client: Isarco Climbing; Contact person: Benno Thaler; Account lead: Noor Haidari; State: customer (active); Touched: 2026-06-23"
+     }
+    ],
+    "why": "Client table names Benno Thaler as contact person."
+   },
+   {
+    "id": "s4",
+    "words": "24 TEUR p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "28.000",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "pays 28.000 instead of 24.000"
+     },
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "EUR 24.000 per year"
+     }
+    ],
+    "why": "Fee rose to 28.000 from 1 July 2026."
+   },
+   {
+    "id": "s4",
+    "words": "31.12.2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31.12.2026",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "three years from 1.1.2024 to 31.12.2026"
+     }
+    ],
+    "why": "End date confirmed; prolongation to 2028 is not yet decided."
+   },
+   {
+    "id": "s5",
+    "words": "18 clips",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "24 clips",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "receives 24 clips a year rather than 18"
+     },
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "18 clips and 2 films every year"
+     }
+    ],
+    "why": "Clips increased to 24 from 1 July 2026."
+   },
+   {
+    "id": "s5",
+    "words": "2 films",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "The films stay at two.",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "The films stay at two."
+     }
+    ],
+    "why": "Films unchanged at two per year."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3589,
+  "output_tokens": 906,
+  "usd": 0.016238,
+  "ms": 17111,
+  "cached": false
+ }
+}

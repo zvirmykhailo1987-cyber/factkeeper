@@ -1,0 +1,52 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/northgate-athletics.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-03-30.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "It is running at the moment.",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current status of the Northgate Athletics deal; only term dates are given."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7197,
+  "output_tokens": 87,
+  "usd": 0.015264,
+  "ms": 2012,
+  "cached": false
+ }
+}

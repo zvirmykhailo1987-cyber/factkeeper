@@ -1,0 +1,82 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/aldermoor-racing.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-06-04-008-aldermoor-racing-social-retainer.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s4",
+    "words": "Karim Benali",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Karim Benali",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "Karim Benali is now the contact at Aldermoor Racing (instead of Priya Raman)"
+     }
+    ],
+    "why": "S22 names Karim Benali as the new Aldermoor Racing contact."
+   },
+   {
+    "id": "s5",
+    "words": "signed and running",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "signed and running",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "| Signed | May 9, 2025 |"
+     },
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "| Term | 15 May 2025 - 14 May 27 |"
+     },
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "Stage: Closed won"
+     }
+    ],
+    "why": "Signed May 2025; term runs to May 2027, so currently active."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6694,
+  "output_tokens": 306,
+  "usd": 0.016448,
+  "ms": 3303,
+  "cached": false
+ }
+}

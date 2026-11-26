@@ -1,0 +1,136 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/brackwater-rowing.html",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-02-11-044-a-promotion.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source states the account type of Brackwater Rowing in those terms."
+   },
+   {
+    "id": "s2",
+    "words": "Ines Duarte",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ines Duarte",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 17,
+      "text": "| Account manager | Ines Duarte |"
+     },
+     {
+      "source": "S5",
+      "line": 2,
+      "text": "Account: Brackwater Rowing; Domain: brackwaterrow.example; Industry: rowing federation; Primary contact: Anouk Visser; Account owner: Ines Duarte; Last modified: 2025-09-13"
+     }
+    ],
+    "why": "Account owner and account manager for Brackwater Rowing are Ines Duarte."
+   },
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives a client status for Brackwater Rowing."
+   },
+   {
+    "id": "s5",
+    "words": "brackwaterrow.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "brackwaterrow.example",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 2,
+      "text": "Account: Brackwater Rowing; Domain: brackwaterrow.example; Industry: rowing federation; Primary contact: Anouk Visser; Account owner: Ines Duarte; Last modified: 2025-09-13"
+     }
+    ],
+    "why": "Domain for Brackwater Rowing is brackwaterrow.example."
+   },
+   {
+    "id": "s6",
+    "words": "Anouk Visser",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Anouk Visser",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 16,
+      "text": "| Client contact | Anouk Visser |"
+     },
+     {
+      "source": "S4",
+      "line": 23,
+      "text": "The Client's contact for this agreement is Anouk Visser. Tallowmere's account manager is Jonas Keller."
+     }
+    ],
+    "why": "Primary and client contact for Brackwater Rowing is Anouk Visser."
+   },
+   {
+    "id": "s7",
+    "words": "Brackwater Rowing Training Clips",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Project name only, not a fact claim."
+   },
+   {
+    "id": "s8",
+    "words": "Brackwater Rowing Podcast",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Project name only, not a fact claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8425,
+  "output_tokens": 833,
+  "usd": 0.001259,
+  "ms": 3572,
+  "cached": false
+ }
+}

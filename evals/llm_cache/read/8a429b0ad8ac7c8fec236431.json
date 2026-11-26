@@ -1,0 +1,72 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/castellan.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "castellanfc.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "castellanfc.example",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Diego Salas; Account owner: Leila Haddad; Last modified: 2026-06-18"
+     }
+    ],
+    "why": "CRM account domain matches the statement's website."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only the phrase 'Old notes.' with no fact."
+   },
+   {
+    "id": "s3",
+    "words": "Football club",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "football club",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "Account: Castellan FC; Domain: castellanfc.example; Industry: football club; Primary contact: Diego Salas; Account owner: Leila Haddad; Last modified: 2026-06-18"
+     }
+    ],
+    "why": "CRM lists Castellan FC's industry as football club."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4557,
+  "output_tokens": 379,
+  "usd": 0.000645,
+  "ms": 1807,
+  "cached": false
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/kestrel-footwear.html",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "kestrelfoo.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "kestrelfoo.example",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Mara Bellini; Last modified: 2025-09-30"
+     }
+    ],
+    "why": "Source S4 gives the domain kestrelfoo.example for Kestrel Footwear."
+   },
+   {
+    "id": "s6",
+    "words": "Lukas Brandt",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Lukas Brandt",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Mara Bellini; Last modified: 2025-09-30"
+     }
+    ],
+    "why": "Lukas Brandt is named as primary contact for Kestrel Footwear in S4."
+   },
+   {
+    "id": "s7",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a project name, not a checkable fact."
+   },
+   {
+    "id": "s8",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is only a project name, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5841,
+  "output_tokens": 501,
+  "usd": 0.000835,
+  "ms": 2210,
+  "cached": false
+ }
+}

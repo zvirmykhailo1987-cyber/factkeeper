@@ -1,0 +1,177 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/summer-routes.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Tarn Valley Tourism",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Tarn Valley Tourism",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Client: Tarn Valley Tourism"
+     }
+    ],
+    "why": "Order confirmation names the client directly."
+   },
+   {
+    "id": "s2",
+    "words": "Henrik Solberg",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Henrik Solberg",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     }
+    ],
+    "why": "CRM lists Henrik Solberg as owner of Tarn Valley Tourism."
+   },
+   {
+    "id": "s3",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states an account status of active."
+   },
+   {
+    "id": "s4",
+    "words": "2026-03-01",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 March 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Period: 1 March 2026 to 31 October 2026."
+     }
+    ],
+    "why": "Confirmation gives the same start date."
+   },
+   {
+    "id": "s5",
+    "words": "2026-10-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 October 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Period: 1 March 2026 to 31 October 2026."
+     }
+    ],
+    "why": "Confirmation gives the same end date."
+   },
+   {
+    "id": "s6a",
+    "words": "Eight",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "10",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "- Tarn Valley: they want 10 guides now instead of 8, signed off by Camille on Friday. Same price per guide."
+     },
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide."
+     }
+    ],
+    "why": "Later weekly note raised the guide count from 8 to 10."
+   },
+   {
+    "id": "s6b",
+    "words": "€3,100",
+    "kind": "rate",
+    "verdict": "contradicted",
+    "value": "EUR 2,900",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "We confirm your order for 8 route guides including drone footage at EUR 2,900 per guide."
+     }
+    ],
+    "why": "Confirmation prices each guide at EUR 2,900, not 3,100."
+   },
+   {
+    "id": "s7",
+    "words": "20%",
+    "kind": "deposit",
+    "verdict": "supported",
+    "value": "A deposit of 20% is due on signature.",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "A deposit of 20% is due on signature."
+     }
+    ],
+    "why": "Confirmation states the 20% deposit on signature."
+   },
+   {
+    "id": "s8",
+    "words": "30%",
+    "kind": "kill_fee",
+    "verdict": "supported",
+    "value": "30% of the price of the guides not yet delivered is payable.",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "If you cancel, 30% of the price of the guides not yet delivered is payable."
+     }
+    ],
+    "why": "Confirmation states the 30% cancellation charge."
+   },
+   {
+    "id": "s9",
+    "words": "Joana Reis",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Joana Reis",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 6,
+      "text": "- Joana moves to Lead Editor as of July."
+     }
+    ],
+    "why": "Weekly note places Joana on the project; no passage names her as editor specifically."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3662,
+  "output_tokens": 1188,
+  "usd": 0.00096,
+  "ms": 4493,
+  "cached": false
+ }
+}

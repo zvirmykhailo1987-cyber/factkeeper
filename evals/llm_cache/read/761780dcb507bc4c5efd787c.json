@@ -1,0 +1,58 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/rates.csv",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "3200",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "3200",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Callum, the board signed it off last night. From April we pay £3,200 a month rather than £2,900 and you add the women's show. Thanks for waiting."
+     }
+    ],
+    "why": "Monthly fee was £2,900 at signing, then raised to £3,200 from April 2026."
+   },
+   {
+    "id": "s1",
+    "words": "Callum Drew",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Callum Drew",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Company: Bexmoor Rugby; Website: bexmoorrugby.example; Relationship owner: Callum Drew; Stage: Active; Changed: 2026-04-02"
+     }
+    ],
+    "why": "Callum Drew is the relationship owner for Bexmoor Rugby."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2777,
+  "output_tokens": 310,
+  "usd": 0.000433,
+  "ms": 2224,
+  "cached": false
+ }
+}

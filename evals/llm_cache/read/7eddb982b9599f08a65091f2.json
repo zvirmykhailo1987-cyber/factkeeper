@@ -1,0 +1,72 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/agreements/skeld-extension.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/inbox/skeld-posts.eml",
+  "sources/minutes/2026-05-04.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Skeld HK",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A heading naming a client, no fact stated."
+   },
+   {
+    "id": "s2",
+    "words": "Baltic Handball Cup",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A heading naming an event, no fact stated."
+   },
+   {
+    "id": "s4",
+    "words": "What things cost",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A section heading, no fact stated."
+   },
+   {
+    "id": "s5",
+    "words": "People",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A section heading, no fact stated."
+   },
+   {
+    "id": "s6",
+    "words": "Agreed rules",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A section heading, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2929,
+  "output_tokens": 322,
+  "usd": 0.009078,
+  "ms": 3123,
+  "cached": false
+ }
+}

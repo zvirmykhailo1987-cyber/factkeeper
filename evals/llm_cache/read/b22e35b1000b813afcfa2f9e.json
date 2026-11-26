@@ -1,0 +1,74 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/team.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-02-27 ninth.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Head of Live",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Head of Live",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "Salma stays Head of Live, Oskar stays Account Manager."
+     }
+    ],
+    "why": "Note confirms Salma Idris is Head of Live."
+   },
+   {
+    "id": "s2",
+    "words": "Account Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Account Manager",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "Salma stays Head of Live, Oskar stays Account Manager."
+     }
+    ],
+    "why": "Note confirms Oskar Lund is Account Manager."
+   },
+   {
+    "id": "s3",
+    "words": "Vision Mixer",
+    "kind": "role",
+    "verdict": "contradicted",
+    "value": "Technical Director",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "Milo Brandt is now Technical Director."
+     }
+    ],
+    "why": "Milo Brandt was promoted to Technical Director on 1 July 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3389,
+  "output_tokens": 341,
+  "usd": 0.000509,
+  "ms": 1712,
+  "cached": false
+ }
+}

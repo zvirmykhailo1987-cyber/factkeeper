@@ -1,0 +1,157 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/tarn-podcast.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Tarn Triathlon",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Tarn Triathlon",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Opportunity: Tarn Triathlon podcast; Account: Tarn Triathlon; Phase: Won; Amount: 16500; Currency: GBP; Responsible: Eirik Dahl; Modified: 2026-04-23"
+     }
+    ],
+    "why": "Client named in the CRM opportunity record."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the account status; CRM only shows the deal as Won."
+   },
+   {
+    "id": "s3",
+    "words": "1 May 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 May 2026",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead."
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "Works for us. Please proceed."
+     }
+    ],
+    "why": "Start date in the proposal Moira accepted."
+   },
+   {
+    "id": "s4",
+    "words": "GBP 1,800",
+    "kind": "rate",
+    "verdict": "contradicted",
+    "value": "GBP 1,650",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead."
+     },
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Opportunity: Tarn Triathlon podcast; Account: Tarn Triathlon; Phase: Won; Amount: 16500; Currency: GBP; Responsible: Eirik Dahl; Modified: 2026-04-23"
+     }
+    ],
+    "why": "Accepted proposal gives GBP 1,650 per episode, not 1,800."
+   },
+   {
+    "id": "s4b",
+    "words": "10 episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "ten episodes",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead."
+     }
+    ],
+    "why": "Ten episodes in the accepted proposal."
+   },
+   {
+    "id": "s5a",
+    "words": "Eirik",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Eirik Dahl",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead."
+     }
+    ],
+    "why": "Eirik named as producer and account lead."
+   },
+   {
+    "id": "s5b",
+    "words": "Moira Keane",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Moira Keane",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 4,
+      "text": "Subject: RE: Tarn Triathlon podcast"
+     },
+     {
+      "source": "S6",
+      "line": 1,
+      "text": "From: Moira Keane <moira@tarntri.example>"
+     }
+    ],
+    "why": "Moira Keane writes the client-side reply."
+   },
+   {
+    "id": "s6",
+    "words": "14 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "14 days",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 17,
+      "text": "Moira, here is our proposal for the Tarn Triathlon podcast: ten episodes at GBP 1,650 an episode, starting 1 May 2026 and done by 30 April 2027. You pay each invoice within 14 days. I'd be your producer and account lead."
+     }
+    ],
+    "why": "Payment within 14 days in the accepted proposal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3629,
+  "output_tokens": 1402,
+  "usd": 0.001064,
+  "ms": 5238,
+  "cached": false
+ }
+}

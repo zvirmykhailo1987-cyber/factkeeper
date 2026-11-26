@@ -1,0 +1,53 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-enery-drinks.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 13,
+      "text": "Deal ID: TM-2026-031; Deal: Lumen Energy Drinks Training Clips; Account: Lumen Energy Drinks; Stage: Closed won; Amount (EUR): 33000; Owner: Tomas Reyes; Close date: 2025-05-27; Last modified: 2026-10-07"
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks Ltd."
+     }
+    ],
+    "why": "Closed-won deal and signed order form show Lumen is a client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4981,
+  "output_tokens": 254,
+  "usd": 0.012502,
+  "ms": 2967,
+  "cached": false
+ }
+}

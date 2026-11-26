@@ -1,0 +1,38 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Velmora Bikes",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Bare name only; no checkable claim is made."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3607,
+  "output_tokens": 77,
+  "usd": 0.007984,
+  "ms": 2056,
+  "cached": false
+ }
+}

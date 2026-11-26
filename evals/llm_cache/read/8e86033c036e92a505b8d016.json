@@ -1,0 +1,55 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/dugout-diaries.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lena Ostrowska",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given for 'owner'; Lena owns Aurora Mobile/Extra Time, but the statement is unspecified."
+   },
+   {
+    "id": "s2",
+    "words": "on air since January 2026",
+    "kind": "start",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Dugout Diaries' launch date; only cancellation and poor numbers appear."
+   },
+   {
+    "id": "s3",
+    "words": "No sponsor yet",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a sponsor, or its absence, for Dugout Diaries."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2990,
+  "output_tokens": 261,
+  "usd": 0.00859,
+  "ms": 2938,
+  "cached": false
+ }
+}

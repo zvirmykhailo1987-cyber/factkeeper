@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/camera-checklist.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Batteries, cards, tripod, rain cover.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Checklist of equipment items, not a factual claim about a deal or person."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2173,
+  "output_tokens": 94,
+  "usd": 0.000264,
+  "ms": 1669,
+  "cached": false
+ }
+}

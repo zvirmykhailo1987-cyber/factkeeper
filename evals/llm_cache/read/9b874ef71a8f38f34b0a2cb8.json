@@ -1,0 +1,151 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/granata-tennis-academy.html",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Account type label; no source states the account type."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive statement with no checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "granataaca.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "granataaca.example",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 2,
+      "text": "Account: Granata Tennis Academy GmbH; Domain: granataaca.example; Industry: tennis school; Primary contact: Diego Salas; Account owner: Piotr Zielak; Last modified: 2026-03-30"
+     }
+    ],
+    "why": "CRM record gives the same domain."
+   },
+   {
+    "id": "s4",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S16",
+      "line": 10,
+      "text": "We would inform you that Mara Bellini has been appointed account manager for Granata Tennis Academy Social Retainer."
+     },
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Deal ID: TM-2026-013; Deal: Granata Tennis Academy Social Retainer; Account: Granata Tennis Academy; Stage: Closed won; Amount (EUR): 6500; Owner: Mara Bellini; Close date: 2024-12-13; Last modified: 2026-06-29"
+     }
+    ],
+    "why": "Mara Bellini was account manager per June 2026 email; older CRM agreed. Current owner per S13 is Piotr Zielak."
+   },
+   {
+    "id": "s5",
+    "words": "Diego Salas",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Diego Salas",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 10,
+      "text": "Sofia Marchetti has moved on from Granata Tennis Academy, so our point of contact from now on is Diego Salas."
+     }
+    ],
+    "why": "March 2026 email names Diego Salas as point of contact."
+   },
+   {
+    "id": "s6",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source states the account's status."
+   },
+   {
+    "id": "s7",
+    "words": "Granata Tennis Academy Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Granata Tennis Academy Social Retainer",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Project: Granata Tennis Academy Social Retainer"
+     }
+    ],
+    "why": "Contract names this project."
+   },
+   {
+    "id": "s8",
+    "words": "6500",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "6500",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Deal ID: TM-2026-013; Deal: Granata Tennis Academy Social Retainer; Account: Granata Tennis Academy; Stage: Closed won; Amount (EUR): 6500; Owner: Mara Bellini; Close date: 2024-12-13; Last modified: 2026-06-29"
+     }
+    ],
+    "why": "Deal amount 6500 EUR matches contract monthly fee."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7872,
+  "output_tokens": 1056,
+  "usd": 0.001315,
+  "ms": 3994,
+  "cached": false
+ }
+}

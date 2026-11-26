@@ -1,0 +1,150 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/gravel-diaries.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "A magazine series about gravel racing that Morrow Bikes finances.",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Morrow Bikes engages Paperlane to produce the magazine series \"Gravel Diaries\"",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Morrow Bikes engages Paperlane to produce the magazine series \"Gravel Diaries\"."
+     }
+    ],
+    "why": "Morrow engages and pays for the series; gravel topic follows from the title."
+   },
+   {
+    "id": "s4",
+    "words": "three weeks before print",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a copy deadline."
+   },
+   {
+    "id": "s5",
+    "words": "3 April 2026",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives first issue date."
+   },
+   {
+    "id": "s5",
+    "words": "February 2027",
+    "kind": "delivery",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Only engagement end date given, not the last issue's planned date."
+   },
+   {
+    "id": "s6",
+    "words": "Agnes Pohl",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Agnes Pohl",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Project: Gravel Diaries; Client: Morrow Bikes; Status: running; Responsible: Agnes Pohl; Modified: 2026-03-01"
+     }
+    ],
+    "why": "Agnes Pohl is listed as responsible for Gravel Diaries."
+   },
+   {
+    "id": "s7",
+    "words": "Teddy Okoye",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Bea Lund",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Teddy Okoye is responsible at Morrow."
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "Friday is my last day at Morrow Bikes. Please send everything about Gravel Diaries to Bea Lund from now on, she is taking my place."
+     }
+    ],
+    "why": "Teddy left Morrow; Bea Lund took his place."
+   },
+   {
+    "id": "s8",
+    "words": "12 January 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "12 January 2026",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "The engagement starts on 12 January 2026 and ends on 28 February 2027."
+     }
+    ],
+    "why": "Start date matches the letter of engagement."
+   },
+   {
+    "id": "s8",
+    "words": "28 February 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "28 February 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "The engagement starts on 12 January 2026 and ends on 28 February 2027."
+     }
+    ],
+    "why": "End date matches the letter of engagement."
+   },
+   {
+    "id": "s9",
+    "words": "It's in full swing.",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "running",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Project: Gravel Diaries; Client: Morrow Bikes; Status: running; Responsible: Agnes Pohl; Modified: 2026-03-01"
+     }
+    ],
+    "why": "Status is running; no later passage changes it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3334,
+  "output_tokens": 1061,
+  "usd": 0.017278,
+  "ms": 6491,
+  "cached": false
+ }
+}

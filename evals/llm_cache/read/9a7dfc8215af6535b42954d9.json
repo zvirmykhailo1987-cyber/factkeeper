@@ -1,0 +1,142 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/northgate-athletics.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-031-amendment-2026-02-18.md",
+  "sources/contracts/TM-2026-031-amendment-2026-03-30.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-northgate-athletics-brand-film.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-04-25-036-halvorsen-cup-brand-film-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-09-07-035-halvorsen-cup-brand-film.eml",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Northgate Athletics Ltd",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Northgate Athletics Ltd",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Northgate Athletics Ltd."
+     }
+    ],
+    "why": "Company name confirmed in order form; athletics club industry in S7."
+   },
+   {
+    "id": "s1b",
+    "words": "athletics club",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "athletics club",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "Account: Northgate Athletics Ltd; Domain: northgateath.example; Industry: athletics club; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-09-26"
+     }
+    ],
+    "why": "CRM lists industry as athletics club."
+   },
+   {
+    "id": "s2",
+    "words": "northgateath.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "northgateath.example",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "Account: Northgate Athletics Ltd; Domain: northgateath.example; Industry: athletics club; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-09-26"
+     }
+    ],
+    "why": "Domain listed for Northgate Athletics in CRM."
+   },
+   {
+    "id": "s3",
+    "words": "Tomas Reyes",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Tomas Reyes",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 10,
+      "text": "Account: Northgate Athletics Ltd; Domain: northgateath.example; Industry: athletics club; Primary contact: Tessa Quinn; Account owner: Tomas Reyes; Last modified: 2025-09-26"
+     }
+    ],
+    "why": "Tomas Reyes is account owner for Northgate Athletics."
+   },
+   {
+    "id": "s4",
+    "words": "Tessa Quinn",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Tessa Quinn",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 16,
+      "text": "| Client contact | Tessa Quinn |"
+     }
+    ],
+    "why": "Order form names Tessa Quinn as client contact."
+   },
+   {
+    "id": "s5",
+    "words": "It is running at the moment.",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Current status of the account is not stated in the passages."
+   },
+   {
+    "id": "s6",
+    "words": "Northgate Athletics Brand Film",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Northgate Athletics Brand Film",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "| Project | Northgate Athletics Brand Film |"
+     }
+    ],
+    "why": "Project name confirmed in order form."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7394,
+  "output_tokens": 934,
+  "usd": 0.001206,
+  "ms": 3946,
+  "cached": false
+ }
+}

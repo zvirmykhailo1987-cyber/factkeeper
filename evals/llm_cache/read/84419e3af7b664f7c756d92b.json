@@ -1,0 +1,152 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-matchday-live.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-03-11-042-northgate-athletics-brand-film.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-12-043-northgate-athletics-brand-film-a-thought.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "two weeks from receipt of invoice",
+    "quotes": [
+     {
+      "source": "S22",
+      "line": 8,
+      "text": "We confirm the amended payment terms for Lumen Energy Drinks Matchday Live: two weeks from receipt of invoice."
+     }
+    ],
+    "why": "Amended payment terms in S22 replace the earlier 30 days; the statement's value is outdated."
+   },
+   {
+    "id": "s6",
+    "words": "Tomas Reyes",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Owen Brightwell",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "Deal ID: TM-2026-025; Deal: Lumen Energy Drinks Matchday Live; Account: Lumen Energy Drinks; Stage: Terminated; Amount (EUR): 66000; Owner: Owen Brightwell; Close date: 2025-06-21; Last modified: 2026-09-21"
+     }
+    ],
+    "why": "CRM lists Owen Brightwell as owner of this deal, not Tomas Reyes."
+   },
+   {
+    "id": "s7",
+    "words": "live",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "Terminated",
+    "quotes": [
+     {
+      "source": "S28",
+      "line": 10,
+      "text": "unfortunately Lumen Energy Drinks gave notice today and the contract for Lumen Energy Drinks Matchday Live is terminated."
+     }
+    ],
+    "why": "The contract was terminated per the September 2026 mail; stage is no longer live."
+   },
+   {
+    "id": "s8",
+    "words": "21 Jun 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "21 Jun 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "Confirmed from our side, let's do it."
+     },
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "Close date: 2025-06-21"
+     }
+    ],
+    "why": "Client confirmed the offer by mail on 21 June 2025, matching the close date."
+   },
+   {
+    "id": "s9",
+    "words": "Agnes Kowal",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Agnes Kowal",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Agnes Kowal; Account owner: Owen Brightwell; Last modified: 2025-10-06"
+     }
+    ],
+    "why": "Agnes Kowal is listed as primary client contact for Lumen Energy Drinks."
+   },
+   {
+    "id": "s10",
+    "words": "15/07/2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "15 July 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "as discussed, our offer for the Lumen Energy Drinks Matchday Live: 17 events, fee 61k EUR/year, running from July 15, 2025 to 14 Jul 2027. Payment 30 days after invoice."
+     }
+    ],
+    "why": "Offer accepted by S3 states running from July 15, 2025; same date as 15/07/2025."
+   },
+   {
+    "id": "s11",
+    "words": "Lumen Energy Drinks",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link to a related account page; not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8772,
+  "output_tokens": 1100,
+  "usd": 0.001427,
+  "ms": 4450,
+  "cached": false
+ }
+}

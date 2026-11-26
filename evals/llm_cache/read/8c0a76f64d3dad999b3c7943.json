@@ -1,0 +1,80 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/marlow-and-finch.md",
+  "sources/contracts/grand-canal.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Teo Marin",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Client: Grand Canal Swim; Contact person: Ottavia Zanetti; Account lead: Teo Marin; State: customer (active); Touched: 2026-05-07"
+     },
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series."
+     }
+    ],
+    "why": "Statement has no subject; Teo leads some accounts, Grand Canal moved to Gaspard."
+   },
+   {
+    "id": "s3",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     },
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency."
+     }
+    ],
+    "why": "Subject missing; for Marlow & Finch, lead status was superseded by loss."
+   },
+   {
+    "id": "s4",
+    "words": "14 January",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a first call date for Marlow and Finch."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2746,
+  "output_tokens": 556,
+  "usd": 0.011052,
+  "ms": 4074,
+  "cached": false
+ }
+}

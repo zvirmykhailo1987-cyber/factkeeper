@@ -1,0 +1,79 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/team.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Tomas Riha, Producer",
+    "kind": "role",
+    "verdict": "contradicted",
+    "value": "Head of Audio",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 5,
+      "text": "Lena leaves at the end of September, Tomas becomes Head of Audio on 1 October."
+     }
+    ],
+    "why": "Tomas becomes Head of Audio from 1 October; no source calls him Producer."
+   },
+   {
+    "id": "s4",
+    "words": "Dev Kapoor, Host",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Marnie Cole hosts from episode 12",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "- host: Dev Kapoor"
+     },
+     {
+      "source": "S8",
+      "line": 6,
+      "text": "morning all, quick one: Dev is done with Deep End after ep 11, Marnie Cole hosts from episode 12. Grace is happy with that."
+     }
+    ],
+    "why": "Dev hosted Deep End until episode 11; Marnie Cole replaces him."
+   },
+   {
+    "id": "s5",
+    "words": "Lena Voss, Head of Audio",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Tomas becomes Head of Audio on 1 October",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 5,
+      "text": "Lena leaves at the end of September, Tomas becomes Head of Audio on 1 October."
+     }
+    ],
+    "why": "Lena leaves in September; Tomas takes over the role. No source says she held it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3192,
+  "output_tokens": 481,
+  "usd": 0.011194,
+  "ms": 4072,
+  "cached": false
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ferro-city.html",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "client",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Type label, not a checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "Second-division football club",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes the club's division."
+   },
+   {
+    "id": "s3",
+    "words": "forty minutes every other week",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Passages say 26 episodes a season, not show length or frequency."
+   },
+   {
+    "id": "s4",
+    "words": "€96k a year",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "EUR 96,000",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "For this the Club pays EUR 90,000 annually, net of VAT, in four equal parts."
+     },
+     {
+      "source": "S6",
+      "line": 3,
+      "text": "Starting with the 2026/27 season the annual price goes up by 6,000 to EUR 96,000. Nothing else changes."
+     }
+    ],
+    "why": "Side letter raised 90,000 to 96,000 from 2026/27; statement's value is current."
+   },
+   {
+    "id": "s4b",
+    "words": "invoiced quarterly",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "four equal parts",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "For this the Club pays EUR 90,000 annually, net of VAT, in four equal parts."
+     }
+    ],
+    "why": "Four equal parts a year matches quarterly invoicing; the older base price was 90,000."
+   },
+   {
+    "id": "s5",
+    "words": "until the end of June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "The agreement covers the seasons 2025/26 and 2026/27 and therefore comes to an end on 30 June 2027."
+     }
+    ],
+    "why": "Production agreement ends 30 June 2027; no later change found."
+   },
+   {
+    "id": "s6a",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Yusuf Demirel",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Paula Ricci acts for the Club and Yusuf Demirel acts for us."
+     }
+    ],
+    "why": "Yusuf is named as the studio's account lead on this contract."
+   },
+   {
+    "id": "s6b",
+    "words": "Paula Ricci",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Paula Ricci",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "Paula Ricci acts for the Club and Yusuf Demirel acts for us."
+     }
+    ],
+    "why": "Paula Ricci is named as the club's contact."
+   },
+   {
+    "id": "s7",
+    "words": "26 shows a season",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "twenty-six (26) episodes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "We produce twenty-six (26) episodes of the fan magazine show in each season."
+     }
+    ],
+    "why": "Production agreement states 26 episodes per season."
+   },
+   {
+    "id": "s8",
+    "words": "Italy and nowhere else",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "Italy only",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "The Club may show the programme in Italy only."
+     }
+    ],
+    "why": "Agreement limits showing to Italy only."
+   },
+   {
+    "id": "s9",
+    "words": "running fine",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Subjective status; no passage states it."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3522,
+  "output_tokens": 1175,
+  "usd": 0.00094,
+  "ms": 4770,
+  "cached": false
+ }
+}

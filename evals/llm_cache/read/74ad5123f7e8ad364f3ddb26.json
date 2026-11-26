@@ -1,0 +1,50 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-highlights-package.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-12-040-castellan-fc-highlights-package.eml",
+  "sources/email/2026-04-06-038-castellan-fc-highlights-package.eml",
+  "sources/email/2026-07-20-039-tm-2026-030-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-08-07-041-castellan-fc-highlights-package.eml",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "EUR 7,500",
+    "kind": "bonus",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a bonus of EUR 7,500 for this deal."
+   },
+   {
+    "id": "s14",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label, a 'See also' link, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4437,
+  "output_tokens": 157,
+  "usd": 0.000522,
+  "ms": 1337,
+  "cached": false
+ }
+}

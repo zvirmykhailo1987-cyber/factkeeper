@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/freelancer-onboarding.md",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Send the welcome pack and the safety sheet.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Instruction to send materials, not a fact about the business."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1980,
+  "output_tokens": 87,
+  "usd": 0.000241,
+  "ms": 1069,
+  "cached": false
+ }
+}

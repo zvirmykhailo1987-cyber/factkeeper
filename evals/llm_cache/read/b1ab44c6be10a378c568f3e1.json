@@ -1,0 +1,118 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/accounts/ponte-futsal.md",
+  "sources/contracts/ferro-side-letter.md",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Yusuf Demirel",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Hana Cerna",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 6,
+      "text": "* Ponte Futsal: Yusuf hands it to Hana with immediate effect."
+     },
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| For the studio | Yusuf Demirel |"
+     }
+    ],
+    "why": "Page is about Ponte Futsal; Yusuf handed it to Hana on 28 Sep 2026."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the account's status; Ponte Futsal retainer simply continues."
+   },
+   {
+    "id": "s3",
+    "words": "Rui Teles",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Rui Teles",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "| For the club | Rui Teles |"
+     },
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "Rui signed the change on Monday."
+     }
+    ],
+    "why": "Rui Teles is the club's person and still signed in Jan 2026."
+   },
+   {
+    "id": "s4",
+    "words": "1,250 EUR/mo",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "1,400",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it."
+     },
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "| Monthly retainer | EUR 1,250 |"
+     }
+    ],
+    "why": "Retainer raised to 1,400 per month since January 2026."
+   },
+   {
+    "id": "s4",
+    "words": "15 posts monthly",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "20",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 8,
+      "text": "since January Ponte Futsal is on 1,400 a month instead of 1,250 and gets 20 posts for it."
+     },
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "| Posts per month | 15 |"
+     }
+    ],
+    "why": "Posts per month raised from 15 to 20 since January 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3548,
+  "output_tokens": 708,
+  "usd": 0.014176,
+  "ms": 5024,
+  "cached": false
+ }
+}

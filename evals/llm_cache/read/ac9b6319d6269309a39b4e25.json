@@ -1,0 +1,88 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s12",
+    "words": "28th May 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 28th day of May 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Reference: TM-2026-011"
+     },
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "dated the 28th day of May 2025"
+     }
+    ],
+    "why": "S2 is dated 28 May 2025; S2 is the Highlights Package contract, matching the statement's title."
+   },
+   {
+    "id": "s13",
+    "words": "36 matches",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "29 matches",
+    "quotes": [
+     {
+      "source": "S10",
+      "line": 7,
+      "text": "1. The services shall comprise 29 matches instead of 23 fixtures."
+     },
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "2. Scope. The producer shall deliver 23 matches during the term."
+     }
+    ],
+    "why": "The later amendment sets scope at 29 matches; 36 applies to the Castellan FC deal, not Veltrino."
+   },
+   {
+    "id": "s14",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A 'See also' link label, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6182,
+  "output_tokens": 404,
+  "usd": 0.00082,
+  "ms": 2553,
+  "cached": false
+ }
+}

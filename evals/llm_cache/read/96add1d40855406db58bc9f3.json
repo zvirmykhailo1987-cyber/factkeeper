@@ -1,0 +1,96 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/harbour-half.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-04-20.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Swim race organiser",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source describes Harbour Half's business as a swim race organiser."
+   },
+   {
+    "id": "s2",
+    "words": "Aoife",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Aoife Brennan",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Owner: Aoife Brennan"
+     }
+    ],
+    "why": "Account table lists Aoife Brennan as owner of Harbour Half."
+   },
+   {
+    "id": "s3",
+    "words": "Grace Tennant",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Grace Tennant",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Primary contact: Grace Tennant"
+     }
+    ],
+    "why": "Account table names Grace Tennant as primary contact; job title not given in sources."
+   },
+   {
+    "id": "s4",
+    "words": "active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Stage: Active"
+     }
+    ],
+    "why": "Account table records Harbour Half's stage as Active."
+   },
+   {
+    "id": "s5",
+    "words": "within 14 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "14 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "- invoices are settled within 14 days"
+     }
+    ],
+    "why": "Production agreement says invoices are settled within 14 days."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2910,
+  "output_tokens": 486,
+  "usd": 0.000534,
+  "ms": 2706,
+  "cached": false
+ }
+}

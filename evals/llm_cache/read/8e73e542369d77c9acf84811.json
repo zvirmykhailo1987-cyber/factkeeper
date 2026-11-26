@@ -1,0 +1,58 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/curling-news.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/contracts/NR-2026-04.md",
+  "sources/contracts/curling.txt",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/curling.eml",
+  "sources/email/skerry.eml",
+  "sources/email/tarn-thread.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Copperhill Curling",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Names the client only; no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "won",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "not continued in 2027; notice given",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Opportunity: Copperhill Curling newsletter; Account: Copperhill Curling; Phase: Won; Amount: 114000; Currency: SEK; Responsible: Sunniva Moe; Modified: 2025-12-20"
+     },
+     {
+      "source": "S9",
+      "line": 8,
+      "text": "We will not continue the Copperhill Curling newsletter in 2027 and hereby give notice, so December is the last issue."
+     }
+    ],
+    "why": "Won earlier, but the client later gave notice and ends the deal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3710,
+  "output_tokens": 302,
+  "usd": 0.01044,
+  "ms": 3287,
+  "cached": false
+ }
+}

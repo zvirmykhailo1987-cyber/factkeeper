@@ -1,0 +1,108 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-matchday-live.html",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-16-018-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s6",
+    "words": "Samir Okafor",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Samir Okafor",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "On the producer's side: Samir Okafor, who is responsible for the account."
+     }
+    ],
+    "why": "Contract names Samir Okafor as producer's account lead."
+   },
+   {
+    "id": "s7",
+    "words": "running",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Status of the deal is not given in any passage."
+   },
+   {
+    "id": "s8",
+    "words": "€ 72,000 a year",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "EUR 81,000.00 p.a.",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays EUR 72,000.00 per annum. Payment is due 45 days after the date of invoice."
+     },
+     {
+      "source": "S17",
+      "line": 7,
+      "text": "1. In section 3, \"€72,000 annually\" is deleted and replaced with \"EUR 81,000.00 p.a.\"."
+     }
+    ],
+    "why": "Original 72,000 was replaced by amendment to 81,000 per annum."
+   },
+   {
+    "id": "s9",
+    "words": "45 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "45 days",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays EUR 72,000.00 per annum. Payment is due 45 days after the date of invoice."
+     }
+    ],
+    "why": "Contract states payment due 45 days after invoice."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8362,
+  "output_tokens": 523,
+  "usd": 0.001098,
+  "ms": 2924,
+  "cached": false
+ }
+}

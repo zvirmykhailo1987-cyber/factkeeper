@@ -1,0 +1,168 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ardennes-wheelers.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Priya Anand",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Priya Anand",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Ardennes Wheelers; Stage: Customer; Owner: Priya Anand; Primary contact: Luc Delvaux; Last modified: 2026-01-12"
+     }
+    ],
+    "why": "CRM table lists Priya Anand as owner of Ardennes Wheelers."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Sources give stage 'Customer' but no 'active' status."
+   },
+   {
+    "id": "s3",
+    "words": "Luc Delvaux",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Sofie Maes",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 8,
+      "text": "Luc has retired at the end of August, I look after media at the federation from now on. Looking forward to working together."
+     },
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "4. Contact for the federation: Mr Luc Delvaux. Account lead at Cobble & Crown: Ms Priya Anand."
+     }
+    ],
+    "why": "Luc Delvaux retired; Sofie Maes now handles media at the federation."
+   },
+   {
+    "id": "s4",
+    "words": "since the 2024 season",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2024-01-11",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Between Cobble & Crown BV and Ardennes Wheelers ASBL, dated 11 January 2024."
+     }
+    ],
+    "why": "Agreement dated January 2024, consistent with the 2024 season start."
+   },
+   {
+    "id": "s5",
+    "words": "14 race reports per season",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "fourteen (14) races per season",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "1. Cobble & Crown covers fourteen (14) races per season and publishes a report on each."
+     }
+    ],
+    "why": "Agreement states fourteen races per season with a report each."
+   },
+   {
+    "id": "s6",
+    "words": "2,400 euros a month",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "2,400 a month",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "the board said yes to your 2,400 a month from January. Payment: our new treasurer wants 30 days instead of 21, I told him that is fine with you as we said on the phone."
+     }
+    ],
+    "why": "Mail confirms board accepted 2,400 a month from January 2026."
+   },
+   {
+    "id": "s7",
+    "words": "net 21",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "the board said yes to your 2,400 a month from January. Payment: our new treasurer wants 30 days instead of 21, I told him that is fine with you as we said on the phone."
+     },
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "2. The fee is EUR 2,150 per month, excluding VAT, invoiced at the end of each month and payable within 21 days."
+     }
+    ],
+    "why": "Payment terms changed from 21 days to 30 days in December 2025."
+   },
+   {
+    "id": "s8",
+    "words": "renews every January",
+    "kind": "renewal",
+    "verdict": "supported",
+    "value": "renewed each year for twelve months",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement runs until 31 December 2024 and is renewed each year for twelve months unless ended with three months' written notice."
+     }
+    ],
+    "why": "Agreement renews yearly for twelve months, ending 31 December, so January renewal."
+   },
+   {
+    "id": "s9",
+    "words": "three months' notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "three months' written notice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement runs until 31 December 2024 and is renewed each year for twelve months unless ended with three months' written notice."
+     }
+    ],
+    "why": "Agreement requires three months' written notice to end."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3831,
+  "output_tokens": 1311,
+  "usd": 0.001039,
+  "ms": 4856,
+  "cached": false
+ }
+}

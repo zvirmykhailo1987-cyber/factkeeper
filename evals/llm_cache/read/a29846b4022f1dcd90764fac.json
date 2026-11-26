@@ -1,0 +1,99 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/northgate-athletics-highlights-package.md",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s8",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading-style statement with no concrete fact asserted."
+   },
+   {
+    "id": "s9",
+    "words": "30",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "30",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 12,
+      "text": "It has been agreed that the Northgate Athletics Highlights Package will comprise 30 fixtures."
+     }
+    ],
+    "why": "Newer agreed passage states 30 fixtures, superseding the 32 in S2."
+   },
+   {
+    "id": "s10",
+    "words": "3 months",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "90 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on 15 May 2025 and continues until May 14, 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     }
+    ],
+    "why": "Contract states 90 days notice, not 3 months; no passage gives 3 months."
+   },
+   {
+    "id": "s11",
+    "words": "2025-04-29",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "April 29, 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "dated April 29, 2025"
+     }
+    ],
+    "why": "Contract is dated April 29, 2025, matching the statement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8166,
+  "output_tokens": 449,
+  "usd": 0.001041,
+  "ms": 2668,
+  "cached": false
+ }
+}

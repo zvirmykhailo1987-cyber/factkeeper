@@ -1,0 +1,91 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energy-drinks.md",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Agnes Kowal",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Agnes Kowal",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 16,
+      "text": "| Client contact | Agnes Kowal |"
+     },
+     {
+      "source": "S5",
+      "line": 7,
+      "text": "Account: Lumen Energy Drinks; Domain: lumendri.example; Industry: sponsor brand; Primary contact: Agnes Kowal; Account owner: Owen Brightwell; Last modified: 2025-10-06"
+     }
+    ],
+    "why": "Client contact for Lumen Energy Drinks is Agnes Kowal in order form and CRM."
+   },
+   {
+    "id": "s6",
+    "words": "Lumen Energy Drinks Matchday Live",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Matchday Live",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 4,
+      "text": "Subject: Lumen Energy Drinks Matchday Live - our offer"
+     }
+    ],
+    "why": "Project name appears as a Lumen Energy Drinks product in sources; relation to See also is a navigation link."
+   },
+   {
+    "id": "s7",
+    "words": "Lumen Energy Drinks Podcast",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Podcast",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "| Project | Lumen Energy Drinks Podcast |"
+     }
+    ],
+    "why": "Project name Lumen Energy Drinks Podcast appears in the order form."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6727,
+  "output_tokens": 516,
+  "usd": 0.000931,
+  "ms": 2808,
+  "cached": false
+ }
+}

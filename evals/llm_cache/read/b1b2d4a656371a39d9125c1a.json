@@ -1,0 +1,193 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "Mara Bellini",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Mara Bellini",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 17,
+      "text": "| Account manager | Mara Bellini |"
+     }
+    ],
+    "why": "Order form names Mara Bellini as account manager."
+   },
+   {
+    "id": "s6",
+    "words": "31 December 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 Dec 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "| Term | 1 Jul 25 - 31 Dec 2026 |"
+     }
+    ],
+    "why": "Order form term ends 31 Dec 2026; no later change found."
+   },
+   {
+    "id": "s7",
+    "words": "2025-06-21",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "the 21st day of June 2025",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "| Signed | the 21st day of June 2025 |"
+     }
+    ],
+    "why": "Order form signed 21 June 2025."
+   },
+   {
+    "id": "s8",
+    "words": "Dario Conti",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Dario Conti",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 16,
+      "text": "| Client contact | Dario Conti |"
+     }
+    ],
+    "why": "Order form lists Dario Conti as client contact."
+   },
+   {
+    "id": "s9",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "30 days net",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "| Payment terms | 30 days net |"
+     },
+     {
+      "source": "S16",
+      "line": 7,
+      "text": "1. Invoices are payable within 60 days, instead of 30 days, from receipt of the invoice."
+     }
+    ],
+    "why": "Amendment of 2 March 2026 changed 30 days to 60 days; statement is current."
+   },
+   {
+    "id": "s10",
+    "words": "1 July 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 Jul 25",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "| Term | 1 Jul 25 - 31 Dec 2026 |"
+     }
+    ],
+    "why": "Order form term starts 1 July 2025."
+   },
+   {
+    "id": "s11",
+    "words": "30 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "thirty (30) days",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 15,
+      "text": "| Notice period | thirty (30) days |"
+     }
+    ],
+    "why": "Order form notice period is thirty days."
+   },
+   {
+    "id": "s12",
+    "words": "€44.000 p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "€44,000 per annum",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "| Fee | €44,000 per annum |"
+     }
+    ],
+    "why": "Fee was later not changed; S4 agrees, but no newer change found, so supported instead."
+   },
+   {
+    "id": "s13",
+    "words": "36 fixtures",
+    "kind": "count",
+    "verdict": "stale",
+    "value": "36 fixtures",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 14,
+      "text": "| Deliverables | 34 matches |"
+     },
+     {
+      "source": "S18",
+      "line": 7,
+      "text": "1. The scope is changed from 34 fixtures to 36 fixtures."
+     }
+    ],
+    "why": "April 2026 amendment changed scope from 34 to 36 fixtures."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8614,
+  "output_tokens": 1079,
+  "usd": 0.001401,
+  "ms": 4409,
+  "cached": false
+ }
+}

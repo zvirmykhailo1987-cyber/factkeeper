@@ -1,0 +1,251 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/orchard-tennis-week.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "ten-day grass-court tournament",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source describes the tournament's length or surface."
+   },
+   {
+    "id": "s1",
+    "words": "nightly recap show",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "ten (10) recap shows",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Agreement says we supply recap shows and a stadium screen package per edition."
+   },
+   {
+    "id": "s1",
+    "words": "stadium screens package",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "package for the stadium screens",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Agreement lists the stadium screens package as deliverable."
+   },
+   {
+    "id": "s2",
+    "words": "Rosa Lindgren",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Rosa Lindgren",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 2,
+      "text": "Company: Orchard Tennis Week; Website: orchardtennis.example; Relationship owner: Rosa Lindgren; Stage: Active; Changed: 2026-02-01"
+     }
+    ],
+    "why": "CRM lists Rosa Lindgren as relationship owner for Orchard."
+   },
+   {
+    "id": "s2",
+    "words": "since the beginning and still does",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source gives the start of the relationship or confirms it continues."
+   },
+   {
+    "id": "s3",
+    "words": "Pieter Vos",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Pieter Vos",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 17,
+      "text": "**5 People.** Day-to-day matters: for the Organiser, Pieter Vos; for the Studio, Rosa Lindgren."
+     }
+    ],
+    "why": "Agreement names Pieter Vos for day-to-day matters."
+   },
+   {
+    "id": "s4",
+    "words": "12 January 2026",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "12 January 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "THIS AGREEMENT is dated 12 January 2026"
+     }
+    ],
+    "why": "Agreement is dated 12 January 2026."
+   },
+   {
+    "id": "s4",
+    "words": "end of 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2027",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "**1 Term.** This Agreement commences on the date hereof and, unless ended sooner in accordance with clause 6, remains in force until 31 December 2027."
+     }
+    ],
+    "why": "Term runs until 31 December 2027."
+   },
+   {
+    "id": "s5",
+    "words": "186.000 euro",
+    "kind": "rate",
+    "verdict": "contradicted",
+    "value": "EUR 168,000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "**3 Money.** The Organiser shall pay the Studio EUR 168,000 (one hundred and sixty-eight thousand euros) per edition. Fifty per cent falls due upon signature and the remainder within 14 days after the final."
+     }
+    ],
+    "why": "Agreement states EUR 168,000 per edition, not 186,000."
+   },
+   {
+    "id": "s5",
+    "words": "half upon signing and the other half after the final",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "Fifty per cent falls due upon signature and the remainder within 14 days after the final.",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 13,
+      "text": "**3 Money.** The Organiser shall pay the Studio EUR 168,000 (one hundred and sixty-eight thousand euros) per edition. Fifty per cent falls due upon signature and the remainder within 14 days after the final."
+     }
+    ],
+    "why": "Agreement confirms half on signature, remainder after the final."
+   },
+   {
+    "id": "s6",
+    "words": "20 000 EUR",
+    "kind": "kill_fee",
+    "verdict": "supported",
+    "value": "EUR 20,000",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 15,
+      "text": "**4 If it does not happen.** Should an edition be cancelled, the Studio is entitled to a cancellation fee of EUR 20,000."
+     }
+    ],
+    "why": "Agreement sets the cancellation fee at EUR 20,000."
+   },
+   {
+    "id": "s7",
+    "words": "10 recap shows",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "ten (10) recap shows",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Agreement requires ten recap shows per edition."
+   },
+   {
+    "id": "s7",
+    "words": "24 short clips",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "thirty (30) short clips",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "**2 The work.** In respect of every edition of the tournament the Studio shall supply ten (10) recap shows and thirty (30) short clips, together with a package for the stadium screens."
+     }
+    ],
+    "why": "Agreement requires thirty short clips, not twenty-four."
+   },
+   {
+    "id": "s8",
+    "words": "four months' notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "four months' notice",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 19,
+      "text": "**6 Ending it.** Either party may end this Agreement by giving four months' notice in writing."
+     }
+    ],
+    "why": "Agreement allows ending with four months' written notice."
+   },
+   {
+    "id": "s9",
+    "words": "the account is active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 2,
+      "text": "Company: Orchard Tennis Week; Website: orchardtennis.example; Relationship owner: Rosa Lindgren; Stage: Active; Changed: 2026-02-01"
+     }
+    ],
+    "why": "CRM lists Orchard stage as Active."
+   },
+   {
+    "id": "s9",
+    "words": "Things are going well",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Subjective assessment, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4146,
+  "output_tokens": 2142,
+  "usd": 0.001486,
+  "ms": 7333,
+  "cached": false
+ }
+}

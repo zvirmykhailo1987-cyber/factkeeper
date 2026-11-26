@@ -1,0 +1,142 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/race-weekend-film.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes an 'active' status; the CRM only shows Stage: Customer, and the account is unspecified."
+   },
+   {
+    "id": "s5",
+    "words": "12-14 June 2026",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "12-14 June",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+     }
+    ],
+    "why": "Quote proposed shoot 12-14 June; client accepted with 'go for it'."
+   },
+   {
+    "id": "s6",
+    "words": "10 July 2026",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No rough cut date appears in any passage."
+   },
+   {
+    "id": "s8",
+    "words": "1 April 2026 - 30 September 2026",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "1 April",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 16,
+      "text": "> final delivery 28 August. Shoot on 12-14 June. We start 1 April and wrap by the end of September."
+     }
+    ],
+    "why": "Start 1 April and wrap by end of September, accepted by client."
+   },
+   {
+    "id": "s9",
+    "words": "1 film of 18 min",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "one 18 minute film",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Accepted quote specifies one 18 minute film."
+   },
+   {
+    "id": "s9",
+    "words": "6 cutdowns",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "six cutdowns",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Accepted quote specifies six cutdowns."
+   },
+   {
+    "id": "s10",
+    "words": "Benelux and France",
+    "kind": "territory",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "> Usage would be Benelux only, non-exclusive."
+     },
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "Hi Priya, would it be possible to include France in the usage? Our dealer there keeps asking. Let me know what it would cost."
+     }
+    ],
+    "why": "France was only asked about; no passage shows it was agreed."
+   },
+   {
+    "id": "s10",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "> Usage would be Benelux only, non-exclusive."
+     }
+    ],
+    "why": "Accepted quote states non-exclusive usage."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3801,
+  "output_tokens": 948,
+  "usd": 0.017082,
+  "ms": 6907,
+  "cached": false
+ }
+}

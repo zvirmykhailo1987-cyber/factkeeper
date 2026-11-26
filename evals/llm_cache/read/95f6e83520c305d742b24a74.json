@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/people/team.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-16-018-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s9",
+    "words": "Podcast Producer",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Podcast Producer",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "Name: Owen Brightwell; Email: owen.brightwell@tallowmere.example; Role: Podcast Producer; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Staff directory lists Owen Brightwell as Podcast Producer."
+   },
+   {
+    "id": "s9b",
+    "words": "2022",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Owen Brightwell's start year."
+   },
+   {
+    "id": "s10",
+    "words": "Legal Counsel",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Legal Counsel",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 10,
+      "text": "Name: Nadia Verhoeven; Email: nadia.verhoeven@tallowmere.example; Role: Legal Counsel; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Staff directory lists Nadia Verhoeven as Legal Counsel."
+   },
+   {
+    "id": "s10b",
+    "words": "2021",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Nadia Verhoeven's start year."
+   },
+   {
+    "id": "s11",
+    "words": "Account Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Account Manager",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "Name: Samir Okafor; Email: samir.okafor@tallowmere.example; Role: Account Manager; Last modified: 2025-10-04"
+     }
+    ],
+    "why": "Staff directory lists Samir Okafor as Account Manager."
+   },
+   {
+    "id": "s11b",
+    "words": "2022",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Samir Okafor's start year."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8457,
+  "output_tokens": 647,
+  "usd": 0.001169,
+  "ms": 2714,
+  "cached": false
+ }
+}

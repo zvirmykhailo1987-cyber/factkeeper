@@ -1,0 +1,109 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-docuseries.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "1st January 2025",
+    "kind": "start",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given; several deals start 1 January 2025, so which deal is unknown."
+   },
+   {
+    "id": "s4",
+    "words": "125 000 €",
+    "kind": "value",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given; 125,000 matches Docuseries but the deal is not identified."
+   },
+   {
+    "id": "s6",
+    "words": "31 Dec 26",
+    "kind": "end",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject given; multiple deals end 31 December 2026."
+   },
+   {
+    "id": "s7",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No subject; no source gives a live stage for any deal."
+   },
+   {
+    "id": "s9",
+    "words": "9 episodes",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "9 episodes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     },
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "Agreed, please go ahead. Our contact for this will be me."
+     }
+    ],
+    "why": "Offer of 9 episodes accepted by Sofia's reply."
+   },
+   {
+    "id": "s12",
+    "words": "EUR 7,750 upfront",
+    "kind": "deposit",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No source mentions any upfront payment or deposit for the Docuseries."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8472,
+  "output_tokens": 578,
+  "usd": 0.022724,
+  "ms": 4753,
+  "cached": false
+ }
+}

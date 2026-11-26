@@ -1,0 +1,152 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/physio-room.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-05-22.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "live",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the status of the statement's subject; S3 shows Nordlys Active only."
+   },
+   {
+    "id": "s2",
+    "words": "Weekly",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states a weekly frequency for the presentation."
+   },
+   {
+    "id": "s2",
+    "words": "GBP 36,000 a year",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "39,000 pounds",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000."
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds."
+     }
+    ],
+    "why": "Original 36,000 was replaced by the renewal at 39,000 pounds."
+   },
+   {
+    "id": "s3",
+    "words": "1 July 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 July 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000."
+     }
+    ],
+    "why": "Agreement states the contract starts 1 July 2025."
+   },
+   {
+    "id": "s3",
+    "words": "30 June 2026",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Nordlys sponsors The Physio Room from 1 July 2025 to 30 June 2026 for a yearly fee of GBP 36,000."
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "signed copy is on its way: another year for The Physio Room, to 30 June 2027, at 39,000 pounds."
+     }
+    ],
+    "why": "Renewal extended the end date to 30 June 2027."
+   },
+   {
+    "id": "s4",
+    "words": "Ife Okafor",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Aoife Brennan",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Account manager at Salt Lane: Ife Okafor."
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "Aoife will look after Nordlys in the meantime and you can call her about anything."
+     }
+    ],
+    "why": "Ife is on leave; Aoife now looks after Nordlys, per the newer email."
+   },
+   {
+    "id": "s5",
+    "words": "60 days' notice",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "90 days' notice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Either party may give 90 days' notice in writing."
+     }
+    ],
+    "why": "Agreement says 90 days' notice, and no later passage changes it."
+   },
+   {
+    "id": "s6",
+    "words": "Exclusive in its category",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "Nordlys has category exclusivity for nutrition",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Nordlys has category exclusivity for nutrition."
+     }
+    ],
+    "why": "Agreement grants Nordlys category exclusivity for nutrition."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3206,
+  "output_tokens": 1082,
+  "usd": 0.000862,
+  "ms": 4327,
+  "cached": false
+ }
+}

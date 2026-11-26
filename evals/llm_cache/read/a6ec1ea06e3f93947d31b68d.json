@@ -1,0 +1,52 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/velmora.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "They asked for a launch campaign",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Sources show a race weekend film request, no launch campaign mentioned."
+   },
+   {
+    "id": "s5",
+    "words": "around 40k",
+    "kind": "value",
+    "verdict": "contradicted",
+    "value": "41,500 euros",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 15,
+      "text": "> for the Race weekend film we come to 41,500 euros all in: one 18 minute film and six cutdowns,"
+     }
+    ],
+    "why": "Quoted price was 41,500 euros, accepted by Anneke, not about 40k."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3377,
+  "output_tokens": 222,
+  "usd": 0.008974,
+  "ms": 2761,
+  "cached": false
+ }
+}

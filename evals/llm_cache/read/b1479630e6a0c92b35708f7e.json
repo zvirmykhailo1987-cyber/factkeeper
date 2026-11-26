@@ -1,0 +1,29 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/templates.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a pointer to a location, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1470,
+  "output_tokens": 74,
+  "usd": 0.000184,
+  "ms": 1100,
+  "cached": false
+ }
+}

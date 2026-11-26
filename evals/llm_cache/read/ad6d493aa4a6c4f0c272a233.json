@@ -1,0 +1,135 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/index.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Extra Time",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Extra Time",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 6,
+      "text": "Property: the podcast \"Extra Time\""
+     }
+    ],
+    "why": "Extra Time is the podcast in the Aurora sponsorship agreement."
+   },
+   {
+    "id": "s1",
+    "words": "Backline",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Backline",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 1,
+      "text": "# Production contract \"Backline\""
+     }
+    ],
+    "why": "Backline is the documentary in the Pellegrin production contract."
+   },
+   {
+    "id": "s1",
+    "words": "Dugout Diaries",
+    "kind": "other",
+    "verdict": "stale",
+    "value": "Dugout Diaries is cancelled",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 4,
+      "text": "- Dugout Diaries: numbers are poor, Marcus suggests stopping after the season. No decision."
+     },
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "- Dugout Diaries is cancelled, last episode on 30 October. Lena informs the host."
+     }
+    ],
+    "why": "Later note says cancelled; the show is no longer ongoing."
+   },
+   {
+    "id": "s2",
+    "words": "sheet",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A name in the statement with no fact about a date, amount or person."
+   },
+   {
+    "id": "s2",
+    "words": "Pellegrin Motors",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Pellegrin Motors",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "between Pellegrin Motors SAS and Ninety Two GmbH, 2 February 2026"
+     }
+    ],
+    "why": "Pellegrin Motors is a party to the production contract."
+   },
+   {
+    "id": "s2",
+    "words": "Aurora Mobile",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Aurora Mobile",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Sponsor: Aurora Mobile Sp. z o.o."
+     }
+    ],
+    "why": "Aurora Mobile is the sponsor in the sponsorship agreement."
+   },
+   {
+    "id": "s3",
+    "words": "crew",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a company named crew."
+   },
+   {
+    "id": "s4",
+    "words": "studio handbook",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a studio handbook."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3242,
+  "output_tokens": 830,
+  "usd": 0.000739,
+  "ms": 3822,
+  "cached": false
+ }
+}

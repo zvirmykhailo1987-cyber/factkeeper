@@ -1,0 +1,80 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/nordlys.html",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/email/005.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-04-20.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "type: client",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A record-type label, not a checkable fact."
+   },
+   {
+    "id": "s7",
+    "words": "non-exclusive, Nordics only",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "not exclusive and is limited to the Nordic countries",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 10,
+      "text": "Article 4. Rights. The licence is not exclusive and is limited to the Nordic countries."
+     }
+    ],
+    "why": "Agreement states non-exclusive licence limited to Nordic countries."
+   },
+   {
+    "id": "s8",
+    "words": "6",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "8 films",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "Article 3. Deliverables. The Studio makes 8 films over the whole period."
+     }
+    ],
+    "why": "Agreement says 8 films, not 6."
+   },
+   {
+    "id": "s9",
+    "words": "Home",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "A bare word, no fact stated."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4227,
+  "output_tokens": 379,
+  "usd": 0.012244,
+  "ms": 4145,
+  "cached": false
+ }
+}

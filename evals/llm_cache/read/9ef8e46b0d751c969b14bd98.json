@@ -1,0 +1,134 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/what-we-decided.md",
+  "sources/contracts/grand-canal.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Offer a four-day week to the edit team",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ilse decided to offer a four-day week to the edit team",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ilse decided to offer a four-day week to the edit team, starting in June."
+     }
+    ],
+    "why": "Board notes of 12 May 2026 record this decision."
+   },
+   {
+    "id": "s1",
+    "words": "12 May 2026",
+    "kind": "decided_on",
+    "verdict": "supported",
+    "value": "12 May 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Board, 12 May 2026"
+     }
+    ],
+    "why": "Board meeting date matches."
+   },
+   {
+    "id": "s2",
+    "words": "Ilse Vandamme",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Ilse",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ilse decided to offer a four-day week to the edit team, starting in June."
+     }
+    ],
+    "why": "Ilse decided; she is Ilse Vandamme, CEO."
+   },
+   {
+    "id": "s3",
+    "words": "In force since June",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "Ilse decided to offer a four-day week to the edit team, starting in June."
+     }
+    ],
+    "why": "Source says it was to start in June, not that it is in force."
+   },
+   {
+    "id": "s4",
+    "words": "Stop renting the Antwerp studio",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "we stop renting the Antwerp studio",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Antwerp: we stop renting the Antwerp studio. Teo's call, everybody fine with it."
+     }
+    ],
+    "why": "Board notes record the decision."
+   },
+   {
+    "id": "s4",
+    "words": "8 July 2026",
+    "kind": "decided_on",
+    "verdict": "contradicted",
+    "value": "13 July 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Date: 13 July 2026"
+     }
+    ],
+    "why": "Board notes are dated 13 July, not 8 July."
+   },
+   {
+    "id": "s5",
+    "words": "Teo Marin",
+    "kind": "decided_by",
+    "verdict": "supported",
+    "value": "Teo",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Antwerp: we stop renting the Antwerp studio. Teo's call, everybody fine with it."
+     }
+    ],
+    "why": "Teo's call; Teo Marin is the Executive Producer."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3419,
+  "output_tokens": 820,
+  "usd": 0.015038,
+  "ms": 5662,
+  "cached": false
+ }
+}

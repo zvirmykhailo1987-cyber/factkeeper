@@ -1,0 +1,178 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/broadcast.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "22 matches",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "22 matches",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "1. The Broadcaster shows 22 matches per season live."
+     }
+    ],
+    "why": "Agreement states 22 matches per season live."
+   },
+   {
+    "id": "s2",
+    "words": "310k",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 310 000",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "2. The Broadcaster pays a rights fee of EUR 310 000 for each season."
+     }
+    ],
+    "why": "Rights fee of EUR 310 000 per season matches."
+   },
+   {
+    "id": "s3",
+    "words": "Bruno Lang",
+    "kind": "contact",
+    "verdict": "contradicted",
+    "value": "Celine Roux (Broadcaster), Bruno Lang (League)",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "4. Contact persons are Celine Roux (Broadcaster) and Bruno Lang (League)."
+     }
+    ],
+    "why": "Bruno Lang is the League's contact; Celine Roux is the broadcaster's."
+   },
+   {
+    "id": "s3",
+    "words": "Celine Roux",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Celine Roux",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "4. Contact persons are Celine Roux (Broadcaster) and Bruno Lang (League)."
+     }
+    ],
+    "why": "Celine Roux named as broadcaster-side contact."
+   },
+   {
+    "id": "s4",
+    "words": "30 June 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 June 2027",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement lasts until 30 June 2027. It may be terminated with six (6) months' notice."
+     }
+    ],
+    "why": "Agreement lasts until 30 June 2027."
+   },
+   {
+    "id": "s5",
+    "words": "6 months notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "six (6) months' notice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement lasts until 30 June 2027. It may be terminated with six (6) months' notice."
+     }
+    ],
+    "why": "Six months' notice termination right stated."
+   },
+   {
+    "id": "s6",
+    "words": "highlights, no exclusivity",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "StreamCorner may show highlights on a non-exclusive basis from 1 September 2026. Net advertising revenue is shared: the League receives 60 per cent and StreamCorner 40 per cent."
+     }
+    ],
+    "why": "Highlights licence is non-exclusive."
+   },
+   {
+    "id": "s7",
+    "words": "70/30",
+    "kind": "commission",
+    "verdict": "contradicted",
+    "value": "60 per cent League, 40 per cent StreamCorner",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Net advertising revenue is shared: the League receives 60 per cent and StreamCorner 40 per cent."
+     }
+    ],
+    "why": "Licence gives League 60%, not 70%."
+   },
+   {
+    "id": "s8",
+    "words": "1 Sept 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 September 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "StreamCorner may show highlights on a non-exclusive basis from 1 September 2026."
+     }
+    ],
+    "why": "Licence runs from 1 September 2026."
+   },
+   {
+    "id": "s8",
+    "words": "signed",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "Made between Corridor League Office and StreamCorner Ltd on 21 August 2026.",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Made between Corridor League Office and StreamCorner Ltd on 21 August 2026."
+     }
+    ],
+    "why": "Licence made and signed 21 August 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3523,
+  "output_tokens": 1284,
+  "usd": 0.000994,
+  "ms": 4898,
+  "cached": false
+ }
+}

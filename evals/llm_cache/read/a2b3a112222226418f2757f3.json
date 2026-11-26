@@ -1,0 +1,186 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-newsletter.html",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-24.md",
+  "sources/contracts/TM-2026-034-amendment-2026-02-27.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2026-01-22-037-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-29-038-question-on-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-17-036-tm-2026-034-brackwater-rowing-newsletter.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "deal",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a document type label, not a fact about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "Brackwater Rowing",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client label, not a checkable fact."
+   },
+   {
+    "id": "s3",
+    "words": "TM-2026-034",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-034",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-034"
+     }
+    ],
+    "why": "Agreement reference matches the services agreement heading."
+   },
+   {
+    "id": "s4",
+    "words": "Brackwater Rowing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Restates the client relationship without a checkable fact."
+   },
+   {
+    "id": "s5",
+    "words": "2027-10-31",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 October 2027",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 7,
+      "text": "1. The expiry date of July 31, 2027 is replaced by the 31st day of October 2027."
+     }
+    ],
+    "why": "January 2026 amendment moved expiry to 31 October 2027."
+   },
+   {
+    "id": "s6",
+    "words": "7.5%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a 7.5% discount."
+   },
+   {
+    "id": "s7",
+    "words": "2025-07-19",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "July 19, 2025",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 3,
+      "text": "This agreement is made on July 19, 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Brackwater Rowing GmbH (\"the Client\"), represented by Marco Fontana."
+     }
+    ],
+    "why": "Agreement dated and signed July 19, 2025."
+   },
+   {
+    "id": "s8",
+    "words": "04/02/2026",
+    "kind": "launch",
+    "verdict": "contradicted",
+    "value": "February 4, 2026",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 17,
+      "text": "The first release is launched on February 4, 2026."
+     }
+    ],
+    "why": "Launch date is February 4, 2026, which matches 04/02/2026 only in day-first reading; the day-month order here is ambiguous, so a reader could take it as April 2, which the sources contradict."
+   },
+   {
+    "id": "s9",
+    "words": "€19.5k per annum",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 19,500 per annum",
+    "quotes": [
+     {
+      "source": "S16",
+      "line": 7,
+      "text": "1. In section 3, \"EUR 18,000.00 per annum\" is deleted and replaced with \"EUR 19,500 per annum\"."
+     }
+    ],
+    "why": "February 2026 amendment sets the annual fee to EUR 19,500."
+   },
+   {
+    "id": "s10",
+    "words": "Marco Fontana",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Marco Fontana",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 9,
+      "text": "Account: Brackwater Rowing; Domain: brackwaterrow.example; Industry: rowing federation; Primary contact: Marco Fontana; Account owner: Samir Okafor; Last modified: 2025-10-18"
+     }
+    ],
+    "why": "CRM record lists Marco Fontana as primary contact."
+   },
+   {
+    "id": "s11",
+    "words": "36 issues",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "39 issues",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 10,
+      "text": "- Could we do 39 issues on Brackwater Rowing Newsletter? Let me know what that would cost."
+     }
+    ],
+    "why": "Only the 36 editions in the agreement and a proposed 39 appear; no accepted change to 39 exists, so the sources give 36 as the agreed count."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8444,
+  "output_tokens": 1291,
+  "usd": 0.00149,
+  "ms": 5690,
+  "cached": false
+ }
+}

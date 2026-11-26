@@ -1,0 +1,33 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/biathlon-stream.md",
+  "sources/contracts/NR-2025-31.md",
+  "sources/crm/deals.csv",
+  "sources/email/skerry.eml",
+  "sources/minutes/2026-06-15.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s14",
+    "words": "In delivery.",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Sources show the deal won and signed; none says it is in delivery."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2354,
+  "output_tokens": 79,
+  "usd": 0.005498,
+  "ms": 2054,
+  "cached": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/lumen-energgy-drinks.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-08-01-042-a-promotion.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "client",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "client",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Lumen Energy Drinks AS"
+     },
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "Deal ID: TM-2026-028; Deal: Lumen Energy Drinks Brand Film; Account: Lumen Energy Drinks; Stage: Closed won; Amount (EUR): 45000; Owner: Piotr Zielak; Close date: 2025-06-10; Last modified: 2026-10-01"
+     }
+    ],
+    "why": "Lumen is a contracted client with a closed-won deal."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5422,
+  "output_tokens": 242,
+  "usd": 0.013264,
+  "ms": 3034,
+  "cached": false
+ }
+}

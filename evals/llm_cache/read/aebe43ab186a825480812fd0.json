@@ -1,0 +1,54 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/tarn-valley-tourist-board.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/velmora-france.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Henrik Solberg",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "Account: Tarn Valley Tourism; Stage: Customer; Owner: Henrik Solberg; Primary contact: Camille Aubert; Last modified: 2026-02-20"
+     },
+     {
+      "source": "S2",
+      "line": 2,
+      "text": "Account: Ardennes Wheelers; Stage: Customer; Owner: Priya Anand; Primary contact: Luc Delvaux; Last modified: 2026-01-12"
+     }
+    ],
+    "why": "Page names no account; owner differs per account, so subject is unknown."
+   },
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No account identified; sources give only 'Customer' stages, not 'active' status."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2575,
+  "output_tokens": 307,
+  "usd": 0.00822,
+  "ms": 4455,
+  "cached": false
+ }
+}

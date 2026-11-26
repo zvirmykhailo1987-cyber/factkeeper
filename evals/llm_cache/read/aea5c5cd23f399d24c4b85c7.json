@@ -1,0 +1,132 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/kestrel-footwear.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-08-022-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-05-03-043-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-05-18-023-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-05-26-042-question-on-kestrel-footwear-docuseries.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-07-048-people-update.eml",
+  "sources/email/2026-07-13-026-question-on-ostrava-hoops-docuseries.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-07-27-040-docuseries-kestrel-footwear.eml",
+  "sources/email/2026-09-04-024-docuseries-ostrava-hoops.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Jonas Keller",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 17,
+      "text": "| Account manager | Jonas Keller |"
+     }
+    ],
+    "why": "Order form names Jonas Keller as account manager."
+   },
+   {
+    "id": "s2",
+    "words": "Helena Strand",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Helena Strand",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 16,
+      "text": "| Client contact | Helena Strand |"
+     }
+    ],
+    "why": "Order form names Helena Strand as client contact."
+   },
+   {
+    "id": "s3",
+    "words": "cancelled",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "terminated",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 8,
+      "text": "We hereby confirm the termination of the agreement; Kestrel Footwear Docuseries has ended."
+     }
+    ],
+    "why": "Latest source says the agreement was terminated, not cancelled."
+   },
+   {
+    "id": "s4",
+    "words": "Kestrel Footwear BV, sponsor brand.",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear BV, sponsor brand",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 9,
+      "text": "Account: Kestrel Footwear BV; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Helena Strand; Account owner: Jonas Keller; Last modified: 2025-10-25"
+     }
+    ],
+    "why": "Account record gives Kestrel Footwear BV as a sponsor brand."
+   },
+   {
+    "id": "s5",
+    "words": "kestrelfoo.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "kestrelfoo.example",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 9,
+      "text": "Account: Kestrel Footwear BV; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Helena Strand; Account owner: Jonas Keller; Last modified: 2025-10-25"
+     }
+    ],
+    "why": "Account record lists the domain kestrelfoo.example."
+   },
+   {
+    "id": "s6",
+    "words": "Kestrel Footwear Docuseries",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Kestrel Footwear Docuseries",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 9,
+      "text": "| Project | Kestrel Footwear Docuseries |"
+     }
+    ],
+    "why": "Order form names the project Kestrel Footwear Docuseries."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7362,
+  "output_tokens": 833,
+  "usd": 0.001153,
+  "ms": 3583,
+  "cached": false
+ }
+}

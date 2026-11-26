@@ -1,0 +1,85 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/dugout-diaries.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lena Ostrowska",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Ostrowska",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Name: Lena Ostrowska; E-Mail: lena@ninetytwo.example; Title: Head of Audio"
+     }
+    ],
+    "why": "Lena is one of our people and the owner of Aurora Mobile, Extra Time."
+   },
+   {
+    "id": "s2",
+    "words": "on air since January 2026",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states Dugout Diaries going on air or its start date."
+   },
+   {
+    "id": "s3",
+    "words": "No sponsor yet",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage addresses Dugout Diaries sponsorship either way."
+   },
+   {
+    "id": "s4",
+    "words": "32,000 euros",
+    "kind": "budget",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a budget for Dugout Diaries."
+   },
+   {
+    "id": "s5",
+    "words": "Dugout Diaries cancelled",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "cancelled, last episode on 30 October",
+    "quotes": [
+     {
+      "source": "S8",
+      "line": 3,
+      "text": "- Dugout Diaries is cancelled, last episode on 30 October. Lena informs the host."
+     }
+    ],
+    "why": "Statement s2 says on air; a later note says cancelled."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3028,
+  "output_tokens": 500,
+  "usd": 0.000553,
+  "ms": 2877,
+  "cached": false
+ }
+}

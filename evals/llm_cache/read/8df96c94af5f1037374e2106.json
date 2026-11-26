@@ -1,0 +1,55 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/kestrel-footwear-matchday-live.html",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/TM-2026-030.txt",
+  "sources/contracts/TM-2026-031-amendment-2026-04-27.md",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-amendment-2026-01-06.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-07-22-033-kestrel-footwear-brand-film-a-thought.eml",
+  "sources/email/2026-08-19-035-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s10",
+    "words": "25 June 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "25th day of June 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "dated the 25th day of June 2025"
+     }
+    ],
+    "why": "The Matchday Live contract is dated 25 June 2025."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7060,
+  "output_tokens": 115,
+  "usd": 0.01527,
+  "ms": 1982,
+  "cached": false
+ }
+}

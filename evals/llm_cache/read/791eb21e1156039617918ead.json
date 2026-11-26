@@ -1,0 +1,51 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/bexmoor-rfc.md",
+  "sources/contracts/nordlys.txt",
+  "sources/contracts/orchard-2026.md",
+  "sources/crm/export.csv",
+  "sources/crm/staff.csv",
+  "sources/email/001.eml",
+  "sources/email/002.eml",
+  "sources/email/003.eml",
+  "sources/email/004.eml",
+  "sources/meetings/2026-02-09 partners.md",
+  "sources/meetings/2026-06-08.md",
+  "sources/meetings/2026-07-06.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Siobhan Daly",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Siobhan Daly",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "To: Siobhan Daly <siobhan.daly@bexmoorrugby.example>"
+     },
+     {
+      "source": "S4",
+      "line": 1,
+      "text": "From: Siobhan Daly <siobhan.daly@bexmoorrugby.example>"
+     }
+    ],
+    "why": "Siobhan Daly is Bexmoor Rugby's correspondent who agreed the deal and the later change."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3820,
+  "output_tokens": 200,
+  "usd": 0.00964,
+  "ms": 1788,
+  "cached": false
+ }
+}

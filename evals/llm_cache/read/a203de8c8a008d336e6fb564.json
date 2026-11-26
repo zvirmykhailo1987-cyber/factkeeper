@@ -1,0 +1,102 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/money.csv",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-04-20.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Harbour Half",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Harbour Half Events Ltd",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Salt Lane Audio Ltd produces the podcast Deep End for Harbour Half Events Ltd."
+     }
+    ],
+    "why": "Client named in production agreement."
+   },
+   {
+    "id": "s1",
+    "words": "1150",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "GBP 1,150 per episode",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "- GBP 1,150 per episode plus VAT"
+     }
+    ],
+    "why": "Per-episode fee matches the production agreement."
+   },
+   {
+    "id": "s1",
+    "words": "per episode",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "per episode",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "- GBP 1,150 per episode plus VAT"
+     }
+    ],
+    "why": "Basis matches the production agreement."
+   },
+   {
+    "id": "s1",
+    "words": "13/12/2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "13 December 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "- 22 episodes, the first on 2 February 2026 and the last on 13 December 2026"
+     }
+    ],
+    "why": "Last episode date matches the end date."
+   },
+   {
+    "id": "s1",
+    "words": "30",
+    "kind": "payment_terms",
+    "verdict": "contradicted",
+    "value": "14 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "- invoices are settled within 14 days"
+     }
+    ],
+    "why": "Agreement says invoices settle within 14 days, not 30."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2961,
+  "output_tokens": 542,
+  "usd": 0.000567,
+  "ms": 2818,
+  "cached": false
+ }
+}

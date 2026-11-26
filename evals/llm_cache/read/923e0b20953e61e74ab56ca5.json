@@ -1,0 +1,116 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/hartmann.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Lena Fuchs",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Fuchs",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Hartmann Optics; Owner: Lena Fuchs; Stage: won; Yearly value (kEUR): 75; Last update: 2025-07-02"
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "Hartmann Optics stays with me until the end of the year"
+     }
+    ],
+    "why": "CRM and Lena's mail confirm she owns Hartmann Optics."
+   },
+   {
+    "id": "s4",
+    "words": "Georg Hartmann",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Georg Hartmann",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "- Responsible: Georg Hartmann (Hartmann), Lena Fuchs (League)"
+     }
+    ],
+    "why": "Contract names Georg Hartmann as responsible person on the Hartmann side."
+   },
+   {
+    "id": "s5",
+    "words": "12 per venue",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "14 per venue",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 10,
+      "text": "- Perimeter boards: 14 per venue"
+     }
+    ],
+    "why": "Contract says 14 boards per venue, not 12."
+   },
+   {
+    "id": "s5",
+    "words": "excl. in optics cat.",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "Exclusive in this category",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 7,
+      "text": "- Category: timing, optics. Exclusive in this category."
+     }
+    ],
+    "why": "Contract grants exclusivity in the optics category."
+   },
+   {
+    "id": "s5",
+    "words": "N45",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "net 45 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "- Sponsoring fee: EUR 75.000,- per year, net 45 days, plus VAT"
+     }
+    ],
+    "why": "Payment terms are net 45 days."
+   },
+   {
+    "id": "s6",
+    "words": "invoice split 60/40, see mail.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "60/40 is StreamCorner revenue share, not a Hartmann invoice split."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3013,
+  "output_tokens": 752,
+  "usd": 0.013546,
+  "ms": 5449,
+  "cached": false
+ }
+}

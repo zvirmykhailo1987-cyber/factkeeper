@@ -1,0 +1,82 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-newsletter.html",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/TM-2026-027-castellan-fc.md",
+  "sources/contracts/order-form-veltrino-cycling-newsletter.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-03-18-033-tm-2026-026-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-05-07-029-veltrino-cycling-update.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-07-13-031-question-on-veltrino-cycling-brand-film.eml",
+  "sources/email/2026-07-23-030-re-tm-2026-025-veltrino-cycling-brand-fi.eml",
+  "sources/email/2026-07-29-036-veltrino-cycling-newsletter.eml",
+  "sources/email/2026-09-09-032-veltrino-cycling-brand-film-a-thought.eml",
+  "sources/email/2026-10-05-035-re-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-10-18-037-veltrino-cycling-newsletter-a-thought.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s14",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "| Payment terms | 60 days net |"
+     }
+    ],
+    "why": "Order form S3 states payment terms of 60 days net."
+   },
+   {
+    "id": "s15",
+    "words": "30 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 15,
+      "text": "| Notice period | 30 days |"
+     }
+    ],
+    "why": "Order form S3 states a 30-day notice period."
+   },
+   {
+    "id": "s16",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Bare name with no fact about the client."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8288,
+  "output_tokens": 268,
+  "usd": 0.000963,
+  "ms": 1855,
+  "cached": false
+ }
+}

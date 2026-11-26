@@ -1,0 +1,150 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/vaulters-union.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/isarco-2023.eml",
+  "sources/mail/isarco-2026.eml",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-05-12-board.md",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "since 2022",
+    "kind": "start",
+    "verdict": "contradicted",
+    "value": "1 September 2024",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 13,
+      "text": "| A1 | Commencement | 1 September 2024 |"
+     }
+    ],
+    "why": "Framework agreement commenced 1 September 2024, not 2022."
+   },
+   {
+    "id": "s2",
+    "words": "end of August 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 August 2027",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "| A2 | Expiry | 31 August 2027 |"
+     }
+    ],
+    "why": "Expiry date matches the framework agreement."
+   },
+   {
+    "id": "s2b",
+    "words": "four",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "4 national championships per year",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 17,
+      "text": "| A5 | Scope | 4 national championships per year |"
+     }
+    ],
+    "why": "Four national championships per year is stated in the agreement."
+   },
+   {
+    "id": "s3",
+    "words": "one hundred and twelve thousand euros per year",
+    "kind": "budget",
+    "verdict": "supported",
+    "value": "EUR 112.000 per contract year",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 15,
+      "text": "| A3 | Base fee | EUR 112.000 per contract year, payable in two equal instalments |"
+     }
+    ],
+    "why": "Base fee matches the agreement."
+   },
+   {
+    "id": "s3b",
+    "words": "a fifth (20 %)",
+    "kind": "other",
+    "verdict": "contradicted",
+    "value": "15%",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 16,
+      "text": "| A4 | Sponsorship income | Longbow retains 15% |"
+     }
+    ],
+    "why": "Agreement says Longbow retains 15%, not 20%."
+   },
+   {
+    "id": "s4",
+    "words": "Delphine Aubry",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Delphine Aubry",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Client: Vaulters Union; Contact person: Delphine Aubry; Account lead: Noor Haidari; State: customer (active); Touched: 2026-02-11"
+     }
+    ],
+    "why": "Delphine Aubry is the Union's contact person."
+   },
+   {
+    "id": "s5",
+    "words": "Noor Haidari",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Noor Haidari",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Client: Vaulters Union; Contact person: Delphine Aubry; Account lead: Noor Haidari; State: customer (active); Touched: 2026-02-11"
+     }
+    ],
+    "why": "Noor Haidari is the account lead for Vaulters Union."
+   },
+   {
+    "id": "s6",
+    "words": "six months' warning",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "six months' notice",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 18,
+      "text": "| A6 | Termination | six months' notice |"
+     }
+    ],
+    "why": "Termination requires six months' notice per the agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3789,
+  "output_tokens": 975,
+  "usd": 0.000866,
+  "ms": 4061,
+  "cached": false
+ }
+}

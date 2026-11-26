@@ -1,0 +1,42 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/vitalis.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "€18.5k p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "21k a year",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "the cash part is now 21k a year, up from 18.5k."
+     }
+    ],
+    "why": "Vitalis cash part was raised from 18.5k to 21k in the June 2026 extension."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3116,
+  "output_tokens": 131,
+  "usd": 0.007542,
+  "ms": 2263,
+  "cached": false
+ }
+}

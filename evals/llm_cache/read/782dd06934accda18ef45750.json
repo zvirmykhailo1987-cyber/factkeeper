@@ -1,0 +1,124 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/staff.html",
+  "sources/contracts/ferro.md",
+  "sources/contracts/ponte.md",
+  "sources/contracts/sierra.txt",
+  "sources/crm/hr.csv",
+  "sources/email/blackthorn.eml",
+  "sources/email/ponte.eml",
+  "sources/email/sierra-1.eml",
+  "sources/notes/call-2026-09-28.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Client Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Client Director",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 2,
+      "text": "Full name: Yusuf Demirel; Email: yusuf@touchline.example; Job title: Client Director; Last update: 2025-01-01"
+     }
+    ],
+    "why": "Staff table gives Yusuf Demirel as Client Director."
+   },
+   {
+    "id": "s1b",
+    "words": "Milan",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Yusuf Demirel's location."
+   },
+   {
+    "id": "s2",
+    "words": "Account Director",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Account Director",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Full name: Hana Cerna; Email: hana@touchline.example; Job title: Account Director; Last update: 2025-01-01"
+     }
+    ],
+    "why": "Staff table gives Hana Cerna as Account Director."
+   },
+   {
+    "id": "s2b",
+    "words": "Brno",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Hana Cerna's location."
+   },
+   {
+    "id": "s3",
+    "words": "Lead Editor",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Lead Editor",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 4,
+      "text": "Full name: Oisin Byrne; Email: oisin@touchline.example; Job title: Lead Editor; Last update: 2025-01-01"
+     }
+    ],
+    "why": "Staff table gives Oisin Byrne as Lead Editor."
+   },
+   {
+    "id": "s3b",
+    "words": "Cork",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Oisin Byrne's location."
+   },
+   {
+    "id": "s4",
+    "words": "Finance Manager",
+    "kind": "role",
+    "verdict": "supported",
+    "value": "Finance Manager",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Full name: Petra Lang; Email: petra@touchline.example; Job title: Finance Manager; Last update: 2025-01-01"
+     }
+    ],
+    "why": "Staff table gives Petra Lang as Finance Manager."
+   },
+   {
+    "id": "s4b",
+    "words": "Milan",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives Petra Lang's location."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3574,
+  "output_tokens": 802,
+  "usd": 0.000758,
+  "ms": 2869,
+  "cached": false
+ }
+}

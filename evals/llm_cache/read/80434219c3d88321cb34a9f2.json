@@ -1,0 +1,92 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/brackwater-rowing-podcast.md",
+  "sources/contracts/TM-2026-012-amendment-2026-06-01.md",
+  "sources/contracts/TM-2026-014-amendment-2025-12-01.md",
+  "sources/contracts/TM-2026-014-amendment-2026-06-10.md",
+  "sources/contracts/TM-2026-014-brackwater-rowing.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/order-form-brackwater-rowing-training-clips.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-17-003-brackwater-rowing-training-clips-a-thoug.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-04-001-tm-2026-012-brackwater-rowing-training-c.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-07-002-question-on-brackwater-rowing-training-c.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-01-007-aldermoor-racing-update.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-04-20-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "November 30, 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 November 2027",
+    "quotes": [
+     {
+      "source": "S9",
+      "line": 7,
+      "text": "1. The term is extended until 30 November 2027."
+     }
+    ],
+    "why": "Amendment to TM-2026-014 extends term to 30 November 2027, same date."
+   },
+   {
+    "id": "s6",
+    "words": "€8,000 per month",
+    "kind": "rate",
+    "verdict": "supported",
+    "value": "EUR 8,000 per month",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 12,
+      "text": "The Client shall pay a fee of EUR 8,000 per month, excluding VAT."
+     }
+    ],
+    "why": "Agreement states fee of EUR 8,000 per month; 9,000 was only a conditional proposal."
+   },
+   {
+    "id": "s10",
+    "words": "60 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "sixty (60) days",
+    "quotes": [
+     {
+      "source": "S23",
+      "line": 7,
+      "text": "1. Payment terms are changed from 30 days to sixty (60) days from invoice date."
+     }
+    ],
+    "why": "June 2026 amendment sets payment terms to 60 days for the podcast agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8321,
+  "output_tokens": 392,
+  "usd": 0.020562,
+  "ms": 3913,
+  "cached": false
+ }
+}

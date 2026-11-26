@@ -1,0 +1,172 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-brand-film.md",
+  "sources/contracts/TM-2026-025-amendment-2026-07-15.md",
+  "sources/contracts/TM-2026-025-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-028-amendment-2026-03-03.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-030-amendment-2025-12-08.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-21-026-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-01-030-kestrel-footwear-update.eml",
+  "sources/email/2026-06-01-029-question-on-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-06-22-031-kestrel-footwear-brand-film.eml",
+  "sources/email/2026-08-26-028-lumen-energy-drinks-brand-film.eml",
+  "sources/email/2026-08-29-034-question-on-kestrel-footwear-matchday-li.eml",
+  "sources/email/2026-09-03-025-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-21-027-tm-2026-028-lumen-energy-drinks-brand-fi.eml",
+  "sources/email/2026-10-01-032-kestrel-footwear-brand-film.eml",
+  "sources/meetings/2026-01-19-weekly.md",
+  "sources/meetings/2026-05-04-weekly.md",
+  "sources/meetings/2026-06-01-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "90 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "90 days",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 15,
+      "text": "Either party may terminate on 90 days written notice."
+     }
+    ],
+    "why": "Termination notice of 90 days stated in the 2025 services agreement."
+   },
+   {
+    "id": "s6",
+    "words": "worldwide",
+    "kind": "territory",
+    "verdict": "supported",
+    "value": "worldwide",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 19,
+      "text": "The territory is worldwide."
+     }
+    ],
+    "why": "Agreement states the territory is worldwide."
+   },
+   {
+    "id": "s7",
+    "words": "20th January 2026",
+    "kind": "launch",
+    "verdict": "supported",
+    "value": "January 20, 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 17,
+      "text": "The first release is launched on January 20, 2026."
+     }
+    ],
+    "why": "Agreement gives the first release launch as January 20, 2026."
+   },
+   {
+    "id": "s8",
+    "words": "under contract",
+    "kind": "status",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a status claim with no fact to check against passages."
+   },
+   {
+    "id": "s9",
+    "words": "Anouk Visser",
+    "kind": "contact",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names Anouk Visser as day-to-day contact."
+   },
+   {
+    "id": "s10",
+    "words": "8% off list",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions an 8% discount off list."
+   },
+   {
+    "id": "s11",
+    "words": "31 Aug 26",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "August 31, 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "The agreement takes effect on the 1st day of March 2025 and expires on August 31, 2026."
+     }
+    ],
+    "why": "Agreement expiry of August 31, 2026 matches the statement."
+   },
+   {
+    "id": "s12",
+    "words": "Leila Haddad",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Leila Haddad",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 22,
+      "text": "Tallowmere's account manager is Leila Haddad."
+     }
+    ],
+    "why": "Leila Haddad is the account manager for this deal."
+   },
+   {
+    "id": "s13",
+    "words": "01/03/2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1st day of March 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 9,
+      "text": "The agreement takes effect on the 1st day of March 2025 and expires on August 31, 2026."
+     }
+    ],
+    "why": "Agreement takes effect 1 March 2025."
+   },
+   {
+    "id": "s14",
+    "words": "Wexcombe Marathon",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation label, not a factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8098,
+  "output_tokens": 933,
+  "usd": 0.001276,
+  "ms": 3989,
+  "cached": false
+ }
+}

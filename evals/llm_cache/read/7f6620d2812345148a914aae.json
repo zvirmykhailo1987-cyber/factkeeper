@@ -1,0 +1,90 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ferrin-water.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Oskar Lund",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Oskar Lund",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Client: Ferrin Water; Owner: Oskar Lund; Main contact: Judith Amsel; Status: On hold; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "Table lists Oskar Lund as owner of Ferrin Water."
+   },
+   {
+    "id": "s2",
+    "words": "Judith Amsel",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Judith Amsel",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Client: Ferrin Water; Owner: Oskar Lund; Main contact: Judith Amsel; Status: On hold; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "Table lists Judith Amsel as main contact for Ferrin Water."
+   },
+   {
+    "id": "s3",
+    "words": "On hold",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "Active",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 5,
+      "text": "- the pause is over, budget is released again, we continue"
+     },
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Client: Ferrin Water; Owner: Oskar Lund; Main contact: Judith Amsel; Status: On hold; Last modified: 2026-05-12"
+     }
+    ],
+    "why": "Pause ended on 29 June 2026; the project continues, so no longer on hold."
+   },
+   {
+    "id": "s4",
+    "words": "Graz",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Graz",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "between Ferrin Water GmbH, Graz, and Quayside Sport B.V."
+     }
+    ],
+    "why": "Contract places Ferrin Water GmbH in Graz; brand origin is described there."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2381,
+  "output_tokens": 615,
+  "usd": 0.000546,
+  "ms": 3086,
+  "cached": false
+ }
+}

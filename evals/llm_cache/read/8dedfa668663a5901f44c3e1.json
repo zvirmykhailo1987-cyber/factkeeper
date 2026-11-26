@@ -1,0 +1,138 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/ardennes-wheelers.md",
+  "sources/contracts/ardennes-2024.md",
+  "sources/contracts/summer-routes.txt",
+  "sources/crm/accounts.csv",
+  "sources/email/ardennes-fee.eml",
+  "sources/email/ardennes-luc.eml",
+  "sources/email/velmora-delay.eml",
+  "sources/email/velmora-france.eml",
+  "sources/email/velmora-go.eml",
+  "sources/notes/2026-06-15-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "active",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "Customer",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Ardennes Wheelers; Stage: Customer; Owner: Priya Anand; Primary contact: Luc Delvaux; Last modified: 2026-01-12"
+     }
+    ],
+    "why": "Account is a current customer; no later passage ends it."
+   },
+   {
+    "id": "s3",
+    "words": "Luc Delvaux",
+    "kind": "contact",
+    "verdict": "stale",
+    "value": "Sofie Maes",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 2,
+      "text": "Account: Ardennes Wheelers; Stage: Customer; Owner: Priya Anand; Primary contact: Luc Delvaux; Last modified: 2026-01-12"
+     },
+     {
+      "source": "S9",
+      "line": 8,
+      "text": "Luc has retired at the end of August, I look after media at the federation from now on."
+     }
+    ],
+    "why": "Luc retired; Sofie Maes now handles media at the federation."
+   },
+   {
+    "id": "s4",
+    "words": "Amateur cycling federation",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes the client as an amateur cycling federation."
+   },
+   {
+    "id": "s4",
+    "words": "2024 season",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "11 January 2024",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Between Cobble & Crown BV and Ardennes Wheelers ASBL, dated 11 January 2024."
+     }
+    ],
+    "why": "Agreement dated January 2024, so client since the 2024 season."
+   },
+   {
+    "id": "s6",
+    "words": "net 21",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "30 days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "2. The fee is EUR 2,150 per month, excluding VAT, invoiced at the end of each month and payable within 21 days."
+     },
+     {
+      "source": "S2",
+      "line": 8,
+      "text": "Payment: our new treasurer wants 30 days instead of 21, I told him that is fine with you as we said on the phone."
+     }
+    ],
+    "why": "Original 21 days changed to 30 days for 2026."
+   },
+   {
+    "id": "s7",
+    "words": "renews every January",
+    "kind": "renewal",
+    "verdict": "supported",
+    "value": "renewed each year for twelve months",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement runs until 31 December 2024 and is renewed each year for twelve months unless ended with three months' written notice."
+     }
+    ],
+    "why": "Annual renewal from 1 January after the 31 December term end."
+   },
+   {
+    "id": "s7",
+    "words": "three months' notice",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "three months' written notice",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 7,
+      "text": "3. The agreement runs until 31 December 2024 and is renewed each year for twelve months unless ended with three months' written notice."
+     }
+    ],
+    "why": "Contract states three months' written notice."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3755,
+  "output_tokens": 985,
+  "usd": 0.01736,
+  "ms": 6025,
+  "cached": false
+ }
+}

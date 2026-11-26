@@ -1,0 +1,31 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/camera-checklist.md",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/meetings/2026-02-02-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Batteries, cards, tripod, rain cover.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "Passages mention only new batteries for radio mics, nothing about cards, tripod or rain cover."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1924,
+  "output_tokens": 101,
+  "usd": 0.000243,
+  "ms": 1158,
+  "cached": false
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/aldermoor-racing-docuseries.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2024-12-11-007-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-12-012-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2024-12-15-008-re-aldermoor-racing-newsletter-our-offer.eml",
+  "sources/email/2024-12-16-013-re-aldermoor-racing-docuseries-our-offer.eml",
+  "sources/email/2026-01-10-010-question-on-aldermoor-racing-newsletter.eml",
+  "sources/email/2026-02-27-016-question-on-aldermoor-racing-docuseries.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-11-014-docuseries-aldermoor-racing.eml",
+  "sources/email/2026-07-17-011-aldermoor-racing-newsletter-a-thought.eml",
+  "sources/email/2026-10-08-015-question-on-aldermoor-racing-docuseries.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-09-07-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "30 days",
+    "kind": "payment_terms",
+    "verdict": "stale",
+    "value": "60 days",
+    "quotes": [
+     {
+      "source": "S13",
+      "line": 7,
+      "text": "1. Invoices are payable within 60 days, instead of 30 days, from receipt of the invoice."
+     },
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "as discussed, our offer for the Aldermoor Racing Docuseries: 9 episodes, fee 125,000 euros all in, running from 1 January 2025 to 31.12.2026. Payment 30 days after invoice. Launch on 17/07/2026."
+     }
+    ],
+    "why": "Amendment changed Castellan terms, not Aldermoor; original offer said 30 days"
+   },
+   {
+    "id": "s14",
+    "words": "16th December 2024",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "16 December 2024",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "Agreed, please go ahead. Our contact for this will be me."
+     }
+    ],
+    "why": "Docuseries agreed by email dated 16 December 2024"
+   },
+   {
+    "id": "s15",
+    "words": "Aldermoor Racing",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Cross-reference link, not a factual claim"
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6727,
+  "output_tokens": 425,
+  "usd": 0.000885,
+  "ms": 2542,
+  "cached": false
+ }
+}

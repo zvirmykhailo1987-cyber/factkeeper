@@ -1,0 +1,79 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/backline.md",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "20 November 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "11 December",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "final delivery is due on 20 November 2026"
+     },
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "fine with me, take the extra time. Let us say 11 December instead of 20 November for the final delivery of Backline."
+     }
+    ],
+    "why": "Client agreed on 3 Sep 2026 to move final delivery to 11 December."
+   },
+   {
+    "id": "s5",
+    "words": "31 Dec 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "31 December 2026",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "the contract ends on 31 December 2026"
+     }
+    ],
+    "why": "Contract states it ends on 31 December 2026; no later change."
+   },
+   {
+    "id": "s8",
+    "words": "In production.",
+    "kind": "status",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Account: Pellegrin Motors; Show: Backline; Owner: Marcus Heyl; Phase: Won; Last change: 2026-02-10"
+     }
+    ],
+    "why": "Sources give phase Won only; none says it is in production."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3242,
+  "output_tokens": 413,
+  "usd": 0.010614,
+  "ms": 8719,
+  "cached": false
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/keepers-log.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Saltmarsh Goalkeeping",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Saltmarsh Goalkeeping",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 3,
+      "text": "Between Paperlane Publishing and Saltmarsh Goalkeeping BV, dated 22 September 2025."
+     }
+    ],
+    "why": "Client name matches the agreement."
+   },
+   {
+    "id": "s2",
+    "words": "paused by the client in August",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "running",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "as agreed on the phone: we pause Keeper's Log until further notice."
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "we can pick it up again. Please restart Keeper's Log with the November number."
+     }
+    ],
+    "why": "Paused in August by mail, but later restarted; not paused now."
+   },
+   {
+    "id": "s3",
+    "words": "€1,900",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "1.700 euros",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Paperlane writes and prints it from 1 October 2025 to 30 September 2027 against a fee of EUR 1,900 per month"
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "The monthly fee drops to 1.700 euros though, as we discussed and you accepted on Friday."
+     }
+    ],
+    "why": "Original fee of EUR 1,900 later reduced to EUR 1,700 monthly."
+   },
+   {
+    "id": "s4",
+    "words": "1 October 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 October 2025",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Paperlane writes and prints it from 1 October 2025 to 30 September 2027"
+     }
+    ],
+    "why": "Start date matches the agreement."
+   },
+   {
+    "id": "s5",
+    "words": "30 September 2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 September 2027",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Paperlane writes and prints it from 1 October 2025 to 30 September 2027"
+     }
+    ],
+    "why": "End date matches the agreement."
+   },
+   {
+    "id": "s6",
+    "words": "Vikram Shah",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Vikram Shah",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "Vikram Shah handles the account."
+     }
+    ],
+    "why": "Vikram Shah is the account handler per the agreement."
+   },
+   {
+    "id": "s7",
+    "words": "thirty days after invoice",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "within 30 days of the invoice date",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 5,
+      "text": "to be paid within 30 days of the invoice date"
+     }
+    ],
+    "why": "Payment terms match the agreement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3274,
+  "output_tokens": 918,
+  "usd": 0.000786,
+  "ms": 4119,
+  "cached": false
+ }
+}

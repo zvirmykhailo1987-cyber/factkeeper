@@ -1,0 +1,38 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/tips-for-interviews.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Advice to ask open questions, not a checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Advice to let interviewees breathe, not a checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1504,
+  "output_tokens": 138,
+  "usd": 0.000219,
+  "ms": 1168,
+  "cached": false
+ }
+}

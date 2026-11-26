@@ -1,0 +1,71 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-training-clips.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-07-19-027-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s13",
+    "words": "1st June 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2025-06-01",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "| Term | 2025-06-01 - May 31, 2027 |"
+     }
+    ],
+    "why": "Order form term starts 2025-06-01, matching the stated kickoff date."
+   },
+   {
+    "id": "s14",
+    "words": "24 short videos",
+    "kind": "count",
+    "verdict": "supported",
+    "value": "24 videos",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 14,
+      "text": "| Deliverables | 24 videos |"
+     }
+    ],
+    "why": "Order form lists 24 videos as deliverables."
+   },
+   {
+    "id": "s15",
+    "words": "Lumen Energy Drinks",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation 'See also' link, no factual claim."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4495,
+  "output_tokens": 297,
+  "usd": 0.000598,
+  "ms": 1729,
+  "cached": false
+ }
+}

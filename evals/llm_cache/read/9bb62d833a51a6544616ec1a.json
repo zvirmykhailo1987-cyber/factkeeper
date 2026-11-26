@@ -1,0 +1,175 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/wexcombe-marathon-highlights-package.md",
+  "sources/contracts/TM-2026-022-amendment-2026-06-12.md",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-wexcombe-marathon-highlights-package.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2026-01-25-007-question-on-northgate-athletics-highligh.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-04-27-008-northgate-athletics-highlights-package.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-06-22-034-newsletter-veltrino-cycling.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-08-25-017-question-on-wexcombe-marathon-highlights.eml",
+  "sources/email/2026-09-07-016-wexcombe-marathon-highlights-package-a-t.eml",
+  "sources/email/2026-09-14-041-kestrel-footwear-update.eml",
+  "sources/email/2026-09-18-005-highlights-package-northgate-athletics.eml",
+  "sources/email/2026-09-23-006-highlights-package-northgate-athletics.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-08-31-weekly.md",
+  "sources/meetings/2026-09-21-weekly.md",
+  "sources/meetings/2026-09-28-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Wexcombe Marathon",
+    "kind": "contact",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Statement is a label, not a checkable fact about the deal."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-021",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-021",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "| Agreement no. | TM-2026-021 |"
+     }
+    ],
+    "why": "Order form states the same agreement number."
+   },
+   {
+    "id": "s3",
+    "words": "Wexcombe Marathon Highlights Package",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Wexcombe Marathon Highlights Package",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Deal: Wexcombe Marathon Highlights Package; Account: Wexcombe Marathon"
+     }
+    ],
+    "why": "CRM deal record links this package to Wexcombe Marathon."
+   },
+   {
+    "id": "s4",
+    "words": "exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "exclusive",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 19,
+      "text": "| Exclusivity | exclusive |"
+     }
+    ],
+    "why": "Order form states exclusive exclusivity."
+   },
+   {
+    "id": "s5",
+    "words": "15th September 2025",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "15.9.2025",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "| Term | 15.9.2025 - 14 Sep 26 |"
+     }
+    ],
+    "why": "Order form gives term start 15.9.2025."
+   },
+   {
+    "id": "s6",
+    "words": "30th August 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "30 August 2025",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 10,
+      "text": "| Signed | 30 August 2025 |"
+     }
+    ],
+    "why": "Order form states the same signature date."
+   },
+   {
+    "id": "s7",
+    "words": "Rhys Calloway",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Rhys Calloway",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 16,
+      "text": "| Client contact | Rhys Calloway |"
+     }
+    ],
+    "why": "Order form names Rhys Calloway as client contact."
+   },
+   {
+    "id": "s8",
+    "words": "43,000 EUR p.a.",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€ 43,000 per annum",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "| Fee | € 43,000 per annum |"
+     }
+    ],
+    "why": "Order form gives the same annual fee."
+   },
+   {
+    "id": "s9",
+    "words": "14/09/2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "14 Sep 26",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "| Term | 15.9.2025 - 14 Sep 26 |"
+     }
+    ],
+    "why": "Order form gives term end 14 Sep 26."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8633,
+  "output_tokens": 960,
+  "usd": 0.001343,
+  "ms": 3983,
+  "cached": false
+ }
+}

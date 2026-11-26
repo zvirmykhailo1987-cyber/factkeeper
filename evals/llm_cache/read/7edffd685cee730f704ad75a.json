@@ -1,0 +1,77 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-028-amendment-2026-05-11.md",
+  "sources/contracts/TM-2026-028.txt",
+  "sources/contracts/TM-2026-031.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-09-14-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "15/06/2025",
+    "kind": "start",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on the 15th day of June 2025 and continues until the 14th day of December 2026, unless terminated earlier by either party giving not less than ninety (90) days notice in writing."
+     },
+     {
+      "source": "S5",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on June 15, 2025 and continues until 14 June 2027, unless terminated earlier by either party giving not less than sixty (60) days notice in writing."
+     }
+    ],
+    "why": "No subject named; 15 June 2025 start matches both TM-2026-011 and TM-2026-028."
+   },
+   {
+    "id": "s7",
+    "words": "14/12/2026",
+    "kind": "end",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on the 15th day of June 2025 and continues until the 14th day of December 2026, unless terminated earlier by either party giving not less than ninety (90) days notice in writing."
+     }
+    ],
+    "why": "No subject named; only the Veltrino Highlights contract ends 14 Dec 2026, but identity uncertain."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8062,
+  "output_tokens": 426,
+  "usd": 0.020384,
+  "ms": 3089,
+  "cached": false
+ }
+}

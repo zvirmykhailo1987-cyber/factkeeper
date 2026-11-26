@@ -1,0 +1,106 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-training-clips.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-015.txt",
+  "sources/contracts/TM-2026-022-wexcombe-marathon.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-lumen-energy-drinks-training-clips.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-07-23-028-re-veltrino-cycling-brand-film-our-offer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-01-26-046-lumen-energy-drinks-training-clips-a-tho.eml",
+  "sources/email/2026-03-02-018-wexcombe-marathon-update.eml",
+  "sources/email/2026-03-21-020-question-on-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-05-047-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-04-21-038-castellan-fc-podcast.eml",
+  "sources/email/2026-06-17-019-brand-film-wexcombe-marathon.eml",
+  "sources/email/2026-07-26-049-people-update.eml",
+  "sources/email/2026-08-03-044-lumen-energy-drinks-training-clips.eml",
+  "sources/email/2026-08-13-021-wexcombe-marathon-brand-film.eml",
+  "sources/email/2026-09-28-045-lumen-energy-drinks-training-clips.eml",
+  "sources/meetings/2026-02-16-weekly.md",
+  "sources/meetings/2026-04-27-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s5",
+    "words": "31 May 2027",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "31st May 2028",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "| Term | 2025-06-01 - May 31, 2027 |"
+     },
+     {
+      "source": "S23",
+      "line": 12,
+      "text": "Lumen Energy Drinks agreed to keep going - the agreement is extended through 31st May 2028."
+     }
+    ],
+    "why": "Original term ended 31 May 2027; later extended through 31 May 2028."
+   },
+   {
+    "id": "s7",
+    "words": "under contract at the moment",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "under contract",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 11,
+      "text": "| Term | 2025-06-01 - May 31, 2027 |"
+     },
+     {
+      "source": "S23",
+      "line": 12,
+      "text": "Lumen Energy Drinks agreed to keep going - the agreement is extended through 31st May 2028."
+     }
+    ],
+    "why": "Agreement signed and extended through May 2028, so currently in force."
+   },
+   {
+    "id": "s12",
+    "words": "October 14, 2026",
+    "kind": "delivery",
+    "verdict": "supported",
+    "value": "Oct 14",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 18,
+      "text": "| Final delivery | 16 September 2026 |"
+     },
+     {
+      "source": "S26",
+      "line": 8,
+      "text": "Lumen Energy Drinks confirmed they are happy to get the final files on Oct 14 instead of September 16, 2026."
+     }
+    ],
+    "why": "Later email moves final delivery from 16 September to 14 October 2026."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8440,
+  "output_tokens": 514,
+  "usd": 0.02202,
+  "ms": 4044,
+  "cached": false
+ }
+}

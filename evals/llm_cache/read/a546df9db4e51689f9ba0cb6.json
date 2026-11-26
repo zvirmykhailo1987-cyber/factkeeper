@@ -1,0 +1,62 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/handbook/how-we-work.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/TM-2026-031-amendment-2026-06-29.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/meetings/2026-04-20-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "one account manager",
+    "kind": "owner",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Sources name account managers per client but nothing says exactly one applies to every client."
+   },
+   {
+    "id": "s2",
+    "words": "Write decisions down the same day.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "This is a process instruction, not a fact."
+   },
+   {
+    "id": "s3",
+    "words": "Two people check every export before it leaves the building.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "This is a process rule, not a fact."
+   },
+   {
+    "id": "s4",
+    "words": "See expenses.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "This is a pointer, not a fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3484,
+  "output_tokens": 281,
+  "usd": 0.000489,
+  "ms": 2173,
+  "cached": false
+ }
+}

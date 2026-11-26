@@ -1,0 +1,93 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/ferrin-athletes.html",
+  "sources/contracts/ferrin-2026.txt",
+  "sources/contracts/lowland-regatta-live.md",
+  "sources/crm/clients.csv",
+  "sources/hr/2026-07-01.md",
+  "sources/mail/2026-01-19 price.eml",
+  "sources/mail/2026-08-24 goodbye.eml",
+  "sources/notes/2026-05-11 Ferrin.md",
+  "sources/notes/2026-06-29 call Ferrin.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "2 March 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "2 March 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Contract states start of work on 2 March 2026."
+   },
+   {
+    "id": "s3",
+    "words": "30 October 2026",
+    "kind": "delivery",
+    "verdict": "stale",
+    "value": "16 October",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     },
+     {
+      "source": "S6",
+      "line": 6,
+      "text": "- final delivery moved from 30 September to 16 October, Judith agrees"
+     }
+    ],
+    "why": "Contract says delivery 30 Sept, not 30 Oct; later moved to 16 October."
+   },
+   {
+    "id": "s3",
+    "words": "30 October 2026",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "30 October 2026",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Start of work: 2 March 2026. Final delivery of all films: 30 September 2026. The contract ends on 30 October 2026."
+     }
+    ],
+    "why": "Contract end date is 30 October 2026."
+   },
+   {
+    "id": "s5",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in production",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 5,
+      "text": "- the pause is over, budget is released again, we continue"
+     }
+    ],
+    "why": "29 June call: pause over, work continues, replacing the on-hold status."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3099,
+  "output_tokens": 561,
+  "usd": 0.011808,
+  "ms": 4142,
+  "cached": false
+ }
+}

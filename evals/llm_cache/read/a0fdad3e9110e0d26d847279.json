@@ -1,0 +1,108 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/veltrino-cycling-matchday-live.md",
+  "sources/contracts/TM-2026-019-amendment-2026-03-23.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-022-amendment-2026-08-26.md",
+  "sources/contracts/TM-2026-022-veltrino-cycling.md",
+  "sources/contracts/order-form-aldermoor-racing-social-retainer.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-25-020-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-02-11-044-a-promotion.eml",
+  "sources/email/2026-03-23-045-team-news.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-03-015-tm-2026-019-veltrino-cycling-podcast.eml",
+  "sources/email/2026-07-23-019-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-08-20-021-question-on-veltrino-cycling-matchday-li.eml",
+  "sources/email/2026-08-23-009-question-on-aldermoor-racing-social-reta.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-02-23-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s7",
+    "words": "Ana Kovar",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 19,
+      "text": "Tallowmere's account manager is Ana Kovar."
+     }
+    ],
+    "why": "S1 names Ana Kovar as Tallowmere's account manager for the Veltrino Cycling matchday agreement."
+   },
+   {
+    "id": "s8",
+    "words": "€150,000/year",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "€150,000 per annum",
+    "quotes": [
+     {
+      "source": "S27",
+      "line": 7,
+      "text": "1. The fee of €134,000 p.a. is replaced by €150,000 per annum with effect from the 2nd day of October 2026."
+     }
+    ],
+    "why": "Amendment S27 replaces the fee with €150,000 per annum from 2 October 2026."
+   },
+   {
+    "id": "s9",
+    "words": "Veltrino Cycling",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Veltrino Cycling",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 6,
+      "text": "Tallowmere will produce the Veltrino Cycling Matchday Live for the Client."
+     }
+    ],
+    "why": "S1 confirms the Matchday Live is produced for Veltrino Cycling as the Client."
+   },
+   {
+    "id": "s10",
+    "words": "90 days",
+    "kind": "notice",
+    "verdict": "supported",
+    "value": "ninety (90) days",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 16,
+      "text": "Either party may terminate on ninety (90) days written notice."
+     }
+    ],
+    "why": "S1 terms state termination requires ninety days written notice."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8533,
+  "output_tokens": 531,
+  "usd": 0.001119,
+  "ms": 2888,
+  "cached": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/kestrel-footwear.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2024-12-14-010-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2024-12-18-011-re-kestrel-footwear-podcast-our-offer.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-03-024-ostrava-hoops-newsletter-a-thought.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-018-veltrino-cycling-matchday-live.eml",
+  "sources/email/2026-06-10-006-social-retainer-aldermoor-racing.eml",
+  "sources/email/2026-08-09-023-ostrava-hoops-newsletter.eml",
+  "sources/meetings/2025-12-15-weekly.md",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-04-06-weekly.md",
+  "sources/meetings/2026-05-25-weekly.md",
+  "sources/meetings/2026-06-22-weekly.md",
+  "sources/meetings/2026-07-06-weekly.md",
+  "sources/meetings/2026-07-13-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md",
+  "sources/meetings/2026-08-24-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading-style note with no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "kestrelfoo.example",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "kestrelfoo.example",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 4,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Ana Kovar; Last modified: 2025-10-11"
+     }
+    ],
+    "why": "Account table lists the same domain for Kestrel Footwear."
+   },
+   {
+    "id": "s3",
+    "words": "Jonas Keller",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Ana Kovar",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 4,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Ana Kovar; Last modified: 2025-10-11"
+     },
+     {
+      "source": "S27",
+      "line": 6,
+      "text": "Ana Kovar hands Kestrel Footwear Podcast over to Jonas Keller."
+     }
+    ],
+    "why": "Account owner was Ana Kovar; handover to Jonas Keller came later, August 2026."
+   },
+   {
+    "id": "s4",
+    "words": "Lukas Brandt",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Lukas Brandt",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 4,
+      "text": "Account: Kestrel Footwear; Domain: kestrelfoo.example; Industry: sponsor brand; Primary contact: Lukas Brandt; Account owner: Ana Kovar; Last modified: 2025-10-11"
+     }
+    ],
+    "why": "Primary contact for Kestrel Footwear is Lukas Brandt."
+   },
+   {
+    "id": "s5",
+    "words": "under contract at the moment",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "Podcast term runs to December 2026 but no statement of current status is given."
+   },
+   {
+    "id": "s6",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Navigation link with no checkable fact."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8481,
+  "output_tokens": 786,
+  "usd": 0.001241,
+  "ms": 3523,
+  "cached": false
+ }
+}

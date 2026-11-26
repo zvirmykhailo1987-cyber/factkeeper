@@ -1,0 +1,57 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/projects/keepers-log.md",
+  "sources/contracts/ironvale.md",
+  "sources/contracts/morrow.md",
+  "sources/contracts/saltmarsh.md",
+  "sources/crm/people.csv",
+  "sources/crm/projects.csv",
+  "sources/email/a.eml",
+  "sources/email/b.eml",
+  "sources/email/c.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Saltmarsh Goalkeeping",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Client name label only, no checkable fact."
+   },
+   {
+    "id": "s2",
+    "words": "paused by the client in August",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "restart Keeper's Log with the November number",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "as agreed on the phone: we pause Keeper's Log until further notice."
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "we can pick it up again. Please restart Keeper's Log with the November number. The monthly fee drops to 1.700 euros though, as we discussed and you accepted on Friday."
+     }
+    ],
+    "why": "Paused on 3 Aug, but client asked on 28 Sep to restart."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3097,
+  "output_tokens": 283,
+  "usd": 0.009024,
+  "ms": 3042,
+  "cached": false
+ }
+}

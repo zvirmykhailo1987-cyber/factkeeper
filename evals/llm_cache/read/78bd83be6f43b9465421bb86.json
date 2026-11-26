@@ -1,0 +1,99 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sheets/sponsors.csv",
+  "sources/agreements/aurora.txt",
+  "sources/agreements/pellegrin.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/staff.csv",
+  "sources/inbox/2026-07-14.eml",
+  "sources/inbox/2026-09-03.eml",
+  "sources/inbox/2026-09-21.eml",
+  "sources/meeting-notes/2026-06-29.md",
+  "sources/meeting-notes/2026-10-12.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "EUR 5,500",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "EUR 6,200",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 7,
+      "text": "Sponsorship fee: EUR 5,500 net per month"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "as agreed on Friday we raise the sponsoring of Extra Time to EUR 6,200 a month from August, in exchange for the mid-roll. I attach the signed amendment."
+     }
+    ],
+    "why": "Older agreement had 5,500; later mail raises it to 6,200 from August."
+   },
+   {
+    "id": "s1",
+    "words": "28/02/2027",
+    "kind": "end",
+    "verdict": "supported",
+    "value": "28 February 2027",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 8,
+      "text": "Period: 1 March 2026 until 28 February 2027"
+     }
+    ],
+    "why": "Contract period ends 28 February 2027."
+   },
+   {
+    "id": "s1",
+    "words": "Lena Ostrowska",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Lena Ostrowska",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Account: Aurora Mobile; Show: Extra Time; Owner: Lena Ostrowska; Phase: Won; Last change: 2026-03-01"
+     },
+     {
+      "source": "S8",
+      "line": 8,
+      "text": "Lena keeps Aurora Mobile."
+     }
+    ],
+    "why": "Lena is owner of the Aurora Mobile account."
+   },
+   {
+    "id": "s1",
+    "words": "30",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "1 month",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "Notice: 1 month to the end of a month"
+     }
+    ],
+    "why": "Contract states notice of 1 month to end of a month, not 30 days."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3238,
+  "output_tokens": 593,
+  "usd": 0.00062,
+  "ms": 3104,
+  "cached": false
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/clients/marlow-finch.md",
+  "sources/contracts/grand-canal.md",
+  "sources/contracts/vaulters/2024-framework.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/people.csv",
+  "sources/mail/marlow.eml",
+  "sources/mail/staff-news.eml",
+  "sources/minutes/2026-07-13.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Teo Marin",
+    "kind": "owner",
+    "verdict": "stale",
+    "value": "Gaspard Petit",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "from the same day Gaspard Petit looks after Grand Canal Swim, because Teo is going to be busy with the new series."
+     }
+    ],
+    "why": "Marlow & Finch was Teo's lead, but the account went to another agency; owner statement is outdated."
+   },
+   {
+    "id": "s2",
+    "words": "Adaeze Obi",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Adaeze Obi",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     }
+    ],
+    "why": "CRM lists Adaeze Obi as the Marlow & Finch contact person."
+   },
+   {
+    "id": "s3",
+    "words": "lead",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "lost to another agency",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Client: Marlow & Finch Outfitters; Contact person: Adaeze Obi; Account lead: Teo Marin; State: lead; Touched: 2026-01-15"
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze."
+     }
+    ],
+    "why": "Marlow & Finch went with another agency, so the lead is no longer open."
+   },
+   {
+    "id": "s4",
+    "words": "Outdoor brand.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage describes Marlow & Finch as an outdoor brand."
+   },
+   {
+    "id": "s5",
+    "words": "Adaeze wants a branded series.",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions Adaeze wanting a branded series."
+   },
+   {
+    "id": "s6",
+    "words": "Nothing signed.",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "not signed",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "bad news, Marlow & Finch Outfitters went with another agency. I will keep in touch with Adaeze."
+     }
+    ],
+    "why": "Marlow & Finch went with another agency, so nothing was signed with them."
+   },
+   {
+    "id": "s7",
+    "words": "between 30 and 40k",
+    "kind": "budget",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a Marlow & Finch budget range."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3249,
+  "output_tokens": 869,
+  "usd": 0.000759,
+  "ms": 3296,
+  "cached": false
+ }
+}

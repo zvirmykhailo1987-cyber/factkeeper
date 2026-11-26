@@ -1,0 +1,196 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/halvorsen-cup-social-retainer.md",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-017-amendment-2026-02-02.md",
+  "sources/contracts/TM-2026-017.txt",
+  "sources/contracts/TM-2026-020-amendment-2026-07-02.md",
+  "sources/contracts/TM-2026-024-ostrava-hoops.md",
+  "sources/contracts/TM-2026-026-amendment-2026-09-15.md",
+  "sources/contracts/order-form-halvorsen-cup-matchday-live.md",
+  "sources/contracts/order-form-kestrel-footwear-docuseries.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-03-013-halvorsen-cup-social-retainer.eml",
+  "sources/email/2025-12-17-009-social-retainer-halvorsen-cup.eml",
+  "sources/email/2026-02-11-012-question-on-halvorsen-cup-social-retaine.eml",
+  "sources/email/2026-02-11-015-halvorsen-cup-matchday-live.eml",
+  "sources/email/2026-03-26-001-tm-2026-013-granata-tennis-academy-socia.eml",
+  "sources/email/2026-04-24-004-granata-tennis-academy-social-retainer-a.eml",
+  "sources/email/2026-04-28-010-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-05-12-014-halvorsen-cup-matchday-live-a-thought.eml",
+  "sources/email/2026-06-15-011-halvorsen-cup-social-retainer.eml",
+  "sources/email/2026-06-18-002-social-retainer-granata-tennis-academy.eml",
+  "sources/email/2026-10-04-003-granata-tennis-academy-social-retainer.eml",
+  "sources/email/2026-10-10-025-ostrava-hoops-docuseries-a-thought.eml",
+  "sources/meetings/2026-06-22-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Halvorsen Cup",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Halvorsen Cup",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 1,
+      "text": "PRODUCTION AND MEDIA SERVICES CONTRACT"
+     },
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "between Tallowmere Sport & Media and Halvorsen Cup GmbH"
+     }
+    ],
+    "why": "Contract and account name confirm the client is Halvorsen Cup."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-017",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-017",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 2,
+      "text": "Reference: TM-2026-017"
+     }
+    ],
+    "why": "Contract reference matches the statement's id."
+   },
+   {
+    "id": "s3",
+    "words": "Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Social Retainer",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "Project: Halvorsen Cup Social Retainer"
+     }
+    ],
+    "why": "Project name is Halvorsen Cup Social Retainer."
+   },
+   {
+    "id": "s4",
+    "words": "€14k/mo",
+    "kind": "rate",
+    "verdict": "stale",
+    "value": "EUR 12,000 pcm",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 11,
+      "text": "3. Consideration. In return the client pays EUR 12,000 pcm. Payment is due sixty (60) days after the date of invoice."
+     },
+     {
+      "source": "S17",
+      "line": 10,
+      "text": "the Halvorsen Cup Social Retainer is now 14,000 euros a month - they said yes this morning"
+     }
+    ],
+    "why": "Later email raised it to 14,000 a month, so the statement is current; but the contract says 12,000."
+   },
+   {
+    "id": "s5",
+    "words": "14 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "two weeks from receipt of invoice",
+    "quotes": [
+     {
+      "source": "S19",
+      "line": 10,
+      "text": "We confirm the amended payment terms for Halvorsen Cup Social Retainer: two weeks from receipt of invoice."
+     }
+    ],
+    "why": "Confirmed amended payment terms of two weeks from invoice receipt."
+   },
+   {
+    "id": "s6",
+    "words": "ongoing",
+    "kind": "status",
+    "verdict": "unclear",
+    "value": "",
+    "quotes": [],
+    "why": "No passage states the current stage of the retainer."
+   },
+   {
+    "id": "s7",
+    "words": "exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "exclusive basis",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 12,
+      "text": "4. Rights. Tallowmere grants the rights on an exclusive basis."
+     }
+    ],
+    "why": "Rights are granted on an exclusive basis."
+   },
+   {
+    "id": "s8",
+    "words": "worldwide",
+    "kind": "territory",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives the territory of the Halvorsen Cup Social Retainer."
+   },
+   {
+    "id": "s9",
+    "words": "14 days",
+    "kind": "notice",
+    "verdict": "contradicted",
+    "value": "90 days",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 9,
+      "text": "1. Commencement. The contract starts on February 1, 2025 and continues until 31 July 2027, unless terminated earlier by either party giving not less than 90 days notice in writing."
+     }
+    ],
+    "why": "Contract requires 90 days written notice to terminate, not 14."
+   },
+   {
+    "id": "s10",
+    "words": "11%",
+    "kind": "commission",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a commission rate for this retainer."
+   },
+   {
+    "id": "s11",
+    "words": "8%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a discount for this retainer."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8605,
+  "output_tokens": 1248,
+  "usd": 0.001484,
+  "ms": 4799,
+  "cached": false
+ }
+}

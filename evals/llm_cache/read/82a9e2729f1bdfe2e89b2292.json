@@ -1,0 +1,76 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/partners/baltic-handball-cup.md",
+  "sources/agreements/mira-grip.md",
+  "sources/agreements/skeld-2025.md",
+  "sources/inbox/cup-signed.eml",
+  "sources/inbox/skeld-lead.eml",
+  "sources/minutes/2026-02-16.md",
+  "sources/minutes/2026-05-04.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "in negotiation",
+    "kind": "status",
+    "verdict": "stale",
+    "value": "signed order received",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "the board approved it yesterday, please find the signed order attached."
+     }
+    ],
+    "why": "Order since approved and signed, so negotiation status is outdated."
+   },
+   {
+    "id": "s3",
+    "words": "Pia Voll",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Pia Voll",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 2,
+      "text": "To: Pia Voll <pia@hallside.example>"
+     }
+    ],
+    "why": "Tomasz writes to Pia about the Baltic Handball Cup package; she leads it."
+   },
+   {
+    "id": "s4",
+    "words": "Tomasz Wrona, tournament director",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Tomasz Wrona",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 10,
+      "text": "Tomasz Wrona"
+     },
+     {
+      "source": "S6",
+      "line": 11,
+      "text": "Tournament director, Baltic Handball Cup"
+     }
+    ],
+    "why": "Signature gives name and title for the Baltic Handball Cup."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2642,
+  "output_tokens": 382,
+  "usd": 0.009104,
+  "ms": 3576,
+  "cached": false
+ }
+}

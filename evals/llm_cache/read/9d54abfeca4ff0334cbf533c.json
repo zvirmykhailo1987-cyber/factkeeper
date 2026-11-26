@@ -1,0 +1,94 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/shows/deep-end.md",
+  "sources/crm/partners.csv",
+  "sources/deals/harbour-half-agreement.md",
+  "sources/deals/nordlys-2025.txt",
+  "sources/mail/2026-05-27-nordlys-renewal.eml",
+  "sources/mail/2026-06-30-nordlys-owner.eml",
+  "sources/mail/2026-07-02-host.eml",
+  "sources/minutes/2026-01-14.md",
+  "sources/minutes/2026-03-03.md",
+  "sources/minutes/2026-04-20.md",
+  "sources/minutes/2026-09-11.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2",
+    "words": "in production",
+    "kind": "status",
+    "verdict": "supported",
+    "value": "in production",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Salt Lane Audio Ltd produces the podcast Deep End for Harbour Half Events Ltd."
+     },
+     {
+      "source": "S9",
+      "line": 6,
+      "text": "morning all, quick one: Dev is done with Deep End after ep 11, Marnie Cole hosts from episode 12."
+     }
+    ],
+    "why": "Show running: 22-episode run from Feb to Dec 2026, host change mid-run."
+   },
+   {
+    "id": "s3",
+    "words": "Swimming podcast made for the Harbour Half",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 5,
+      "text": "Salt Lane Audio Ltd produces the podcast Deep End for Harbour Half Events Ltd."
+     }
+    ],
+    "why": "Made for Harbour Half is stated; swimming topic is never mentioned."
+   },
+   {
+    "id": "s6",
+    "words": "Dev Kapoor",
+    "kind": "role",
+    "verdict": "stale",
+    "value": "Marnie Cole",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 11,
+      "text": "- host: Dev Kapoor"
+     },
+     {
+      "source": "S9",
+      "line": 6,
+      "text": "morning all, quick one: Dev is done with Deep End after ep 11, Marnie Cole hosts from episode 12."
+     }
+    ],
+    "why": "Dev hosted until episode 11; Marnie Cole hosts from episode 12."
+   },
+   {
+    "id": "s7",
+    "words": "Tomas Riha",
+    "kind": "producer",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage names a producer for Deep End; Tomas is only an author."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3281,
+  "output_tokens": 575,
+  "usd": 0.012312,
+  "ms": 4524,
+  "cached": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/lumen-energy-drinks-podcast.md",
+  "sources/contracts/TM-2026-019-veltrino-cycling.md",
+  "sources/contracts/TM-2026-023.txt",
+  "sources/contracts/TM-2026-027-amendment-2026-08-03.md",
+  "sources/contracts/TM-2026-029-halvorsen-cup.md",
+  "sources/contracts/order-form-lumen-energy-drinks-podcast.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-06-17-025-lumen-energy-drinks-matchday-live-our-of.eml",
+  "sources/email/2025-06-21-026-re-lumen-energy-drinks-matchday-live-our.eml",
+  "sources/email/2025-12-01-022-newsletter-ostrava-hoops.eml",
+  "sources/email/2026-01-19-027-lumen-energy-drinks-update.eml",
+  "sources/email/2026-01-24-033-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-01-29-014-kestrel-footwear-podcast-a-thought.eml",
+  "sources/email/2026-03-12-032-lumen-energy-drinks-podcast-a-thought.eml",
+  "sources/email/2026-04-01-013-question-on-kestrel-footwear-podcast.eml",
+  "sources/email/2026-04-09-030-lumen-energy-drinks-matchday-live.eml",
+  "sources/email/2026-05-08-012-podcast-kestrel-footwear.eml",
+  "sources/email/2026-05-15-005-brackwater-rowing-podcast.eml",
+  "sources/email/2026-05-17-031-question-on-lumen-energy-drinks-matchday.eml",
+  "sources/email/2026-05-23-004-question-on-brackwater-rowing-podcast.eml",
+  "sources/email/2026-06-08-028-matchday-live-lumen-energy-drinks.eml",
+  "sources/email/2026-06-10-017-veltrino-cycling-podcast.eml",
+  "sources/email/2026-08-10-016-veltrino-cycling-podcast-a-thought.eml",
+  "sources/email/2026-09-14-029-matchday-live-lumen-energy-drinks.eml",
+  "sources/meetings/2026-01-26-weekly.md",
+  "sources/meetings/2026-08-10-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Lumen Energy Drinks",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Lumen Energy Drinks GmbH."
+     }
+    ],
+    "why": "Client name appears in the order form."
+   },
+   {
+    "id": "s2",
+    "words": "Podcast",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Lumen Energy Drinks Podcast",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 9,
+      "text": "| Project | Lumen Energy Drinks Podcast |"
+     }
+    ],
+    "why": "The order form names the project as a podcast."
+   },
+   {
+    "id": "s3",
+    "words": "April 10, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "April 10, 2025",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 10,
+      "text": "| Signed | April 10, 2025 |"
+     }
+    ],
+    "why": "Order form records signing on that date."
+   },
+   {
+    "id": "s4",
+    "words": "30 days after they are issued",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "30 days net",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 13,
+      "text": "| Payment terms | 30 days net |"
+     }
+    ],
+    "why": "Order form states net 30 payment terms."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8690,
+  "output_tokens": 446,
+  "usd": 0.001092,
+  "ms": 2501,
+  "cached": false
+ }
+}

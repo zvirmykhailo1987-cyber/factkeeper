@@ -1,0 +1,100 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/castellan-fc-highlights-package.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-023-amendment-2026-03-02.md",
+  "sources/contracts/TM-2026-023-amendment-2026-04-09.md",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/order-form-castellan-fc-highlights-package.md",
+  "sources/contracts/order-form-castellan-fc-newsletter.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/email/2025-12-06-002-question-on-veltrino-cycling-highlights-.eml",
+  "sources/email/2025-12-18-023-question-on-castellan-fc-highlights-pack.eml",
+  "sources/email/2026-01-23-021-castellan-fc-newsletter.eml",
+  "sources/email/2026-03-30-001-veltrino-cycling-update.eml",
+  "sources/email/2026-04-27-009-newsletter-aldermoor-racing.eml",
+  "sources/email/2026-05-07-024-castellan-fc-highlights-package.eml",
+  "sources/email/2026-05-10-020-castellan-fc-newsletter.eml",
+  "sources/email/2026-05-29-022-castellan-fc-highlights-package.eml",
+  "sources/email/2026-08-05-003-question-on-veltrino-cycling-highlights-.eml",
+  "sources/meetings/2025-12-08-weekly.md",
+  "sources/meetings/2026-03-02-weekly.md",
+  "sources/meetings/2026-03-09-weekly.md",
+  "sources/meetings/2026-05-11-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Castellan FC",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Castellan FC",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 3,
+      "text": "This order form is an agreement between Tallowmere Sport & Media and Castellan FC BV."
+     }
+    ],
+    "why": "Client name appears in the order form for TM-2026-023."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-023",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-023",
+    "quotes": [
+     {
+      "source": "S4",
+      "line": 7,
+      "text": "| Agreement no. | TM-2026-023 |"
+     }
+    ],
+    "why": "Agreement number matches the order form."
+   },
+   {
+    "id": "s3",
+    "words": "",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Heading with no factual claim."
+   },
+   {
+    "id": "s4",
+    "words": "cancelled",
+    "kind": "status",
+    "verdict": "contradicted",
+    "value": "ended",
+    "quotes": [
+     {
+      "source": "S24",
+      "line": 10,
+      "text": "We hereby confirm the termination of the agreement; the Castellan FC Highlights Package has ended."
+     }
+    ],
+    "why": "Termination letter says the package ended, not cancelled."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8225,
+  "output_tokens": 400,
+  "usd": 0.001022,
+  "ms": 2450,
+  "cached": false
+ }
+}

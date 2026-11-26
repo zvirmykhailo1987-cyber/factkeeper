@@ -1,0 +1,165 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/deals/ostrava-hoops-social-retainer.md",
+  "sources/contracts/TM-2026-011-amendment-2025-12-18.md",
+  "sources/contracts/TM-2026-011-amendment-2026-03-04.md",
+  "sources/contracts/TM-2026-011.txt",
+  "sources/contracts/TM-2026-013.txt",
+  "sources/contracts/TM-2026-019.txt",
+  "sources/contracts/TM-2026-034-brackwater-rowing.md",
+  "sources/contracts/TM-2026-037-ostrava-hoops.md",
+  "sources/crm/accounts.csv",
+  "sources/crm/contacts.csv",
+  "sources/crm/deals.csv",
+  "sources/crm/staff.csv",
+  "sources/email/2025-12-07-040-question-on-ostrava-hoops-social-retaine.eml",
+  "sources/email/2026-02-17-004-re-veltrino-cycling-social-retainer.eml",
+  "sources/email/2026-03-13-039-social-retainer-ostrava-hoops.eml",
+  "sources/email/2026-04-07-019-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-07-18-005-veltrino-cycling-social-retainer-a-thoug.eml",
+  "sources/email/2026-08-09-006-question-on-veltrino-cycling-social-reta.eml",
+  "sources/email/2026-08-20-041-ostrava-hoops-social-retainer-a-thought.eml",
+  "sources/email/2026-09-16-018-halvorsen-cup-social-retainer-a-thought.eml",
+  "sources/email/2026-09-29-017-halvorsen-cup-social-retainer.eml",
+  "sources/meetings/2026-02-02-weekly.md",
+  "sources/meetings/2026-10-05-weekly.md"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Ostrava Hoops",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ostrava Hoops",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "This agreement is made on May 19, 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Ostrava Hoops Ltd (\"the Client\"), represented by Greta Holm."
+     }
+    ],
+    "why": "Client name matches the signed agreement."
+   },
+   {
+    "id": "s2",
+    "words": "TM-2026-037",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "TM-2026-037",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 1,
+      "text": "# Services Agreement TM-2026-037"
+     }
+    ],
+    "why": "Reference matches the agreement heading."
+   },
+   {
+    "id": "s3",
+    "words": "Social Retainer",
+    "kind": "other",
+    "verdict": "supported",
+    "value": "Ostrava Hoops Social Retainer",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 6,
+      "text": "Tallowmere will produce the Ostrava Hoops Social Retainer for the Client. The services comprise 167 posts."
+     }
+    ],
+    "why": "Service name matches the agreement."
+   },
+   {
+    "id": "s4",
+    "words": "€12,000/month",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "EUR 12,000.00 per month",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 12,
+      "text": "The Client shall pay a fee of EUR 12,000.00 per month, excluding VAT. Invoices are payable within 30 days of receipt of the invoice."
+     }
+    ],
+    "why": "Monthly fee matches the agreement."
+   },
+   {
+    "id": "s5",
+    "words": "14 days",
+    "kind": "payment_terms",
+    "verdict": "supported",
+    "value": "two weeks",
+    "quotes": [
+     {
+      "source": "S12",
+      "line": 6,
+      "text": "- Ostrava Hoops Social Retainer: payment terms 30 days -> two weeks, agreed with their finance"
+     }
+    ],
+    "why": "Later minutes changed payment terms from 30 days to two weeks."
+   },
+   {
+    "id": "s6",
+    "words": "€4.500",
+    "kind": "kill_fee",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage gives a kill fee for this retainer."
+   },
+   {
+    "id": "s7",
+    "words": "non-exclusive",
+    "kind": "exclusivity",
+    "verdict": "supported",
+    "value": "non-exclusive",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 18,
+      "text": "Nothing in this agreement grants exclusivity; the licence is non-exclusive."
+     }
+    ],
+    "why": "Agreement states the licence is non-exclusive."
+   },
+   {
+    "id": "s8",
+    "words": "7.5%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a discount on the rate card."
+   },
+   {
+    "id": "s9",
+    "words": "May 19, 2025",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "May 19, 2025",
+    "quotes": [
+     {
+      "source": "S2",
+      "line": 3,
+      "text": "This agreement is made on May 19, 2025 between Tallowmere Sport & Media (\"Tallowmere\") and Ostrava Hoops Ltd (\"the Client\"), represented by Greta Holm."
+     }
+    ],
+    "why": "Agreement date matches the statement."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8332,
+  "output_tokens": 1075,
+  "usd": 0.001371,
+  "ms": 4245,
+  "cached": false
+ }
+}

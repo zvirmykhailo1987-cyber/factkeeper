@@ -1,0 +1,104 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/vitalis.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s1",
+    "words": "Tomasz Wrona",
+    "kind": "owner",
+    "verdict": "supported",
+    "value": "Tomasz Wrona",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 4,
+      "text": "Account: Vitalis Water; Owner: Tomasz Wrona; Stage: won; Yearly value (kEUR): 21; Last update: 2026-06-19"
+     }
+    ],
+    "why": "Vitalis Water owner in CRM table is Tomasz Wrona."
+   },
+   {
+    "id": "s2",
+    "words": "Water for all venues.",
+    "kind": "other",
+    "verdict": "not_a_fact",
+    "value": "",
+    "quotes": [],
+    "why": "Descriptive marketing line, not a checkable fact."
+   },
+   {
+    "id": "s3a",
+    "words": "€18.5k p.a.",
+    "kind": "value",
+    "verdict": "stale",
+    "value": "21k a year",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "the cash part is now 21k a year, up from 18.5k."
+     },
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "the cash part is now 21k a year, up from 18.5k."
+     }
+    ],
+    "why": "Extension raised cash part from 18.5k to 21k a year."
+   },
+   {
+    "id": "s3b",
+    "words": "the bottles on top",
+    "kind": "other",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions bottles as part of the deal."
+   },
+   {
+    "id": "s4",
+    "words": "31/05/2027",
+    "kind": "end",
+    "verdict": "stale",
+    "value": "31 May 2029",
+    "quotes": [
+     {
+      "source": "S6",
+      "line": 8,
+      "text": "new expiry 31 May 2029 (old one 31 May 2027)"
+     }
+    ],
+    "why": "Extension moved expiry from 31 May 2027 to 31 May 2029."
+   },
+   {
+    "id": "s5",
+    "words": "€2,500",
+    "kind": "bonus",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a bonus for Vitalis Water."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3252,
+  "output_tokens": 642,
+  "usd": 0.000646,
+  "ms": 3422,
+  "cached": false
+ }
+}

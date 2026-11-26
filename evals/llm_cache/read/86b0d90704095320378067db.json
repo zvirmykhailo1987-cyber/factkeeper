@@ -1,0 +1,103 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/broadcast.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml",
+  "sources/mail/vitalis.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s3",
+    "words": "Bruno Lang",
+    "kind": "owner",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [
+     {
+      "source": "S3",
+      "line": 5,
+      "text": "Account: Meridian TV; Owner: Bruno Lang; Stage: won; Yearly value (kEUR): 310; Last update: 2024-06-10"
+     }
+    ],
+    "why": "Bruno Lang is not one of our listed people, so ownership cannot be confirmed."
+   },
+   {
+    "id": "s3",
+    "words": "Celine Roux",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Celine Roux",
+    "quotes": [
+     {
+      "source": "S1",
+      "line": 8,
+      "text": "4. Contact persons are Celine Roux (Broadcaster) and Bruno Lang (League)."
+     }
+    ],
+    "why": "Celine Roux is the Broadcaster's contact person in the agreement."
+   },
+   {
+    "id": "s7",
+    "words": "70/30 in our favour - 70% of net ad revenue to us",
+    "kind": "commission",
+    "verdict": "contradicted",
+    "value": "60 per cent",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "Net advertising revenue is shared: the League receives 60 per cent and StreamCorner 40 per cent."
+     }
+    ],
+    "why": "The licence gives the League 60 per cent, not 70."
+   },
+   {
+    "id": "s8",
+    "words": "signed",
+    "kind": "signed",
+    "verdict": "supported",
+    "value": "21 August 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 3,
+      "text": "Made between Corridor League Office and StreamCorner Ltd on 21 August 2026."
+     }
+    ],
+    "why": "The licence was made on 21 August 2026."
+   },
+   {
+    "id": "s8",
+    "words": "1 Sept 2026",
+    "kind": "start",
+    "verdict": "supported",
+    "value": "1 September 2026",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 5,
+      "text": "StreamCorner may show highlights on a non-exclusive basis from 1 September 2026."
+     }
+    ],
+    "why": "The licence starts 1 September 2026, the same date written differently."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3309,
+  "output_tokens": 663,
+  "usd": 0.013248,
+  "ms": 4882,
+  "cached": false
+ }
+}

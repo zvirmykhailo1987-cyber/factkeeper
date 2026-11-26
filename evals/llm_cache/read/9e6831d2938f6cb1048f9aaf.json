@@ -1,0 +1,121 @@
+{
+ "purpose": "read",
+ "version": "v3",
+ "files": [
+  "pages/sponsors/kolibri-air.md",
+  "sources/contracts/hartmann-sponsoring.md",
+  "sources/contracts/meridian.txt",
+  "sources/contracts/streamcorner.md",
+  "sources/crm/sponsors.csv",
+  "sources/crm/team.csv",
+  "sources/mail/kolibri-1.eml",
+  "sources/mail/kolibri-2.eml"
+ ],
+ "answer": {
+  "answers": [
+   {
+    "id": "s2a",
+    "words": "40k EUR a season",
+    "kind": "value",
+    "verdict": "supported",
+    "value": "40k per season",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028."
+     }
+    ],
+    "why": "Confirmed 40k per season in the reply."
+   },
+   {
+    "id": "s2b",
+    "words": "120 seats",
+    "kind": "count",
+    "verdict": "contradicted",
+    "value": "100 seats",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "confirmed. 40k per season + 100 seats for the teams, 2 seasons, ends with the season on 30 June 2028."
+     },
+     {
+      "source": "S5",
+      "line": 14,
+      "text": "> What about 45k and 120 seats? Then I can close it today."
+     }
+    ],
+    "why": "120 seats was only a proposal; confirmed deal has 100 seats."
+   },
+   {
+    "id": "s3",
+    "words": "Lena owns it.",
+    "kind": "owner",
+    "verdict": "contradicted",
+    "value": "Tomasz Wrona",
+    "quotes": [
+     {
+      "source": "S7",
+      "line": 8,
+      "text": "Kolibri Air goes to Tomasz Wrona"
+     },
+     {
+      "source": "S3",
+      "line": 3,
+      "text": "Account: Kolibri Air; Owner: Tomasz Wrona; Stage: won; Yearly value (kEUR): 40; Last update: 2026-08-25"
+     }
+    ],
+    "why": "Kolibri Air moved to Tomasz Wrona from September."
+   },
+   {
+    "id": "s4",
+    "words": "Amira Sol",
+    "kind": "contact",
+    "verdict": "supported",
+    "value": "Amira Sol",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 1,
+      "text": "From: \"Sol, Amira\" <a.sol@kolibriair.example>"
+     }
+    ],
+    "why": "Amira Sol is the Kolibri Air correspondent on the deal."
+   },
+   {
+    "id": "s5",
+    "words": "15 Nov 2026",
+    "kind": "notice_by",
+    "verdict": "contradicted",
+    "value": "15 November 2027",
+    "quotes": [
+     {
+      "source": "S5",
+      "line": 8,
+      "text": "Option to renew has to be declared until 15 November 2027 latest."
+     }
+    ],
+    "why": "Renewal option deadline is 15 November 2027, not 2026."
+   },
+   {
+    "id": "s6",
+    "words": "20%",
+    "kind": "discount",
+    "verdict": "unsupported",
+    "value": "",
+    "quotes": [],
+    "why": "No passage mentions a league staff discount for Kolibri Air."
+   }
+  ]
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3197,
+  "output_tokens": 813,
+  "usd": 0.014524,
+  "ms": 6166,
+  "cached": false
+ }
+}
