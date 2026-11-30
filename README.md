@@ -249,8 +249,8 @@ purpose, 217 caught, among them the eight kinds that survived the first audit an
 ones were run on the code before the second audit's fixes and not all again after them; bugs that survived a run were caught after
 tests were added and run again with `--again`; three that no test can tell from the original were taken out, see DESIGN), `evals/results/e2e.json` (46 of 46 checks against the live
 process, the MCP server and the command line), `evals/results/e2e-container.json` (26 of 26 against the read-only container). Every
-step of `.github/workflows/ci.yml` was run in a `python:3.12-slim` container with the environment the file sets; GitHub itself has
-not run it.
+step of `.github/workflows/ci.yml` was run in a `python:3.12-slim` container with the environment the file sets, and the workflow now runs on
+GitHub on every push.
 
 ## Run it
 
@@ -357,7 +357,6 @@ demo contains invented companies and people only.
 - **Gemini**: no real call was made. Its thinking is not turned off by this code.
 - **Google Workspace**: import was tested on files shaped like its exports, not on a real export.
 - **`connectors/apps-script/Export.gs`**: checked for syntax only, never run in Apps Script.
-- **GitHub Actions**: the steps were run in a local container, not on GitHub.
 
 ## Limits
 
