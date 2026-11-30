@@ -244,7 +244,7 @@ their deals, 31 days, nobody edits a page. 51 statements are wrong on the first 
 accepts everything took those 2 as well. (Before the second audit it was 2 wrong at the end and 70 accepted: two fees that one side
 gives for a period and the other does not are now questions, and no correction is offered for them.)
 
-**Tests**: `docs/test-results.json` (1158 tests, 96.0% branch coverage), `docs/mutation-results.json` (218 bugs injected on
+**Tests**: `docs/test-results.json` (1159 tests, 96.0% branch coverage), `docs/mutation-results.json` (218 bugs injected on
 purpose, 218 caught, among them the eight kinds that survived the first audit and 31 for the classes of the second; the 186 older
 ones were run on the code before the second audit's fixes and not all again after them; bugs that survived a run were caught after
 tests were added and run again with `--again`; three that no test can tell from the original were taken out, see DESIGN), `evals/results/e2e.json` (46 of 46 checks against the live

@@ -284,6 +284,52 @@ def test_two_processes_share_one_cap(tmp_path: Path) -> None:
     assert 0.15 < billed <= recorded + 1e-9 and recorded <= 0.2
 
 
+def test_a_reservation_waits_for_another_that_is_writing(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Another process holds the file for writing, in the middle of its own reservation. A reservation that takes the
+    file at once waits for it and is then made; one that only begins reads first and finds the file locked when it
+    writes. The other process lets go only when this one has had two seconds, or has given up: no timing to win."""
+    path = tmp_path / "spend.sqlite"
+    first = Ledger(path, 1.0)
+    first.release(first.reserve("m", 0.01))  # the file and its table exist
+    other = sqlite3.connect(path, isolation_level=None, timeout=30)
+    other.execute("BEGIN IMMEDIATE")
+    other.execute("INSERT INTO spend (at, run, model, worst, billed, state) VALUES ('t', 'other', 'm', 1, 0, 'reserved')")
+    begun, connect = threading.Event(), sqlite3.connect
+
+    class Tells:
+        def __init__(self, con: sqlite3.Connection) -> None:
+            self.con = con
+
+        def execute(self, sql: str, *args: Any) -> sqlite3.Cursor:
+            if sql.startswith("BEGIN"):
+                begun.set()
+            return self.con.execute(sql, *args)
+
+        def close(self) -> None:
+            self.con.close()
+
+    monkeypatch.setattr(sqlite3, "connect", lambda *a, **k: Tells(connect(*a, **k)))
+    got: list[str] = []
+
+    def one() -> None:
+        try:
+            Ledger(path, 1.0).reserve("m", 0.1)
+            got.append("reserved")
+        except Unusable:
+            got.append("locked")
+
+    t = threading.Thread(target=one)
+    t.start()
+    assert begun.wait(30)
+    t.join(2.0)
+    other.execute("COMMIT")
+    other.close()
+    t.join(60)
+    monkeypatch.undo()
+    assert got == ["reserved"]
+    assert Ledger(path, 1.0).total == pytest.approx(0.1 + 1e-9)
+
+
 def test_a_process_killed_in_a_call_is_billed_at_its_worst_case(tmp_path: Path) -> None:
     for _ in range(4):
         billed, recorded = spend(tmp_path, 0.02, "die", 1)
