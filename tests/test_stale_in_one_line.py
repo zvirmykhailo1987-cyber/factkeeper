@@ -50,3 +50,18 @@ def test_the_pages_own_label_in_a_contract_is_no_party(analyse: Run) -> None:
     )
     r = next(x for x in res.readings if x.words == "14 August 2026")
     assert r.verdict == "stale", r.why
+
+
+def test_the_old_value_marked_so_far_in_the_changing_line_makes_it_stale(analyse: Run) -> None:
+    line = "Otter Cup Film: Mia Stone is Head of Accounts from 1 June (so far producer). Agreed."
+    a = analyse(
+        {
+            "pages/deals/otter.md": PAGE + "\nMia Stone is the producer of the Otter Cup Film.\n",
+            "sources/crm/deals.csv": CRM,
+            "sources/crm/staff.csv": STAFF,
+            "sources/meetings/2026-05-04.md": f"# Weekly, 4 May 2026\n\n{line}\n",
+        }
+    )
+    res = ask(a, about("Mia Stone is the producer", "producer", "role", "stale", "Head of Accounts", line))
+    r = next(x for x in res.readings if x.words == "producer")
+    assert r.verdict == "stale", r.why

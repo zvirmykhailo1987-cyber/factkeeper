@@ -267,6 +267,7 @@ MUTATIONS = [
     ("The old figure of a change needs its own period", S + "check.py", "    if r is None and isinstance(a, v.Money) and isinstance(b, v.Money) and None in (a.period, b.period) and a.part == b.part:", "    if False:"),
     ("The value a change replaced is quoted as the current one", S + "check.py", "                x is not c and (x.when or EPOCH) >= (c.when or EPOCH) and any(", "                False and (x.when or EPOCH) >= (c.when or EPOCH) and any("),
     ("An agent's name is resolved with all files", S + "service.py", "        v = self.view(user).registry", "        v = a.registry"),
+    ("So far is no old value", S + "verify.py", "        if isinstance(r.value, v.Text):  # 'Head", "        if False:  # 'Head"),
 ]  # fmt: skip
 
 # A junction exists only on Windows: elsewhere the symlink test before it already stops the folder, so nothing can fail

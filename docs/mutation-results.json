@@ -1,7 +1,7 @@
 {
- "measured": "2026-11-26",
- "bugs_injected": 217,
- "caught": 217,
+ "measured": "2026-11-30",
+ "bugs_injected": 218,
+ "caught": 218,
  "results": [
   {
    "bug": "Two currencies count as equal",
@@ -1304,6 +1304,12 @@
    "file": "src/factkeeper/service.py",
    "caught": true,
    "caught_by": "tests/test_round3.py::test_an_alias_from_a_confidential_page_names_nothing"
+  },
+  {
+   "bug": "So far is no old value",
+   "file": "src/factkeeper/verify.py",
+   "caught": true,
+   "caught_by": "tests/test_stale_in_one_line.py::test_the_old_value_marked_so_far_in_the_changing_line_makes_it_stale"
   }
  ]
 }
